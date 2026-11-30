@@ -1,0 +1,13 @@
+sport_key,event_id,commence_time,home_team,away_team,bookmaker,market,outcome,point,price,book_last_update,captured_at,tier
+basketball_wncaab,03aba8ea895b0541fb94781e0b19c237,2026-12-01T00:00:00Z,West Virginia Mountaineers,Coppin St Eagles,kalshi,h2h,Coppin St Eagles,,100.0,2026-11-30T21:05:17Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,03aba8ea895b0541fb94781e0b19c237,2026-12-01T00:00:00Z,West Virginia Mountaineers,Coppin St Eagles,kalshi,h2h,West Virginia Mountaineers,,1.0,2026-11-30T21:05:17Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,1b482b7fffeb0874dd782974e40db279,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,betrivers,h2h,Illinois St Redbirds,,1.44,2026-11-30T21:05:04Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,1b482b7fffeb0874dd782974e40db279,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,betrivers,h2h,Northwestern Wildcats,,2.65,2026-11-30T21:05:04Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,1b482b7fffeb0874dd782974e40db279,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,novig,h2h,Illinois St Redbirds,,1.61,2026-11-30T21:04:54Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,1b482b7fffeb0874dd782974e40db279,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,novig,h2h,Northwestern Wildcats,,2.5,2026-11-30T21:04:54Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,1b482b7fffeb0874dd782974e40db279,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,kalshi,h2h,Illinois St Redbirds,,1.64,2026-11-30T21:05:17Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,1b482b7fffeb0874dd782974e40db279,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,kalshi,h2h,Northwestern Wildcats,,2.44,2026-11-30T21:05:17Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,1b482b7fffeb0874dd782974e40db279,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,hardrockbet,h2h,Illinois St Redbirds,,1.48,2026-11-30T21:04:45Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,1b482b7fffeb0874dd782974e40db279,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,hardrockbet,h2h,Northwestern Wildcats,,2.65,2026-11-30T21:04:45Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,3d6d2d1047114fac13e5066a478e662c,2026-12-01T00:00:00Z,Michigan Wolverines,Southern Indiana Screaming Eagles,kalshi,h2h,Michigan Wolverines,,1.0,2026-11-30T21:05:17Z,2026-11-30T21:05:22Z,early
+basketball_wncaab,3d6d2d1047114fac13e5066a478e662c,2026-12-01T00:00:00Z,Michigan Wolverines,Southern Indiana Screaming Eagles,kalshi,h2h,Southern Indiana Screaming Eagles,,100.0,2026-11-30T21:05:17Z,2026-11-30T21:05:22Z,early
