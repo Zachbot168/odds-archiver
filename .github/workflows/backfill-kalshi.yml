@@ -9,6 +9,14 @@ on:
         description: "Space-separated YYYY-MM list (blank = every month Kalshi has)"
         required: false
         default: ""
+      series:
+        description: "Space-separated Kalshi series (default NCAA women's basketball)"
+        required: false
+        default: "KXNCAAWBGAME"
+      espn:
+        description: "ESPN scoreboard path for start times, or none"
+        required: false
+        default: ""
 
 concurrency:
   group: backfill-kalshi
@@ -29,20 +37,26 @@ jobs:
       - name: Backfill month by month, committing after each
         env:
           MONTHS_INPUT: ${{ github.event.inputs.months }}
+          SERIES_INPUT: ${{ github.event.inputs.series }}
+          ESPN_INPUT: ${{ github.event.inputs.espn }}
         run: |
           git config user.name "odds-archiver"
           git config user.email "odds-archiver@users.noreply.github.com"
-          months="$MONTHS_INPUT"
-          if [ -z "$months" ]; then
-            python backfill_kalshi.py --list | tee list.txt
-            months=$(grep '^MONTHS=' list.txt | cut -d= -f2)
-          fi
-          for m in $months; do
-            echo "=== $m ==="
-            python backfill_kalshi.py --month "$m"
-            git add data
-            if ! git diff --cached --quiet; then
-              git commit -q -m "backfill: kalshi ncaaw $m"
-              for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
+          for series in ${SERIES_INPUT:-KXNCAAWBGAME}; do
+            args="--series $series"
+            if [ -n "$ESPN_INPUT" ]; then args="$args --espn $ESPN_INPUT"; fi
+            months="$MONTHS_INPUT"
+            if [ -z "$months" ]; then
+              python backfill_kalshi.py $args --list | tee list.txt
+              months=$(grep '^MONTHS=' list.txt | cut -d= -f2)
             fi
+            for m in $months; do
+              echo "=== $series $m ==="
+              python backfill_kalshi.py $args --month "$m"
+              git add data
+              if ! git diff --cached --quiet; then
+                git commit -q -m "backfill: kalshi $series $m"
+                for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
+              fi
+            done
           done

@@ -8,12 +8,13 @@ on:
     - cron: "17 11 * * *"
   workflow_dispatch:
     inputs:
-      mode: {description: "probe or history", default: "probe"}
+      mode: {description: "probe, find or history", default: "probe"}
+      league: {description: "league key in oddspapi.py LEAGUES", default: "wncaab"}
       from: {description: "YYYY-MM-DD (history backfill)", default: ""}
       to: {description: "YYYY-MM-DD (history backfill)", default: ""}
 
 concurrency:
-  group: oddspapi
+  group: oddspapi-${{ github.event.inputs.mode || 'daily' }}-${{ github.event.inputs.league || 'wncaab' }}-${{ github.event.inputs.from || 'x' }}
   cancel-in-progress: false
 
 permissions:
@@ -34,10 +35,11 @@ jobs:
           MODE: ${{ github.event.inputs.mode || 'history' }}
           FROM: ${{ github.event.inputs.from }}
           TO: ${{ github.event.inputs.to }}
+          LEAGUE: ${{ github.event.inputs.league || 'wncaab' }}
         run: |
-          if [ "$MODE" = "probe" ] || [ "$MODE" = "probe2" ]; then python oddspapi.py "$MODE"; exit 0; fi
-          if [ -n "$FROM" ]; then python oddspapi.py history --from "$FROM" --to "${TO:-$(date -u +%F)}"
-          else python oddspapi.py history --days 2; fi
+          if [ "$MODE" != "history" ]; then python oddspapi.py "$MODE" --league "$LEAGUE"; exit 0; fi
+          if [ -n "$FROM" ]; then python oddspapi.py history --league "$LEAGUE" --from "$FROM" --to "${TO:-$(date -u +%F)}"
+          else for lg in $(python -c "import oddspapi; print(' '.join(oddspapi.LEAGUES))"); do python oddspapi.py history --league "$lg" --days 2; done; fi
       - name: Commit
         if: always()
         run: |

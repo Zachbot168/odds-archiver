@@ -37,6 +37,7 @@ BASE = "https://api.oddspapi.io/v4"
 UTC = dt.timezone.utc
 SPORT_ID = 11                 # basketball
 TOURNAMENT = 21384            # NCAA Women, Regular Season (per OddsPapi's own blog)
+TOURNAMENTS = [TOURNAMENT]
 # Probe 2026-11-30: for NCAA women's games OddsPapi carries only exchanges and
 # prediction markets (Kalshi, Novig, Polymarket US, Polymarket, Fanatics Markets,
 # Crypto.com, Robinhood); Pinnacle and DraftKings appear on men's games only.
@@ -45,6 +46,13 @@ TOURNAMENT = 21384            # NCAA Women, Regular Season (per OddsPapi's own b
 BOOKS = "pinnacle,novig.us,polymarket.us"
 MARKET, HOME_OC, AWAY_OC = "111", "111", "112"   # winner incl. OT: 111 = participant1, 112 = participant2
 SPORT_KEY = "oddspapi_wncaab"
+
+# Other leagues: --league <name>. Tournament ids come from `python oddspapi.py find`.
+# Each entry: (sportId, [tournamentIds], output sport_key, bookmakers <= 3).
+LEAGUES = {
+    "wncaab": (SPORT_ID, [TOURNAMENT], SPORT_KEY, BOOKS),
+}
+HOCKEY_NAMES = ["shl", "liiga", "del", "national league", "extraliga", "allsvenskan"]
 _last_call: dict[str, float] = {}
 SPACING = {"/historical-odds": 5.2, "/fixtures": 2.2, "/odds": 0.6}
 
@@ -85,11 +93,11 @@ def get(path: str, **params):
     raise RuntimeError(f"OddsPapi {path} failed after retries")
 
 
-def fixtures(start: dt.date, end: dt.date) -> list[dict]:
+def fixtures(start: dt.date, end: dt.date, tournament=None) -> list[dict]:
     out, d = [], start
     while d <= end:
         e = min(d + dt.timedelta(days=9), end)
-        j = get("/fixtures", tournamentId=TOURNAMENT, sportId=SPORT_ID,
+        j = get("/fixtures", tournamentId=tournament or TOURNAMENT, sportId=SPORT_ID,
                 **{"from": f"{d}T00:00:00Z", "to": f"{e}T23:59:59Z"}) or []
         out.extend(j)
         d = e + dt.timedelta(days=1)
@@ -117,7 +125,7 @@ def history_rows(fx: dict, hist: dict, now: dt.datetime) -> list[dict]:
 
 def cmd_history(start: dt.date, end: dt.date, data: Path):
     now = dt.datetime.now(UTC)
-    fxs = [f for f in fixtures(start, end) if f.get("statusId") == 2]
+    fxs = [f for t in TOURNAMENTS for f in fixtures(start, end, t) if f.get("statusId") == 2]
     print(f"{len(fxs)} finished fixtures {start}..{end}")
     stats = {"fixtures": len(fxs), "skipped_done": 0, "with_odds": 0, "rows": 0, "books": {}}
     for i, f in enumerate(sorted(fxs, key=lambda f: f.get("startTime", "")), 1):
@@ -202,15 +210,52 @@ def cmd_probe2():
                   "| last pinnacle:", [(r["outcome"], r["price"], r["book_last_update"]) for r in rows if r["bookmaker"] == "pinnacle"][-2:])
 
 
+def cmd_find():
+    """List ice hockey tournaments matching the hockey model's leagues, and which
+    books price an upcoming game in each (about 2 quota requests per league)."""
+    sports = get("/sports") or []
+    hockey = [x for x in sports if "hockey" in (x.get("sportName") or "").lower() and "field" not in (x.get("sportName") or "").lower()]
+    print("hockey sports:", [(x.get("sportId"), x.get("sportName")) for x in hockey])
+    if not hockey:
+        return
+    sid = hockey[0]["sportId"]
+    ts = get("/tournaments", sportId=sid) or []
+    for x in ts:
+        name = (x.get("tournamentName") or "") + " " + (x.get("categoryName") or "")
+        if any(n in name.lower() for n in HOCKEY_NAMES):
+            print(f"  {x.get('tournamentId')}: {x.get('tournamentName')} | {x.get('categoryName')} | future {x.get('futureFixtures')}")
+    picks = {}
+    for x in ts:
+        nm = (x.get("tournamentName") or "").lower()
+        for n in HOCKEY_NAMES:
+            if n in nm and n not in picks and x.get("futureFixtures"):
+                picks[n] = x
+    today = dt.date.today()
+    global SPORT_ID
+    SPORT_ID = sid
+    for n, x in picks.items():
+        up = [f for f in fixtures(today, today + dt.timedelta(days=6), x["tournamentId"]) if f.get("hasOdds")]
+        if not up:
+            print(f"  {n}: no upcoming fixture with odds")
+            continue
+        o = get("/odds", fixtureId=up[0]["fixtureId"], oddsFormat="decimal") or {}
+        print(f"  {n} ({x['tournamentId']}) books: {sorted(o.get('bookmakerOdds') or {})}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["probe", "probe2", "history"])
+    ap.add_argument("cmd", choices=["probe", "probe2", "history", "find"])
+    ap.add_argument("--league", default="wncaab", help="key of LEAGUES (default wncaab)")
     ap.add_argument("--from", dest="start")
     ap.add_argument("--to", dest="end")
     ap.add_argument("--days", type=int, default=2)
     ap.add_argument("--data", default=str(Path(__file__).resolve().parent / "data"))
     a = ap.parse_args()
     key()
+    global SPORT_ID, TOURNAMENTS, SPORT_KEY, BOOKS
+    SPORT_ID, TOURNAMENTS, SPORT_KEY, BOOKS = LEAGUES[a.league]
+    if a.cmd == "find":
+        return cmd_find()
     if a.cmd == "probe":
         return cmd_probe()
     if a.cmd == "probe2":

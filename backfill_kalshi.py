@@ -181,7 +181,8 @@ def backfill_month(month: str, data: Path, markets: list[dict]):
     now = dt.datetime.now(UTC)
     events = {e: ms for e, ms in by_event(markets).items()
               if (d := ticker_date(e)) and d.strftime("%Y-%m") == month}
-    raw_dir = data / "raw" / "kalshi_backfill" / month
+    raw_root = "kalshi_backfill" if SERIES == "KXNCAAWBGAME" else f"kalshi_backfill_{SERIES}"
+    raw_dir = data / "raw" / raw_root / month
     raw_dir.mkdir(parents=True, exist_ok=True)
     out_path = data / "odds" / SPORT / f"{month}.csv"
     kdir = data / "kalshi" / SERIES
@@ -194,14 +195,21 @@ def backfill_month(month: str, data: Path, markets: list[dict]):
             stats["done_before"] += 1
             continue
         names = [m.get("yes_sub_title") or m.get("title", "") for m in ms]
-        g, score = match_espn(ev, names)
+        if not ESPN_PATH:
+            # No ESPN schedule for this league: keep every candle up to market
+            # close. Start time is unknown here, so the reader must cut at puck
+            # drop from its own schedule. home/away = order in Kalshi's title.
+            g = _no_espn_game(ev, ms)
+            score = 0.0
+        else:
+            g, score = match_espn(ev, names)
         if g is None:
             stats["unmatched"] += 1
             unmatched.append({"event_ticker": ev, "teams": " | ".join(names),
                               "best_score": round(score, 3), "close_time": ms[0].get("close_time", "")})
             continue
         stats["matched"] += 1
-        tip = pt(g["start"])
+        tip = pt(g["start"])  # for no-ESPN leagues this is market close, not the start
         home, away = g["home"].get("displayName", ""), g["away"].get("displayName", "")
         raw = {"event_ticker": ev, "espn_id": g["id"], "tip_off": g["start"], "match_score": score,
                "home": home, "away": away, "markets": {}}
@@ -227,10 +235,11 @@ def backfill_month(month: str, data: Path, markets: list[dict]):
                 ask, bid = _px(c, "yes_ask"), _px(c, "yes_bid")
                 if ask is None or bid is None or ask - bid > MAX_SPREAD:
                     continue  # no real two-sided market yet (e.g. 0.02/0.98 at listing)
-                base = {"sport_key": SPORT, "event_id": ev, "commence_time": iso(tip),
+                base = {"sport_key": SPORT, "event_id": ev,
+                        "commence_time": iso(tip) if ESPN_PATH else "",
                         "home_team": home, "away_team": away, "market": "h2h",
                         "outcome": side_team, "point": "", "book_last_update": iso(ts),
-                        "captured_at": iso(now), "tier": "backfill"}
+                        "captured_at": iso(now), "tier": "backfill" if ESPN_PATH else "backfill_to_close"}
                 if ask and ask != last_ask:
                     rows.append(dict(base, bookmaker="kalshi", price=round(1 / ask, 4)))
                     last_ask = ask
@@ -253,6 +262,20 @@ def backfill_month(month: str, data: Path, markets: list[dict]):
     return stats
 
 
+def _no_espn_game(ev: str, ms: list[dict]) -> dict | None:
+    close = max((m.get("close_time") or "" for m in ms), default="")
+    if not close:
+        return None
+    title = ms[0].get("title", "")
+    names = [m.get("yes_sub_title") or "" for m in ms]
+    parts = re.split(r"\s+(?:vs\.?|at|@)\s+", re.sub(r"\s+(?:Winner|wins).*$", "", title), maxsplit=1)
+    if len(parts) == 2:
+        names = [parts[0].strip(), parts[1].strip()]
+    names = (names + ["", ""])[:2]
+    return {"id": "", "start": close, "home": {"displayName": names[0], "location": names[0]},
+            "away": {"displayName": names[1], "location": names[1]}}
+
+
 def flush(out_path, kdir, rows, res_rows, unmatched):
     fs._append(out_path, ODDS_FIELDS, rows)
     fs._append(kdir / "backfill_results.csv", fs.KALSHI_RESULT_FIELDS, res_rows)
@@ -260,11 +283,21 @@ def flush(out_path, kdir, rows, res_rows, unmatched):
 
 
 def main():
+    global SERIES, SPORT, ESPN_PATH
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", default=str(Path(__file__).resolve().parent / "data"))
     ap.add_argument("--month", help="YYYY-MM (by the game date in the ticker)")
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--series", default=SERIES, help="Kalshi series ticker, e.g. KXSHLGAME")
+    ap.add_argument("--sport", default=None, help="output folder under data/odds (default kalshi_<series>)")
+    ap.add_argument("--espn", default=None, help="ESPN scoreboard path for start times; 'none' for leagues ESPN lacks")
     a = ap.parse_args()
+    if a.series != SERIES:
+        SERIES = a.series
+        SPORT = a.sport or "kalshi_" + SERIES.lower().removeprefix("kx").removesuffix("game")
+        ESPN_PATH = "" if (a.espn in (None, "none")) else a.espn
+    elif a.espn:
+        ESPN_PATH = "" if a.espn == "none" else a.espn
     markets = all_settled_markets()
     months = {}
     for e in by_event(markets):
