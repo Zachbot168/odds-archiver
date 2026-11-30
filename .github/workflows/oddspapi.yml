@@ -1,0 +1,50 @@
+name: oddspapi
+
+# Daily: Pinnacle/Kalshi/DraftKings price history for NCAAW games that finished
+# in the last 2 days (the history endpoint doesn't use the free quota).
+# Manual: mode=probe (quick check) or mode=history with from/to dates (backfill).
+on:
+  schedule:
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+    inputs:
+      mode: {description: "probe or history", default: "probe"}
+      from: {description: "YYYY-MM-DD (history backfill)", default: ""}
+      to: {description: "YYYY-MM-DD (history backfill)", default: ""}
+
+concurrency:
+  group: oddspapi
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: OddsPapi
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          MODE: ${{ github.event.inputs.mode || 'history' }}
+          FROM: ${{ github.event.inputs.from }}
+          TO: ${{ github.event.inputs.to }}
+        run: |
+          if [ "$MODE" = "probe" ]; then python oddspapi.py probe; exit 0; fi
+          if [ -n "$FROM" ]; then python oddspapi.py history --from "$FROM" --to "${TO:-$(date -u +%F)}"
+          else python oddspapi.py history --days 2; fi
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "odds-archiver"
+          git config user.email "odds-archiver@users.noreply.github.com"
+          git add data || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "oddspapi: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+          exit 1
