@@ -1,0 +1,36 @@
+name: archive-odds
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"     # every 30 min (GitHub may start runs a few minutes late)
+  workflow_dispatch: {}         # "Run workflow" button for a manual run
+
+concurrency:
+  group: archive-odds
+  cancel-in-progress: false
+
+permissions:
+  contents: write               # to commit the new data back to the repo
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Capture odds
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python archiver.py
+      - name: Commit new data
+        run: |
+          git config user.name "odds-archiver"
+          git config user.email "odds-archiver@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "no new data"; exit 0; fi
+          git commit -q -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1

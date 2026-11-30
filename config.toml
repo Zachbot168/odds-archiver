@@ -1,0 +1,148 @@
+# Odds archiver configuration. Edit this file to add or drop a league.
+#
+# Each run (every 30 minutes on the scheduler) does two kinds of capture:
+#   early: once per UTC day per league, prices for every game in the next
+#          `early_days` days. The first one a game gets is its "opening" price
+#          in this archive; later ones give a daily price path.
+#   close: prices for games starting within `close_window_min` minutes,
+#          taken once per game. This is the closing line for CLV.
+# Each capture is ONE /odds call = 1 credit per market (up to 10 bookmakers).
+# Kalshi and ESPN (section [free]) cost nothing and run every time, even
+# without an Odds API key.
+
+[free]
+# Kalshi game series (public API, no key). Kalshi is legal in Illinois.
+# Find more: https://api.elections.kalshi.com/trade-api/v2/series?category=Sports
+kalshi_series = [
+  "KXNCAAWBGAME",      # NCAA women's basketball (first market)
+  "KXNCAAMBGAME",      # NCAA men's basketball
+  "KXSHLGAME", "KXLIIGAGAME", "KXAHLGAME", "KXDELGAME", "KXKHLGAME",
+  "KXNCAAWVMATCH", "KXVOLLEYBALLMATCH",
+  "KXEFLL1GAME", "KXEFLL2GAME", "KXSERIEBGAME",
+  "KXEUROLEAGUEGAME", "KXNBLGAME",
+  "KXKBOGAME", "KXNPBGAME", "KXWNBAGAME",   # summer, empty until in season
+]
+# ESPN scoreboard paths for start times and results.
+[free.espn]
+ncaaw = "basketball/womens-college-basketball"
+
+[api]
+markets = ["h2h"]            # each extra market (spreads, totals) multiplies cost
+# Up to 10 bookmakers cost the same as 1 region. 11-20 would cost 2.
+bookmakers = [
+  "pinnacle",      # sharp reference for CLV
+  "draftkings", "fanduel", "betmgm", "espnbet",   # espnbet = theScore Bet
+  "betrivers", "hardrockbet",                     # Kambi feed (Hard Rock shaded)
+  "kalshi", "novig", "prophetx",                  # exchanges / prediction markets
+]
+# Not included (would make it 2 credits per call): polymarket_us (79% identical
+# to Kalshi), williamhill_us (Caesars) and fanatics (returned no prices on
+# 2026-11-30), betfair_ex_eu (sharp exchange, not legal in IL).
+
+[budget]
+# The free key is shared with other scripts. The archiver never lets the
+# remaining monthly credits fall below `reserve`, and paces spend so the
+# month's credits last until `reset_day` (day of month the quota resets).
+reserve = 60
+reset_day = 30
+# Hard cap per UTC day regardless of pacing (0 = no cap beyond pacing).
+daily_cap = 0
+# Only leagues with priority <= max_priority use Odds API credits.
+# Free tier: 1 (about 16 credits a day). On a paid plan, raise to 3.
+max_priority = 1
+
+[schedule]
+early_hour_utc = 14          # take the daily early capture on the first run at/after this hour
+early_days = 7               # how far ahead the early capture looks
+close_window_min = 35        # capture the close for games starting within this many minutes.
+                             # Runs are every 30 min, so the close is taken 0-35 min before start.
+
+# Leagues. priority 1 is captured first when credits are tight; higher
+# numbers are dropped first. Leagues out of season cost nothing (the free
+# /events call shows no games, so no /odds call is made).
+# Set enabled = false to drop a league without deleting it.
+[[league]]
+key = "basketball_wncaab"
+priority = 1
+enabled = true
+
+[[league]]
+key = "icehockey_sweden_hockey_league"
+priority = 1
+enabled = true
+
+[[league]]
+key = "icehockey_liiga"
+priority = 1
+enabled = true
+
+[[league]]
+key = "basketball_ncaab"
+priority = 2
+enabled = true
+
+[[league]]
+key = "icehockey_ahl"
+priority = 2
+enabled = true
+
+[[league]]
+key = "icehockey_sweden_allsvenskan"
+priority = 2
+enabled = true
+
+[[league]]
+key = "basketball_euroleague"
+priority = 3
+enabled = true
+
+[[league]]
+key = "basketball_nbl"
+priority = 3
+enabled = true
+
+[[league]]
+key = "icehockey_mestis"
+priority = 3
+enabled = true
+
+[[league]]
+key = "soccer_england_league1"
+priority = 3
+enabled = true
+
+[[league]]
+key = "soccer_england_league2"
+priority = 3
+enabled = true
+
+[[league]]
+key = "soccer_italy_serie_b"
+priority = 3
+enabled = true
+
+[[league]]
+key = "soccer_spain_segunda_division"
+priority = 3
+enabled = true
+
+# Summer leagues: cost nothing until they are in season.
+[[league]]
+key = "baseball_kbo"
+priority = 1
+enabled = true
+
+[[league]]
+key = "baseball_npb"
+priority = 1
+enabled = true
+
+[[league]]
+key = "basketball_wnba"
+priority = 2
+enabled = true
+
+[[league]]
+key = "baseball_ncaa"
+priority = 3
+enabled = true
