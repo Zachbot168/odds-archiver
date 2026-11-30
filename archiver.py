@@ -272,7 +272,7 @@ def run_free(args, cfg, store: Store):
 def run(args, cfg):
     store = Store(Path(args.data))
     run_free(args, cfg, store)
-    key = os.environ.get("ODDS_API_KEY")
+    key = (os.environ.get("ODDS_API_KEY") or "").strip()
     if not key:
         print("ODDS_API_KEY not set: skipping The Odds API (free sources only).")
         return
@@ -388,7 +388,14 @@ def main():
     if a.status:
         return status(a)
     cfg = tomllib.loads(Path(a.config).read_text())
-    run(a, cfg)
+    try:
+        run(a, cfg)
+    except RuntimeError as e:
+        # Free-source data is already saved; let the workflow still commit it,
+        # but make the problem visible in the log.
+        print(f"::error::{e}")
+        if "HTTP 401" in str(e):
+            print("::error::The Odds API rejected the key. Check the ODDS_API_KEY secret.")
 
 
 if __name__ == "__main__":
