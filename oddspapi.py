@@ -79,7 +79,7 @@ def get(path: str, **params):
         time.sleep(wait)
     params["apiKey"] = key()
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
-    for attempt in range(5):
+    for attempt in range(25):   # 429s are expected when two jobs share the key
         _last_call[path] = time.time()
         try:
             req = urllib.request.Request(url, headers=fs.UA)
@@ -283,13 +283,24 @@ def main():
     a = ap.parse_args()
     key()
     global SPORT_ID, TOURNAMENTS, SPORT_KEY, BOOKS
-    SPORT_ID, TOURNAMENTS, SPORT_KEY, BOOKS = LEAGUES[a.league]
+    leagues = a.league.split(",")
+    if a.cmd == "history" and len(leagues) > 1:   # run leagues one after another (shared rate limit)
+        for lg in leagues:
+            print(f"=== {lg} ===")
+            SPORT_ID, TOURNAMENTS, SPORT_KEY, BOOKS = LEAGUES[lg]
+            run_history(a)
+        return
+    SPORT_ID, TOURNAMENTS, SPORT_KEY, BOOKS = LEAGUES[leagues[0]]
     if a.cmd == "find":
         return cmd_find()
     if a.cmd == "probe":
         return cmd_probe()
     if a.cmd == "probe2":
         return cmd_probe2()
+    run_history(a)
+
+
+def run_history(a):
     if a.start:
         start, end = dt.date.fromisoformat(a.start), dt.date.fromisoformat(a.end or str(dt.date.today()))
     else:
