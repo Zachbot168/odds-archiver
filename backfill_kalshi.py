@@ -13,7 +13,8 @@ odds format to data/odds/kalshi_wncaab/YYYY-MM.csv:
     bookmaker "kalshi_mid"  price = 1 / mid(bid, ask)   (fair-ish reference)
     book_last_update = end of the 1-minute candle; tier = "backfill"
 
-Only pre-game prices are written, one row per change. Games ESPN can't match
+Only pre-game prices with a bid-ask spread of 10 cents or less are written,
+one row per change. Games ESPN can't match
 are listed in data/kalshi/KXNCAAWBGAME/backfill_unmatched.csv. Results go to
 data/kalshi/KXNCAAWBGAME/backfill_results.csv. Raw candles are kept in
 data/raw/kalshi_backfill/<month>/<event>.json.gz, which also makes reruns skip
@@ -43,6 +44,7 @@ K = fs.KALSHI
 SERIES = "KXNCAAWBGAME"
 SPORT = "kalshi_wncaab"
 ESPN_PATH = "basketball/womens-college-basketball"
+MAX_SPREAD = 0.10  # ignore quotes wider than 10 cents: placeholder quotes, not a market
 MONTHS = {m: i for i, m in enumerate(
     ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"], 1)}
 
@@ -221,6 +223,8 @@ def backfill_month(month: str, data: Path, markets: list[dict]):
                 if ts > tip:
                     break
                 ask, bid = _px(c, "yes_ask"), _px(c, "yes_bid")
+                if ask is None or bid is None or ask - bid > MAX_SPREAD:
+                    continue  # no real two-sided market yet (e.g. 0.02/0.98 at listing)
                 base = {"sport_key": SPORT, "event_id": ev, "commence_time": iso(tip),
                         "home_team": home, "away_team": away, "market": "h2h",
                         "outcome": side_team, "point": "", "book_last_update": iso(ts),
