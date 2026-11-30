@@ -209,7 +209,9 @@ def backfill_month(month: str, data: Path, markets: list[dict]):
         for m in ms:
             name = m.get("yes_sub_title") or m.get("title", "")
             side_team = home if _sim(name, g["home"]) >= _sim(name, g["away"]) else away
-            t0 = pt(m["open_time"]) if m.get("open_time") else tip - dt.timedelta(days=3)
+            # Cap the window at 3 days before tip: a longer 1-minute range can be
+            # refused by the live candlestick endpoint (seen on 2026-27 markets).
+            t0 = max(pt(m["open_time"]) if m.get("open_time") else tip, tip - dt.timedelta(days=3))
             cs = candles(m["ticker"], t0, tip)
             raw["markets"][m["ticker"]] = {"team": side_team, "result": m.get("result"), "candles": cs}
             res_rows.append({"market_ticker": m["ticker"], "series": SERIES, "event_ticker": ev,
