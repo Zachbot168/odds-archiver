@@ -35,7 +35,7 @@ jobs:
           FROM: ${{ github.event.inputs.from }}
           TO: ${{ github.event.inputs.to }}
         run: |
-          if [ "$MODE" = "probe" ]; then python oddspapi.py probe; exit 0; fi
+          if [ "$MODE" = "probe" ] || [ "$MODE" = "probe2" ]; then python oddspapi.py "$MODE"; exit 0; fi
           if [ -n "$FROM" ]; then python oddspapi.py history --from "$FROM" --to "${TO:-$(date -u +%F)}"
           else python oddspapi.py history --days 2; fi
       - name: Commit

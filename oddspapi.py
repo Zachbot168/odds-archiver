@@ -166,9 +166,40 @@ def cmd_probe():
                       "|", rows[-1]["bookmaker"], rows[-1]["outcome"], rows[-1]["price"], rows[-1]["book_last_update"])
 
 
+def cmd_probe2():
+    """Where does the free tier have NCAA women's odds? (about 6 quota requests)"""
+    today = dt.date.today()
+    up = get("/fixtures", tournamentId=TOURNAMENT, sportId=SPORT_ID,
+             **{"from": f"{today}T00:00:00Z", "to": f"{today + dt.timedelta(days=3)}T23:59:59Z"}) or []
+    wo = [f for f in up if f.get("hasOdds")]
+    print(f"upcoming 4 days: {len(up)} fixtures, {len(wo)} hasOdds")
+    if wo:
+        o = get("/odds", fixtureId=wo[0]["fixtureId"], oddsFormat="decimal") or {}
+        bk = o.get("bookmakerOdds") or {}
+        print(f"  current odds {wo[0]['participant1Name']} v {wo[0]['participant2Name']}: {len(bk)} books:",
+              sorted(bk)[:60])
+        print("  market ids at first book:", list((next(iter(bk.values()), {}).get("markets") or {}))[:10])
+    for label, tid, day in (("NCAAW Feb 2026", TOURNAMENT, dt.date(2026, 2, 14)),
+                            ("NCAAM Feb 2026", 648, dt.date(2026, 2, 14))):
+        fx = get("/fixtures", tournamentId=tid, sportId=SPORT_ID,
+                 **{"from": f"{day}T00:00:00Z", "to": f"{day}T23:59:59Z"}) or []
+        print(f"{label}: {len(fx)} fixtures, hasOdds {sum(bool(f.get('hasOdds')) for f in fx)}")
+        for f in fx[:2]:
+            h = get("/historical-odds", fixtureId=f["fixtureId"], bookmakers=BOOKS) or {}
+            bk = h.get("bookmakers") or {}
+            print(f"  {f['participant1Name']} v {f['participant2Name']}: books {list(bk)}; markets",
+                  {k: list((v.get('markets') or {}))[:6] for k, v in bk.items()})
+            rows = history_rows(f, h, dt.datetime.now(UTC))
+            by = {}
+            for r in rows:
+                by[r["bookmaker"]] = by.get(r["bookmaker"], 0) + 1
+            print("   snapshots per book (market 111):", by,
+                  "| last pinnacle:", [(r["outcome"], r["price"], r["book_last_update"]) for r in rows if r["bookmaker"] == "pinnacle"][-2:])
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["probe", "history"])
+    ap.add_argument("cmd", choices=["probe", "probe2", "history"])
     ap.add_argument("--from", dest="start")
     ap.add_argument("--to", dest="end")
     ap.add_argument("--days", type=int, default=2)
@@ -177,6 +208,8 @@ def main():
     key()
     if a.cmd == "probe":
         return cmd_probe()
+    if a.cmd == "probe2":
+        return cmd_probe2()
     if a.start:
         start, end = dt.date.fromisoformat(a.start), dt.date.fromisoformat(a.end or str(dt.date.today()))
     else:
