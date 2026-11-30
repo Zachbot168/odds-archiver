@@ -53,33 +53,45 @@ RELEASE = ("https://github.com/sportsdataverse/sportsdataverse-data/releases/dow
 FIRST_SEASON = 2003
 START = pd.Timestamp("2026-12-01T00:00:00Z")      # rules apply to tip-offs from here on
 
-# ---- rule constants (RULES-2026-11-30.md; do not change, add a new rule instead)
-MODEL_VERSIONS = ["v1"]
-DECIDE_HOURS = 24.0
-LIVE_WINDOW = (23.0, 25.0)
+# ---- rule constants (RULES-2026-11-30.md and RULES-2026-11-30-v2.md; never change a
+# rule, add a new one)
+MODEL_VERSIONS = ["v1", "v2"]
+LIVE_HALF_WIDTH = 1.0            # live decision when tip is hours +/- 1 away
 MAX_SPREAD = 0.10
 TAKER = 0.07
 MIN_EDGE = 0.015
 MIN_COST = 1 / 3.5
 KELLY, CAP, BANK = 0.25, 0.01, 10_000.0
-GAP_SLOPE, GAP_MIN_ECLV = 0.4, 0.01
+GAP_SLOPE, GAP_MIN_ECLV = 0.4, 0.01      # v1 GAP rule (logit scale)
+LG_SHARE, LG_MARGIN = 0.5, 0.01          # v2 large-gap rule (probability scale)
 SETTLE_AFTER_H = 3.0
 STALE_LOOKBACK_H = 3.0
-RULES = {  # name -> (venue, needs_gap)
-    "R24-K": ("kalshi", False), "GAP24-K": ("kalshi", True),
-    "R24-N": ("novig", False), "GAP24-N": ("novig", True),
-}
+# (name, model, hours before tip, venue, kind)
+RULES = [
+    ("R24-K", "v1", 24, "kalshi", "edge"), ("GAP24-K", "v1", 24, "kalshi", "gap"),
+    ("R24-N", "v1", 24, "novig", "edge"), ("GAP24-N", "v1", 24, "novig", "gap"),
+    ("R24-K", "v2", 24, "kalshi", "edge"), ("LG24-K", "v2", 24, "kalshi", "lg"),
+    ("R24-N", "v2", 24, "novig", "edge"), ("LG24-N", "v2", 24, "novig", "lg"),
+    ("LG12-K", "v2", 12, "kalshi", "lg"),
+]
+HOURS = sorted({r[2] for r in RULES}, reverse=True)          # decision points: 24, 12
+
+
+def hours_for(model: str, venue: str | None = None) -> list[int]:
+    return sorted({r[2] for r in RULES if r[1] == model and (venue is None or r[3] == venue)}, reverse=True)
+
 
 GAME_F = ["event_ticker", "game_id", "tip", "home", "away", "home_ticker", "away_ticker",
           "target", "match_score", "registered_at"]
-DEC_F = ["game_id", "event_ticker", "model", "tip", "decided_at", "logged_at", "source",
+DEC_F = ["game_id", "event_ticker", "model", "hours", "tip", "decided_at", "logged_at", "source",
          "status", "p_home", "h_bid", "h_ask", "a_bid", "a_ask", "h_ask_size", "a_ask_size",
          "volume"]
-BET_F = ["rule", "model", "game_id", "event_ticker", "tip", "decided_at", "logged_at",
+BET_F = ["rule", "model", "hours", "game_id", "event_ticker", "tip", "decided_at", "logged_at",
          "source", "side", "team", "p", "price", "cost", "mid", "edge", "exp_clv", "stake",
          "contracts", "depth", "fillable"]
-KQ_F = ["game_id", "event_ticker", "tip", "dec_ts", "dec_h_bid", "dec_h_ask", "close_ts",
-        "close_h_bid", "close_h_ask", "fetched_at"]
+KQ_F = ["game_id", "event_ticker", "tip"] + \
+    [f"dec{h}_{c}" for h in (24, 12) for c in ("ts", "h_bid", "h_ask")] + \
+    ["close_ts", "close_h_bid", "close_h_ask", "fetched_at"]
 
 
 # ---------------------------------------------------------------- small helpers
@@ -265,12 +277,12 @@ def last_valid(d: pd.DataFrame, at) -> dict | None:
 # ---------------------------------------------------------------- rules
 def stake(p: float, cost: float) -> float:
     d = 1 / cost
-    return round(min(KELLY * (p * d - 1) / (d - 1), CAP) * BANK, 2)
+    return round(min(KELLY * max(p * d - 1, 0) / (d - 1), CAP) * BANK, 2)
 
 
-def rule_bets(venue: str, p_home: float, q: dict, fee_on: bool) -> dict[str, dict]:
-    """Bets for one venue's quote. q has h_ask, a_ask, h_mid (and optional sizes).
-    Returns {rule_name: bet} for the rules of that venue that fire."""
+def rule_bets(venue: str, model: str, hours: int, p_home: float, q: dict, fee_on: bool) -> dict[str, dict]:
+    """Bets from one venue quote for the rules of (venue, model, hours) that fire.
+    q has h_ask, a_ask, h_mid (and optional h_ask_size / a_ask_size)."""
     cands = []
     for side in ("home", "away"):
         ask = q["h_ask"] if side == "home" else q["a_ask"]
@@ -279,21 +291,29 @@ def rule_bets(venue: str, p_home: float, q: dict, fee_on: bool) -> dict[str, dic
         p = p_home if side == "home" else 1 - p_home
         mid = q["h_mid"] if side == "home" else 1 - q["h_mid"]
         cost = ask + (fee(ask) if fee_on else 0.0)
-        edge = p / cost - 1
-        eclv = sg(lg(mid) + GAP_SLOPE * (lg(p) - lg(mid))) / cost - 1
-        cands.append(dict(side=side, p=p, price=ask, cost=cost, mid=mid, edge=edge, exp_clv=eclv,
+        cands.append(dict(side=side, p=p, price=ask, cost=cost, mid=mid, edge=p / cost - 1,
+                          exp_clv=sg(lg(mid) + GAP_SLOPE * (lg(p) - lg(mid))) / cost - 1,
+                          lg_gap=mid + LG_SHARE * (p - mid) - cost,
                           depth=q.get(f"{side[0]}_ask_size", math.nan)))
-    ok = [c for c in cands if c["edge"] >= MIN_EDGE and c["cost"] >= MIN_COST]
-    if not ok:
-        return {}
-    best = max(ok, key=lambda c: c["edge"])
-    best["stake"] = stake(best["p"], best["cost"])
-    best["contracts"] = math.ceil(best["stake"] / best["cost"])
-    best["fillable"] = "" if best["depth"] != best["depth"] else bool(best["depth"] >= best["contracts"])
     out = {}
-    for name, (v, gap) in RULES.items():
-        if v == venue and (not gap or best["exp_clv"] >= GAP_MIN_ECLV):
-            out[name] = dict(best)
+    for name, m, h, v, kind in RULES:
+        if (m, h, v) != (model, hours, venue):
+            continue
+        if kind in ("edge", "gap"):
+            ok = [c for c in cands if c["edge"] >= MIN_EDGE and c["cost"] >= MIN_COST]
+            best = max(ok, key=lambda c: c["edge"]) if ok else None
+            if best and kind == "gap" and best["exp_clv"] < GAP_MIN_ECLV:
+                best = None
+        else:  # "lg": expected close >= cost + 1 cent
+            ok = [c for c in cands if c["lg_gap"] >= LG_MARGIN and c["cost"] >= MIN_COST]
+            best = max(ok, key=lambda c: c["lg_gap"]) if ok else None
+        if best is None:
+            continue
+        b = dict(best)
+        b["stake"] = stake(b["p"], b["cost"])
+        b["contracts"] = math.ceil(b["stake"] / b["cost"]) if b["stake"] > 0 else 0
+        b["fillable"] = "" if b["depth"] != b["depth"] else bool(b["depth"] >= b["contracts"])
+        out[name] = b
     return out
 
 
@@ -309,7 +329,6 @@ def bet_rows(bets: dict, model: str, base: dict, home: str, away: str) -> list[d
     return rows
 
 
-# ---------------------------------------------------------------- steps
 def register(events: list[dict], pred: pd.DataFrame, now) -> int:
     games = read("games.csv", GAME_F)
     have = set(games.event_ticker)
@@ -357,7 +376,7 @@ def current_tips(games: pd.DataFrame, espn: pd.DataFrame, pred: pd.DataFrame) ->
 
 def decide_live(events, preds: dict, games, tips, now) -> int:
     decs = read("decisions.csv", DEC_F)
-    done = set(zip(decs.game_id.astype("Int64"), decs.model))
+    done = set(zip(decs.game_id.astype("Int64"), decs.model, decs.hours))
     evs = {e["event_ticker"]: e for e in events}
     n = 0
     for _, g in games[games.target.astype(str) == "True"].iterrows():
@@ -365,96 +384,100 @@ def decide_live(events, preds: dict, games, tips, now) -> int:
         tip = tips.get(gid)
         if tip is None or tip < START or g.event_ticker not in evs:
             continue
-        h = (tip - now).total_seconds() / 3600
-        if not (LIVE_WINDOW[0] <= h < LIVE_WINDOW[1]):
-            continue
-        q = live_quote(evs[g.event_ticker], g.home_ticker, g.away_ticker)
-        for model, pred in preds.items():
-            if (gid, model) in done:
+        to_tip = (tip - now).total_seconds() / 3600
+        for hours in HOURS:
+            if not (hours - LIVE_HALF_WIDTH <= to_tip < hours + LIVE_HALF_WIDTH):
                 continue
-            pr = pred[pred.game_id == gid]
-            base = {"game_id": gid, "event_ticker": g.event_ticker, "model": model, "tip": iso(tip),
-                    "decided_at": iso(now), "logged_at": iso(now), "source": "live"}
-            dec = dict(base, **{k: (round(q[k], 4) if q[k] == q[k] else "") for k in
-                                ("h_bid", "h_ask", "a_bid", "a_ask", "h_ask_size", "a_ask_size", "volume")})
-            if pr.empty:
-                dec["status"] = "not_in_ratings_data"
-            elif stale(pred, gid, now):
-                dec["status"] = "stale_ratings"
-            elif not valid(q):
-                dec["status"] = "no_valid_quote"
-            else:
-                dec["status"] = "ok"
-            if not pr.empty:
-                dec["p_home"] = round(float(pr.p_home.iloc[0]), 5)
-            append("decisions.csv", DEC_F, [dec])
-            n += 1
-            if dec["status"] == "ok":
-                q2 = dict(q, h_mid=(q["h_bid"] + q["h_ask"]) / 2)
-                bets = rule_bets("kalshi", float(pr.p_home.iloc[0]), q2, fee_on=True)
-                append("bets.csv", BET_F, bet_rows(bets, model, base, g.home, g.away))
+            q = live_quote(evs[g.event_ticker], g.home_ticker, g.away_ticker)
+            for model, pred in preds.items():
+                if hours not in hours_for(model, "kalshi") or (gid, model, hours) in done:
+                    continue
+                pr = pred[pred.game_id == gid]
+                base = {"game_id": gid, "event_ticker": g.event_ticker, "model": model, "hours": hours,
+                        "tip": iso(tip), "decided_at": iso(now), "logged_at": iso(now), "source": "live"}
+                dec = dict(base, **{k: (round(q[k], 4) if q[k] == q[k] else "") for k in
+                                    ("h_bid", "h_ask", "a_bid", "a_ask", "h_ask_size", "a_ask_size", "volume")})
+                if pr.empty:
+                    dec["status"] = "not_in_ratings_data"
+                elif stale(pred, gid, now):
+                    dec["status"] = "stale_ratings"
+                elif not valid(q):
+                    dec["status"] = "no_valid_quote"
+                else:
+                    dec["status"] = "ok"
+                if not pr.empty:
+                    dec["p_home"] = round(float(pr.p_home.iloc[0]), 5)
+                append("decisions.csv", DEC_F, [dec])
+                n += 1
+                if dec["status"] == "ok":
+                    q2 = dict(q, h_mid=(q["h_bid"] + q["h_ask"]) / 2)
+                    bets = rule_bets("kalshi", model, hours, float(pr.p_home.iloc[0]), q2, fee_on=True)
+                    append("bets.csv", BET_F, bet_rows(bets, model, base, g.home, g.away))
     return n
 
 
 def settle_kalshi(preds: dict, games, tips, now, fetch=None) -> int:
-    """Pull decision and closing quotes from Kalshi history for finished games; rebuild
-    missing decisions from history."""
+    """Pull decision (24h, 12h) and closing quotes from Kalshi history for finished games;
+    rebuild any missing decision from that history."""
     kq = read("kalshi_quotes.csv", KQ_F)
     have = set(kq.event_ticker)
     decs = read("decisions.csv", DEC_F)
-    done = set(zip(decs.game_id.astype("Int64"), decs.model))
+    done = set(zip(decs.game_id.astype("Int64"), decs.model, decs.hours))
     n = 0
     for _, g in games[games.target.astype(str) == "True"].iterrows():
         gid = int(g.game_id)
         tip = tips.get(gid)
         if tip is None or tip < START or g.event_ticker in have or now < tip + pd.Timedelta(hours=SETTLE_AFTER_H):
             continue
-        dec_at = tip - pd.Timedelta(hours=DECIDE_HOURS)
         try:
-            d1 = candle_quotes(g.home_ticker, g.away_ticker, tip - pd.Timedelta(days=3), dec_at, fetch)
+            d1 = candle_quotes(g.home_ticker, g.away_ticker, tip - pd.Timedelta(days=3),
+                               tip - pd.Timedelta(hours=min(HOURS)), fetch)
             d2 = candle_quotes(g.home_ticker, g.away_ticker, tip - pd.Timedelta(hours=3), tip, fetch)
         except Exception as e:  # network trouble: try again next run
             print(f"  candles failed for {g.event_ticker}: {e}")
             continue
-        dq, cq = last_valid(d1, dec_at), last_valid(d2, tip)
-        append("kalshi_quotes.csv", KQ_F, [{
-            "game_id": gid, "event_ticker": g.event_ticker, "tip": iso(tip),
-            "dec_ts": iso(dq["ts"]) if dq else "", "dec_h_bid": dq["h_bid"] if dq else "",
-            "dec_h_ask": dq["h_ask"] if dq else "", "close_ts": iso(cq["ts"]) if cq else "",
-            "close_h_bid": cq["h_bid"] if cq else "", "close_h_ask": cq["h_ask"] if cq else "",
-            "fetched_at": iso(now)}])
+        dq = {h: last_valid(d1, tip - pd.Timedelta(hours=h)) for h in (24, 12)}
+        cq = last_valid(d2, tip)
+        row = {"game_id": gid, "event_ticker": g.event_ticker, "tip": iso(tip),
+               "close_ts": iso(cq["ts"]) if cq else "", "close_h_bid": cq["h_bid"] if cq else "",
+               "close_h_ask": cq["h_ask"] if cq else "", "fetched_at": iso(now)}
+        for h, x in dq.items():
+            row.update({f"dec{h}_ts": iso(x["ts"]) if x else "", f"dec{h}_h_bid": x["h_bid"] if x else "",
+                        f"dec{h}_h_ask": x["h_ask"] if x else ""})
+        append("kalshi_quotes.csv", KQ_F, [row])
         n += 1
         for model, pred in preds.items():
-            if (gid, model) in done:
-                continue
             pr = pred[pred.game_id == gid]
-            base = {"game_id": gid, "event_ticker": g.event_ticker, "model": model, "tip": iso(tip),
-                    "decided_at": iso(dq["ts"]) if dq else iso(dec_at), "logged_at": iso(now),
-                    "source": "history"}
-            dec = dict(base)
-            if dq:
-                dec.update(h_bid=dq["h_bid"], h_ask=dq["h_ask"], a_bid=round(1 - dq["h_ask"], 4),
-                           a_ask=round(1 - dq["h_bid"], 4))
-            if pr.empty:
-                dec["status"] = "not_in_ratings_data"
-            elif stale(pred, gid, dec_at):
-                dec["status"] = "stale_ratings"
-            elif not dq:
-                dec["status"] = "no_valid_quote"
-            else:
-                dec["status"] = "ok"
-            if not pr.empty:
-                dec["p_home"] = round(float(pr.p_home.iloc[0]), 5)
-            append("decisions.csv", DEC_F, [dec])
-            if dec["status"] == "ok":
-                q = {"h_ask": dq["h_ask"], "a_ask": 1 - dq["h_bid"],
-                     "h_mid": (dq["h_bid"] + dq["h_ask"]) / 2}
-                bets = rule_bets("kalshi", float(pr.p_home.iloc[0]), q, fee_on=True)
-                append("bets.csv", BET_F, bet_rows(bets, model, base, g.home, g.away))
+            for hours in hours_for(model, "kalshi"):
+                if (gid, model, hours) in done:
+                    continue
+                x = dq[hours]
+                dec_at = tip - pd.Timedelta(hours=hours)
+                base = {"game_id": gid, "event_ticker": g.event_ticker, "model": model, "hours": hours,
+                        "tip": iso(tip), "decided_at": iso(x["ts"]) if x else iso(dec_at),
+                        "logged_at": iso(now), "source": "history"}
+                dec = dict(base)
+                if x:
+                    dec.update(h_bid=x["h_bid"], h_ask=x["h_ask"], a_bid=round(1 - x["h_ask"], 4),
+                               a_ask=round(1 - x["h_bid"], 4))
+                if pr.empty:
+                    dec["status"] = "not_in_ratings_data"
+                elif stale(pred, gid, dec_at):
+                    dec["status"] = "stale_ratings"
+                elif not x:
+                    dec["status"] = "no_valid_quote"
+                else:
+                    dec["status"] = "ok"
+                if not pr.empty:
+                    dec["p_home"] = round(float(pr.p_home.iloc[0]), 5)
+                append("decisions.csv", DEC_F, [dec])
+                if dec["status"] == "ok":
+                    q = {"h_ask": x["h_ask"], "a_ask": 1 - x["h_bid"], "h_mid": (x["h_bid"] + x["h_ask"]) / 2}
+                    bets = rule_bets("kalshi", model, hours, float(pr.p_home.iloc[0]), q, fee_on=True)
+                    append("bets.csv", BET_F, bet_rows(bets, model, base, g.home, g.away))
     return n
 
 
-# ---------------------------------------------------------------- OddsPapi (Novig, Polymarket US)
 def _norm(s):
     return bk._norm(str(s))
 
@@ -519,12 +542,12 @@ def venue_quote(op: pd.DataFrame, gid: int, book: str, at) -> dict | None:
 def decide_novig(preds: dict, games, tips, op: pd.DataFrame, now) -> int:
     if op.empty:
         return 0
-    bets = read("bets.csv", BET_F)
     decs = read("decisions.csv", DEC_F)
-    nov_done = set(zip(decs[decs.source.astype(str).str.startswith("novig")].game_id.astype("Int64"),
-                       decs[decs.source.astype(str).str.startswith("novig")].model))
-    k_dec = decs[decs.source.isin(["live", "history"])].drop_duplicates(["game_id", "model"])
-    k_at = {(int(r.game_id), r.model): pd.Timestamp(r.decided_at) for _, r in k_dec.iterrows()}
+    src = decs.source.astype(str)
+    nov_done = set(zip(decs[src == "novig_history"].game_id.astype("Int64"),
+                       decs[src == "novig_history"].model, decs[src == "novig_history"].hours))
+    k_dec = decs[src.isin(["live", "history"])].drop_duplicates(["game_id", "model", "hours"])
+    k_at = {(int(r.game_id), r.model, int(r.hours)): pd.Timestamp(r.decided_at) for _, r in k_dec.iterrows()}
     n = 0
     have_games = set(op.game_id)
     for _, g in games[games.target.astype(str) == "True"].iterrows():
@@ -533,35 +556,36 @@ def decide_novig(preds: dict, games, tips, op: pd.DataFrame, now) -> int:
         if tip is None or tip < START or gid not in have_games or now < tip + pd.Timedelta(hours=SETTLE_AFTER_H):
             continue
         for model, pred in preds.items():
-            if (gid, model) in nov_done:
-                continue
             pr = pred[pred.game_id == gid]
-            at = k_at.get((gid, model), tip - pd.Timedelta(hours=DECIDE_HOURS))
-            q = venue_quote(op, gid, "novig.us", at)
-            base = {"game_id": gid, "event_ticker": g.event_ticker, "model": model, "tip": iso(tip),
-                    "decided_at": iso(at), "logged_at": iso(now), "source": "novig_history"}
-            dec = dict(base)
-            if q:
-                dec.update(h_ask=round(q["h_ask"], 4), a_ask=round(q["a_ask"], 4))
-            if pr.empty:
-                dec["status"] = "not_in_ratings_data"
-            elif stale(pred, gid, tip - pd.Timedelta(hours=DECIDE_HOURS)):
-                dec["status"] = "stale_ratings"
-            elif not q:
-                dec["status"] = "no_novig_quote"
-            else:
-                dec["status"] = "ok"
-            if not pr.empty:
-                dec["p_home"] = round(float(pr.p_home.iloc[0]), 5)
-            append("decisions.csv", DEC_F, [dec])
-            n += 1
-            if dec["status"] == "ok":
-                b = rule_bets("novig", float(pr.p_home.iloc[0]), q, fee_on=False)
-                append("bets.csv", BET_F, bet_rows(b, model, base, g.home, g.away))
+            for hours in hours_for(model, "novig"):
+                if (gid, model, hours) in nov_done:
+                    continue
+                # same moment as the Kalshi decision for this game, else exactly `hours` before tip
+                at = k_at.get((gid, model, hours), tip - pd.Timedelta(hours=hours))
+                q = venue_quote(op, gid, "novig.us", at)
+                base = {"game_id": gid, "event_ticker": g.event_ticker, "model": model, "hours": hours,
+                        "tip": iso(tip), "decided_at": iso(at), "logged_at": iso(now), "source": "novig_history"}
+                dec = dict(base)
+                if q:
+                    dec.update(h_ask=round(q["h_ask"], 4), a_ask=round(q["a_ask"], 4))
+                if pr.empty:
+                    dec["status"] = "not_in_ratings_data"
+                elif stale(pred, gid, tip - pd.Timedelta(hours=hours)):
+                    dec["status"] = "stale_ratings"
+                elif not q:
+                    dec["status"] = "no_novig_quote"
+                else:
+                    dec["status"] = "ok"
+                if not pr.empty:
+                    dec["p_home"] = round(float(pr.p_home.iloc[0]), 5)
+                append("decisions.csv", DEC_F, [dec])
+                n += 1
+                if dec["status"] == "ok":
+                    b = rule_bets("novig", model, hours, float(pr.p_home.iloc[0]), q, fee_on=False)
+                    append("bets.csv", BET_F, bet_rows(b, model, base, g.home, g.away))
     return n
 
 
-# ---------------------------------------------------------------- report
 def tstat(x):
     x = pd.Series(x).dropna()
     return float(x.mean() / (x.std(ddof=1) / math.sqrt(len(x)))) if len(x) > 2 and x.std(ddof=1) > 0 else math.nan
@@ -610,24 +634,27 @@ def build_settled(preds: dict, espn: pd.DataFrame, games, tips, op) -> pd.DataFr
 
 
 def line_move(preds: dict) -> dict:
-    kq = read("kalshi_quotes.csv", KQ_F).dropna(subset=["dec_h_bid", "close_h_bid"])
+    kq = read("kalshi_quotes.csv", KQ_F)
     out = {}
     for model, pred in preds.items():
-        m = kq.merge(pred[["game_id", "p_home"]], on="game_id")
-        if len(m) < 10:
-            out[model] = {"games": len(m)}
-            continue
-        mid = (m.dec_h_bid + m.dec_h_ask) / 2
-        cl = (m.close_h_bid + m.close_h_ask) / 2
-        y = cl.map(lg) - mid.map(lg)
-        x = m.p_home.map(lg) - mid.map(lg)
-        X = np.column_stack([np.ones(len(x)), x])
-        beta, *_ = np.linalg.lstsq(X, y, rcond=None)
-        e = y - X @ beta
-        XtXi = np.linalg.inv(X.T @ X)
-        V = XtXi @ (X.T * e.to_numpy() ** 2) @ X @ XtXi * len(x) / (len(x) - 2)   # HC1
-        out[model] = {"games": int(len(m)), "slope": float(beta[1]), "t": float(beta[1] / math.sqrt(V[1, 1])),
-                      "moved_toward_model": float(((y * x) > 0).mean())}
+        for h in hours_for(model):
+            k = kq.dropna(subset=[f"dec{h}_h_bid", "close_h_bid"])
+            m = k.merge(pred[["game_id", "p_home"]], on="game_id")
+            key = f"{model} at {h}h"
+            if len(m) < 10:
+                out[key] = {"games": len(m)}
+                continue
+            mid = (m[f"dec{h}_h_bid"] + m[f"dec{h}_h_ask"]) / 2
+            cl = (m.close_h_bid + m.close_h_ask) / 2
+            y = cl.map(lg) - mid.map(lg)
+            x = m.p_home.map(lg) - mid.map(lg)
+            X = np.column_stack([np.ones(len(x)), x])
+            beta, *_ = np.linalg.lstsq(X, y, rcond=None)
+            e = (y - X @ beta).to_numpy()
+            XtXi = np.linalg.inv(X.T @ X)
+            V = XtXi @ (X.T * e ** 2) @ X @ XtXi * len(x) / (len(x) - 2)   # HC1
+            out[key] = {"games": int(len(m)), "slope": float(beta[1]), "t": float(beta[1] / math.sqrt(V[1, 1])),
+                        "moved_toward_model": float(((y * x) > 0).mean())}
     return out
 
 
@@ -640,13 +667,13 @@ def verdict(n, clv, t):
 def write_report(s: pd.DataFrame, lm: dict, now):
     decs = read("decisions.csv", DEC_F)
     lines = [f"# Paper trading report, NCAA women's basketball", "",
-             f"Updated {now:%Y-%m-%d %H:%M} UTC. Rules: [RULES-2026-11-30.md](RULES-2026-11-30.md). "
+             f"Updated {now:%Y-%m-%d %H:%M} UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). "
              "Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; "
              "a rule's verdict comes at 150 settled bets or season end.", "",
              "## Tally per rule", "",
              "| Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |",
              "|---|---|---|---|---|---|---|---|---|---|---|---|"]
-    for rule in [f"{r}@{m}" for m in MODEL_VERSIONS for r in RULES]:
+    for rule in [f"{r[0]}@{r[1]}" for r in RULES if r[1] in MODEL_VERSIONS]:
         x = s[s.rule == rule] if len(s) else pd.DataFrame()
         if x.empty:
             lines.append(f"| {rule} | 0 | 0 | | | | | | | | | waiting |")
@@ -663,18 +690,18 @@ def write_report(s: pd.DataFrame, lm: dict, now):
             f"{tstat(c):.2f}" if len(c) > 2 else "", f"{(c > 0).mean():.0%}" if len(c) else "",
             f"{ck.mean():+.2%}" if len(ck) else "", f"{(fl == 'True').mean():.0%} of {len(fl)}" if len(fl) else "",
             verdict(len(c), c.mean() if len(c) else 0, tstat(c)) + " |"]))
-    lines += ["", "## Is the market still moving toward the model? (all target games with a Kalshi quote 24h out)", ""]
+    lines += ["", "## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)", ""]
     for m, v in lm.items():
         if "slope" in v:
             lines.append(f"- {m}: {v['games']} games, slope {v['slope']:.2f} (t {v['t']:.1f}), "
                          f"price moved toward the model in {v['moved_toward_model']:.0%}. "
-                         "Last season: 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.")
+                         "Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.")
         else:
             lines.append(f"- {m}: {v['games']} games so far (need 10).")
     if len(decs):
-        lines += ["", "## Decisions logged", "", "| Source | Status | Games |", "|---|---|---|"]
-        for (src, stt), n in decs.groupby(["source", "status"]).size().items():
-            lines.append(f"| {src} | {stt} | {n} |")
+        lines += ["", "## Decisions logged", "", "| Model | Hours | Source | Status | Games |", "|---|---|---|---|---|"]
+        for (mdl, hrs, src, stt), n in decs.groupby(["model", "hours", "source", "status"]).size().items():
+            lines.append(f"| {mdl} | {hrs}h | {src} | {stt} | {n} |")
     lines += ["", "Columns and method: `paper/README.md`. Raw logs: `paper/log/`."]
     (PAPER_OUT / "REPORT.md").write_text("\n".join(lines) + "\n")
 
@@ -690,7 +717,14 @@ def run(offline: bool = False):
         download_results(now)
         espn = espn_days([(now + pd.Timedelta(days=d)).date() for d in range(-3, 3)])
         events = kalshi_open_events()
-    preds = {v: load_model(v).predict(RAW, espn) for v in MODEL_VERSIONS}
+    preds = {}
+    for v in MODEL_VERSIONS:
+        mod = load_model(v)
+        if hasattr(mod, "prepare") and not offline:
+            mod.prepare(RAW.parent, now)
+        elif hasattr(mod, "prepare"):
+            mod._cache["dir"] = RAW.parent / "v2root"
+        preds[v] = mod.predict(RAW, espn)
     pred0 = preds[MODEL_VERSIONS[0]]
     if not offline:
         print("registered", register(events, pred0, now))

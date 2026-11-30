@@ -19,6 +19,9 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+# each version ships its own ncaaw package: drop any other version's copy first
+for _m in [m for m in sys.modules if m == "ncaaw" or m.startswith("ncaaw.")]:
+    del sys.modules[_m]
 sys.path.insert(0, str(HERE))
 from ncaaw.data import build_games  # noqa: E402
 from ncaaw.elo import EloParams, run_elo  # noqa: E402
