@@ -128,6 +128,24 @@ def season_of(t: pd.Timestamp) -> int:
 
 
 # ---------------------------------------------------------------- data
+def fetch_file(url: str, dest: Path, tries: int = 4):
+    """Download with retries (GitHub release links sometimes fail with an expired
+    token). If every try fails, keep the cached copy when there is one."""
+    import time
+    for i in range(tries):
+        try:
+            tmp = dest.with_suffix(dest.suffix + ".part")
+            urllib.request.urlretrieve(url, tmp)
+            tmp.replace(dest)
+            return
+        except Exception as e:
+            print(f"  download failed ({i + 1}/{tries}) {dest.name}: {e}")
+            time.sleep(5 * (i + 1))
+    if not dest.exists():
+        raise RuntimeError(f"could not download {dest.name}")
+    print(f"  using cached {dest.name}")
+
+
 def download_results(now: pd.Timestamp):
     RAW.mkdir(parents=True, exist_ok=True)
     cur = season_of(now)
@@ -135,7 +153,7 @@ def download_results(now: pd.Timestamp):
         dest = RAW / f"wbb_schedule_{y}.parquet"
         if dest.exists() and y < cur:
             continue
-        urllib.request.urlretrieve(RELEASE.format(y), dest)
+        fetch_file(RELEASE.format(y), dest)
 
 
 def espn_days(days: list[dt.date]) -> pd.DataFrame:
@@ -748,13 +766,18 @@ def run(offline: bool = False):
         events = kalshi_open_events()
     preds = {}
     for v in MODEL_VERSIONS:
-        mod = load_model(v)
-        if hasattr(mod, "prepare") and not offline:
-            mod.prepare(RAW.parent, now)
-        elif hasattr(mod, "prepare"):
-            mod._cache["dir"] = RAW.parent / "v2root"
-        preds[v] = mod.predict(RAW, espn)
-    pred0 = preds[MODEL_VERSIONS[0]]
+        try:
+            mod = load_model(v)
+            if hasattr(mod, "prepare") and not offline:
+                mod.prepare(RAW.parent, now, fetch_file)
+            elif hasattr(mod, "prepare"):
+                mod._cache["dir"] = RAW.parent / "v2root"
+            preds[v] = mod.predict(RAW, espn)
+        except Exception as e:   # one model failing must not stop the others
+            print(f"MODEL {v} FAILED this run: {e!r}")
+    if not preds:
+        raise RuntimeError("no model produced predictions")
+    pred0 = next(iter(preds.values()))
     if not offline:
         print("registered", register(events + kalshi_recent_settled(now), pred0, now))
     games = read("games.csv", GAME_F)

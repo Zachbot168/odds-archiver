@@ -41,7 +41,7 @@ def _season(now):
     return now.year + 1 if now.month >= 7 else now.year
 
 
-def prepare(cache_dir, now):
+def prepare(cache_dir, now, fetch=None):
     """Player box scores for last season (once) and this season (every run)."""
     d = Path(cache_dir) / "v2root" / "data" / "raw_player"
     d.mkdir(parents=True, exist_ok=True)
@@ -49,7 +49,10 @@ def prepare(cache_dir, now):
     for y in (cur - 1, cur):
         dest = d / f"player_box_{y}.parquet"
         if y == cur or not dest.exists():
-            urllib.request.urlretrieve(BOX.format(y), dest)
+            if fetch:
+                fetch(BOX.format(y), dest)     # paper_trade.fetch_file: retries, keeps cache
+            else:
+                urllib.request.urlretrieve(BOX.format(y), dest)
     _cache["dir"] = Path(cache_dir) / "v2root"
 
 
