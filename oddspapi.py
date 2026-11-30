@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OddsPapi free tier: Pinnacle / Kalshi / DraftKings price history for NCAA women's basketball.
+"""OddsPapi free tier: Pinnacle / Novig / Polymarket US price history for NCAA women's basketball.
 
 Free-plan facts (OddsPapi docs, read 2026-11-30): 250 requests a month;
 /historical-odds does NOT use that quota, works only on finished fixtures,
@@ -37,7 +37,12 @@ BASE = "https://api.oddspapi.io/v4"
 UTC = dt.timezone.utc
 SPORT_ID = 11                 # basketball
 TOURNAMENT = 21384            # NCAA Women, Regular Season (per OddsPapi's own blog)
-BOOKS = "pinnacle,kalshi,draftkings"
+# Probe 2026-11-30: for NCAA women's games OddsPapi carries only exchanges and
+# prediction markets (Kalshi, Novig, Polymarket US, Polymarket, Fanatics Markets,
+# Crypto.com, Robinhood); Pinnacle and DraftKings appear on men's games only.
+# Kalshi already comes free from Kalshi itself, so spend the 3 slots on the
+# other two Illinois-legal exchanges plus Pinnacle for the occasional big game.
+BOOKS = "pinnacle,novig.us,polymarket.us"
 MARKET, HOME_OC, AWAY_OC = "111", "111", "112"   # winner incl. OT: 111 = participant1, 112 = participant2
 SPORT_KEY = "oddspapi_wncaab"
 _last_call: dict[str, float] = {}
