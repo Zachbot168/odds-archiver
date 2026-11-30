@@ -28,7 +28,7 @@ A bet row is never edited after it is written; git history shows when it was wri
 `bets.csv`: `rule` (name@model), `hours` (decision point), `decided_at` (time of the quote used), `logged_at`
 (when the row was written), `source`, `side`, `team`, `p` (model probability of the
 side), `price` (ask, before fee), `cost` (price plus Kalshi taker fee; no fee on Novig),
-`mid`, `edge` (p / cost - 1), `exp_clv` (GAP rules' expected CLV), `stake` (dollars),
+`mid`, `spread` (Kalshi ask minus bid at the decision; Novig overround), `edge` (p / cost - 1), `exp_clv` (GAP rules' expected CLV), `stake` (dollars),
 `contracts`, `depth` (contracts offered at the ask, live only), `fillable`.
 
 `settled.csv` adds `close_kalshi`, `close_novig`, `close_polymarket_us` (closing mid

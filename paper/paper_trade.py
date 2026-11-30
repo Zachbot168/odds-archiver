@@ -87,7 +87,7 @@ DEC_F = ["game_id", "event_ticker", "model", "hours", "tip", "decided_at", "logg
          "status", "p_home", "h_bid", "h_ask", "a_bid", "a_ask", "h_ask_size", "a_ask_size",
          "volume"]
 BET_F = ["rule", "model", "hours", "game_id", "event_ticker", "tip", "decided_at", "logged_at",
-         "source", "side", "team", "p", "price", "cost", "mid", "edge", "exp_clv", "stake",
+         "source", "side", "team", "p", "price", "cost", "mid", "spread", "edge", "exp_clv", "stake",
          "contracts", "depth", "fillable"]
 KQ_F = ["game_id", "event_ticker", "tip"] + \
     [f"dec{h}_{c}" for h in (24, 12) for c in ("ts", "h_bid", "h_ask")] + \
@@ -309,7 +309,8 @@ def rule_bets(venue: str, model: str, hours: int, p_home: float, q: dict, fee_on
         p = p_home if side == "home" else 1 - p_home
         mid = q["h_mid"] if side == "home" else 1 - q["h_mid"]
         cost = ask + (fee(ask) if fee_on else 0.0)
-        cands.append(dict(side=side, p=p, price=ask, cost=cost, mid=mid, edge=p / cost - 1,
+        spread = q["h_ask"] + q["a_ask"] - 1   # Kalshi: ask - bid; Novig: overround
+        cands.append(dict(side=side, p=p, price=ask, cost=cost, mid=mid, spread=spread, edge=p / cost - 1,
                           exp_clv=sg(lg(mid) + GAP_SLOPE * (lg(p) - lg(mid))) / cost - 1,
                           lg_gap=mid + LG_SHARE * (p - mid) - cost,
                           depth=q.get(f"{side[0]}_ask_size", math.nan)))
@@ -339,7 +340,7 @@ def bet_rows(bets: dict, model: str, base: dict, home: str, away: str) -> list[d
     rows = []
     for name, b in bets.items():
         r = dict(base, rule=f"{name}@{model}", model=model, team=home if b["side"] == "home" else away)
-        for k in ("side", "p", "price", "cost", "mid", "edge", "exp_clv", "stake", "contracts",
+        for k in ("side", "p", "price", "cost", "mid", "spread", "edge", "exp_clv", "stake", "contracts",
                   "depth", "fillable"):
             v = b[k]
             r[k] = round(v, 5) if isinstance(v, float) and v == v else ("" if isinstance(v, float) else v)
@@ -708,6 +709,16 @@ def write_report(s: pd.DataFrame, lm: dict, now):
             f"{tstat(c):.2f}" if len(c) > 2 else "", f"{(c > 0).mean():.0%}" if len(c) else "",
             f"{ck.mean():+.2%}" if len(ck) else "", f"{(fl == 'True').mean():.0%} of {len(fl)}" if len(fl) else "",
             verdict(len(c), c.mean() if len(c) else 0, tstat(c)) + " |"]))
+    if len(s) and "clv" in s:
+        lines += ["", "## Kalshi rules split by spread at the decision (tight = 2 cents or less)", "",
+                  "| Rule | Tight: bets, CLV, t | Wide: bets, CLV, t |", "|---|---|---|"]
+        k = s[s.rule.str.contains("-K@") & s.clv.notna()]
+        for rule, x in k.groupby("rule", sort=False):
+            cells = []
+            for part in (x[x.spread <= 0.0201], x[x.spread > 0.0201]):
+                t = tstat(part.clv)
+                cells.append(f"{len(part)}, {part.clv.mean():+.2%}, t {t:.2f}" if len(part) > 2 else f"{len(part)}")
+            lines.append(f"| {rule} | {cells[0]} | {cells[1]} |")
     lines += ["", "## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)", ""]
     for m, v in lm.items():
         if "slope" in v:
