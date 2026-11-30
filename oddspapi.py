@@ -51,6 +51,15 @@ SPORT_KEY = "oddspapi_wncaab"
 # Each entry: (sportId, [tournamentIds], output sport_key, bookmakers <= 3).
 LEAGUES = {
     "wncaab": (SPORT_ID, [TOURNAMENT], SPORT_KEY, BOOKS),
+    # Ice hockey (sportId 15), ids from `find` on 2026-11-30. Market ids for
+    # hockey are not confirmed, so these leagues write every base market
+    # (3-digit id) with market = "oddspapi_<id>" and outcome = OddsPapi outcomeId.
+    "shl": (15, [261], "oddspapi_shl", "pinnacle,draftkings,betrivers"),
+    "liiga": (15, [134], "oddspapi_liiga", "pinnacle,draftkings,betrivers"),
+    "del": (15, [225], "oddspapi_del", "pinnacle,draftkings,betrivers"),
+    "swiss_nl": (15, [128], "oddspapi_swiss_nl", "pinnacle,draftkings,betrivers"),
+    "czech_extraliga": (15, [237], "oddspapi_czech_extraliga", "pinnacle,draftkings,betrivers"),
+    "allsvenskan": (15, [416], "oddspapi_allsvenskan", "pinnacle,draftkings,betrivers"),
 }
 HOCKEY_NAMES = ["shl", "liiga", "del", "national league", "extraliga", "allsvenskan"]
 _last_call: dict[str, float] = {}
@@ -105,6 +114,8 @@ def fixtures(start: dt.date, end: dt.date, tournament=None) -> list[dict]:
 
 
 def history_rows(fx: dict, hist: dict, now: dt.datetime) -> list[dict]:
+    if SPORT_ID != 11:
+        return generic_rows(fx, hist, now)
     rows = []
     home, away = fx.get("participant1Name", ""), fx.get("participant2Name", "")
     tip = fx.get("startTime", "")
@@ -120,6 +131,25 @@ def history_rows(fx: dict, hist: dict, now: dt.datetime) -> list[dict]:
                              "market": "h2h", "outcome": name, "point": "", "price": s["price"],
                              "book_last_update": s.get("createdAt", ""),
                              "captured_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "tier": "history"})
+    return rows
+
+
+def generic_rows(fx: dict, hist: dict, now: dt.datetime) -> list[dict]:
+    rows = []
+    home, away = fx.get("participant1Name", ""), fx.get("participant2Name", "")
+    for slug, b in (hist.get("bookmakers") or {}).items():
+        for mid, m in (b.get("markets") or {}).items():
+            if len(str(mid)) != 3:
+                continue
+            for oc, o in (m.get("outcomes") or {}).items():
+                for snap in sorted((o.get("players") or {}).get("0") or [], key=lambda x: x.get("createdAt", "")):
+                    if not snap.get("price"):
+                        continue
+                    rows.append({"sport_key": SPORT_KEY, "event_id": fx["fixtureId"],
+                                 "commence_time": fx.get("startTime", ""), "home_team": home, "away_team": away,
+                                 "bookmaker": slug.split("+")[0], "market": f"oddspapi_{mid}", "outcome": oc,
+                                 "point": "", "price": snap["price"], "book_last_update": snap.get("createdAt", ""),
+                                 "captured_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "tier": "history"})
     return rows
 
 
