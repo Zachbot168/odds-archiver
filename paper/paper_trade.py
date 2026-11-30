@@ -201,6 +201,24 @@ def kalshi_open_events() -> list[dict]:
             return out
 
 
+def kalshi_recent_settled(now) -> list[dict]:
+    """Games settled in the last 3 days, as event dicts, so games that opened and
+    finished between runs (or before the workflow existed) still get registered."""
+    ev: dict[str, dict] = {}
+    cursor = None
+    while True:
+        p = {"series_ticker": SERIES, "status": "settled", "limit": 1000,
+             "min_close_ts": int((now - pd.Timedelta(days=3)).timestamp())}
+        if cursor:
+            p["cursor"] = cursor
+        j = fs._get(f"{fs.KALSHI}/markets", p)
+        for m in j.get("markets", []):
+            ev.setdefault(m["event_ticker"], {"event_ticker": m["event_ticker"], "markets": []})["markets"].append(m)
+        cursor = j.get("cursor")
+        if not cursor or not j.get("markets"):
+            return list(ev.values())
+
+
 def _f(v):
     try:
         v = float(v)
@@ -337,7 +355,7 @@ def register(events: list[dict], pred: pd.DataFrame, now) -> int:
     for ev in events:
         t = ev.get("event_ticker", "")
         d = bk.ticker_date(t)
-        if t in have or d is None or not (now.date() - dt.timedelta(days=1) <= d <= now.date() + dt.timedelta(days=3)):
+        if t in have or d is None or not (now.date() - dt.timedelta(days=3) <= d <= now.date() + dt.timedelta(days=3)):
             continue
         ms = ev.get("markets", [])
         names = [m.get("yes_sub_title") or m.get("title", "") for m in ms]
@@ -727,7 +745,7 @@ def run(offline: bool = False):
         preds[v] = mod.predict(RAW, espn)
     pred0 = preds[MODEL_VERSIONS[0]]
     if not offline:
-        print("registered", register(events, pred0, now))
+        print("registered", register(events + kalshi_recent_settled(now), pred0, now))
     games = read("games.csv", GAME_F)
     tips = current_tips(games, espn, pred0) if len(games) else pd.Series(dtype=object)
     if not offline:

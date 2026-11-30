@@ -8,7 +8,8 @@ archive's OddsPapi history.
 ## What each run does
 
 1. Registers open Kalshi NCAAW games and matches them to ESPN (`log/games.csv`).
-2. Live decision for target games 23 to 25 hours before tip: model probability, Kalshi
+2. Live decision for target games 23 to 25 hours before tip (and 11 to 13 hours for the
+   v2 12-hour rule): model probability, Kalshi
    bid/ask and size at that moment (`log/decisions.csv`, `source = live`), and a row in
    `log/bets.csv` for each Kalshi rule that fires.
 3. Three hours after tip: pulls Kalshi's 1-minute history for the 24-hour quote and the
@@ -40,8 +41,8 @@ Model versions live in `models/<version>/predict.py` and must expose
 `predict(raw_dir, espn_patch)` returning one row per game with `game_id, start,
 home_id, away_id, status, completed, target, home_win, p_home` (see `models/v1`).
 To paper trade a new version: copy its code and frozen settings into
-`models/v2/`, write a new dated rules file naming its rules (for example
-`R24-K@v2`), add its rules to `RULES` and the version to `MODEL_VERSIONS` in `paper_trade.py` **before** its
+`models/v3/`, write a new dated rules file naming its rules (for example
+`R24-K@v3`), add its rules to `RULES` and the version to `MODEL_VERSIONS` in `paper_trade.py` **before** its
 first decision. Each rule is pinned to one version, so tallies never mix versions.
 v1 and v2 both run for the whole season. A model may define `prepare(cache_dir, now)` to download extra data (v2 uses it for player box scores).
 
