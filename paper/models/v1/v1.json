@@ -1,0 +1,24 @@
+{
+ "elo_params": {
+  "k": 50.0,
+  "hca": 70.0,
+  "carry": 0.8,
+  "conf_w": 1.0,
+  "mov_exp": 0.8,
+  "new_d1": 1300.0,
+  "non_d1": 1050.0,
+  "early_k": 2.0,
+  "early_n": 8.0
+ },
+ "logit_coefs": {
+  "intercept": -0.04971594338724264,
+  "elo_diff_per400": 2.3497547873850224,
+  "home_court": 0.4184788885471822,
+  "elo_x_early": -0.3765179661471309
+ },
+ "fit_seasons": [
+  2022,
+  2026
+ ],
+ "fit_games": 19040
+}
