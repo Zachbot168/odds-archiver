@@ -1,0 +1,48 @@
+name: backfill-kalshi-ncaaw
+
+# One-off: run by hand from the Actions tab ("Run workflow"). Safe to re-run;
+# finished games are skipped.
+on:
+  workflow_dispatch:
+    inputs:
+      months:
+        description: "Space-separated YYYY-MM list (blank = every month Kalshi has)"
+        required: false
+        default: ""
+
+concurrency:
+  group: backfill-kalshi
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Backfill month by month, committing after each
+        env:
+          MONTHS_INPUT: ${{ github.event.inputs.months }}
+        run: |
+          git config user.name "odds-archiver"
+          git config user.email "odds-archiver@users.noreply.github.com"
+          months="$MONTHS_INPUT"
+          if [ -z "$months" ]; then
+            python backfill_kalshi.py --list | tee list.txt
+            months=$(grep '^MONTHS=' list.txt | cut -d= -f2)
+          fi
+          for m in $months; do
+            echo "=== $m ==="
+            python backfill_kalshi.py --month "$m"
+            git add data
+            if ! git diff --cached --quiet; then
+              git commit -q -m "backfill: kalshi ncaaw $m"
+              for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
+            fi
+          done
