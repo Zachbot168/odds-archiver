@@ -31,7 +31,10 @@ CFG = json.loads((HERE / "v1.json").read_text())
 def _apply_patch(g: pd.DataFrame, patch: pd.DataFrame) -> pd.DataFrame:
     if patch is None or patch.empty:
         return g
-    p = patch.set_index("game_id")
+    p = patch.drop_duplicates("game_id", keep="last").set_index("game_id")
+    for s in ("home", "away"):
+        g[f"{s}_score"] = g[f"{s}_score"].astype(float)
+    g["status_type_name"] = g.status_type_name.astype(object)
     idx = g.game_id.isin(p.index)
     gid = g.loc[idx, "game_id"]
     g.loc[idx, "status_type_name"] = p.loc[gid, "status"].to_numpy()
