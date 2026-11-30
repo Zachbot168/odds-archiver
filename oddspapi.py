@@ -144,12 +144,13 @@ def cmd_probe():
     print("NCAA women tournaments:", [(x.get("tournamentId"), x.get("tournamentName")) for x in women])
     end = dt.date.today() - dt.timedelta(days=1)
     fx = fixtures(end - dt.timedelta(days=3), end)
-    done = [f for f in fx if f.get("statusId") == 2]
-    print(f"fixtures last 4 days: {len(fx)}, finished {len(done)}; sample keys: {sorted(fx[0].keys()) if fx else None}")
+    done = [f for f in fx if f.get("statusId") == 2 and f.get("hasOdds")]
+    print(f"fixtures last 4 days: {len(fx)}, finished {sum(f.get('statusId') == 2 for f in fx)}, "
+          f"finished with odds {len(done)}")
     if fx:
         print("sample fixture:", {k: fx[0].get(k) for k in ("fixtureId", "startTime", "participant1Name", "participant2Name", "statusId", "hasOdds")})
-    for f in done[:2]:
-        for books in (BOOKS, "pinnacle+30,kalshi,draftkings"):
+    for f in done[:3]:
+        for books in (BOOKS, "fanduel,betmgm,bet365"):
             h = get("/historical-odds", fixtureId=f["fixtureId"], bookmakers=books) or {}
             bk = h.get("bookmakers") or {}
             summary = {}
