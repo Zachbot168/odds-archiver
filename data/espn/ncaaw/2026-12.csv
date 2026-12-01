@@ -46,6 +46,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401911497,ncaaw,2026-12-02T16:30Z,Western Carolina Catamounts,Gardner-Webb Runnin' Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401927057,ncaaw,2026-12-02T16:30Z,UNC Asheville Bulldogs,Warren Wilson Owls,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401919670,ncaaw,2026-12-02T17:00Z,Bradley Braves,Kent State Golden Flashes,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
+401923738,ncaaw,2026-12-02T17:00Z,Tulsa Golden Hurricane,Oklahoma Baptist Bison,0,0,STATUS_SCHEDULED,False,2026-12-01T15:23:14Z
 401920502,ncaaw,2026-12-02T18:00Z,Wyoming Cowgirls,Regis University REGIS UNIVERSITY,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401917733,ncaaw,2026-12-02T19:00Z,Pacific Tigers,UC Davis Aggies,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401919495,ncaaw,2026-12-02T20:00Z,Army Black Knights,Binghamton Bearcats,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
@@ -94,7 +95,6 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918469,ncaaw,2026-12-03T00:30Z,North Texas Mean Green,Baylor Bears,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401918893,ncaaw,2026-12-03T00:30Z,Wisconsin Badgers,Western Michigan Broncos,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401922833,ncaaw,2026-12-03T00:30Z,Stephen F. Austin Ladyjacks,Northwestern State Lady Demons,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
-401923738,ncaaw,2026-12-03T00:30Z,Tulsa Golden Hurricane,Oklahoma Baptist Bison,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401913837,ncaaw,2026-12-03T01:00Z,Rice Owls,Grambling Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401917732,ncaaw,2026-12-03T01:00Z,New Mexico State Aggies,Saint Mary's Gaels,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401918707,ncaaw,2026-12-03T01:00Z,Little Rock Trojans,Arkansas State Red Wolves,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
