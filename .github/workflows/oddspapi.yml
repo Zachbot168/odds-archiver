@@ -5,7 +5,7 @@ name: oddspapi
 # Manual: mode=probe (quick check) or mode=history with from/to dates (backfill).
 on:
   schedule:
-    - cron: "17 11 * * *"
+    - cron: "17 11 * * *" # test
   workflow_dispatch:
     inputs:
       mode: {description: "probe, find or history", default: "probe"}
