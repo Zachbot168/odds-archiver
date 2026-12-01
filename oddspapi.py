@@ -283,9 +283,12 @@ def cmd_slugtest():
     day = dt.date(2026, 2, 14)
     fx = [f for f in fixtures(day, day) if f.get("statusId") == 2][:3]
     for f in fx:
-        for books in ("kalshi", "novig.us", "novig", "polymarket.us", "polymarket", "pinnacle",
-                      "fanaticsmarkets", "crypto.com", "robinhood"):
-            h = get("/historical-odds", fixtureId=f["fixtureId"], bookmakers=books)
+        for books in ("polymarket.us", "polymarket", "fanaticsmarkets", "crypto.com", "robinhood", "pinnacle"):
+            try:
+                h = get("/historical-odds", fixtureId=f["fixtureId"], bookmakers=books)
+            except RuntimeError as e:
+                print(f"  {books}: {str(e)[:80]}")
+                continue
             bk = (h or {}).get("bookmakers") or {}
             n = sum(len(((m.get("outcomes") or {}).get(oc) or {}).get("players", {}).get("0") or [])
                     for b in bk.values() for mid, m in (b.get("markets") or {}).items() if mid == MARKET
