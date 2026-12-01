@@ -278,9 +278,24 @@ def cmd_find():
         print(f"  {n} ({x['tournamentId']}) books: {sorted(o.get('bookmakerOdds') or {})}")
 
 
+def cmd_slugtest():
+    """Which bookmaker slugs return history for NCAAW? (2 quota requests)"""
+    day = dt.date(2026, 2, 14)
+    fx = [f for f in fixtures(day, day) if f.get("statusId") == 2][:3]
+    for f in fx:
+        for books in ("kalshi", "novig.us", "novig", "polymarket.us", "polymarket", "pinnacle",
+                      "fanaticsmarkets", "crypto.com", "robinhood"):
+            h = get("/historical-odds", fixtureId=f["fixtureId"], bookmakers=books)
+            bk = (h or {}).get("bookmakers") or {}
+            n = sum(len(((m.get("outcomes") or {}).get(oc) or {}).get("players", {}).get("0") or [])
+                    for b in bk.values() for mid, m in (b.get("markets") or {}).items() if mid == MARKET
+                    for oc in (HOME_OC, AWAY_OC))
+            print(f"  {f['participant1Name'][:20]:<20} {books:<16} -> {'404/None' if h is None else list(bk)} snapshots={n}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["probe", "probe2", "history", "find"])
+    ap.add_argument("cmd", choices=["probe", "probe2", "history", "find", "slugtest"])
     ap.add_argument("--league", default="wncaab", help="key of LEAGUES (default wncaab)")
     ap.add_argument("--from", dest="start")
     ap.add_argument("--to", dest="end")
@@ -299,6 +314,8 @@ def main():
     SPORT_ID, TOURNAMENTS, SPORT_KEY, BOOKS = LEAGUES[leagues[0]]
     if a.cmd == "find":
         return cmd_find()
+    if a.cmd == "slugtest":
+        return cmd_slugtest()
     if a.cmd == "probe":
         return cmd_probe()
     if a.cmd == "probe2":
