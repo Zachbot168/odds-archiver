@@ -8,7 +8,7 @@ on:
     - cron: "17 11 * * *" # test
   workflow_dispatch:
     inputs:
-      mode: {description: "probe, find or history", default: "probe"}
+      mode: {description: "probe, find or history", default: "history"}
       league: {description: "league key in oddspapi.py LEAGUES", default: "wncaab"}
       from: {description: "YYYY-MM-DD (history backfill)", default: ""}
       to: {description: "YYYY-MM-DD (history backfill)", default: ""}
