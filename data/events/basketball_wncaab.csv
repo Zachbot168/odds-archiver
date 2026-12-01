@@ -1,4 +1,11 @@
 event_id,sport_key,commence_time,home_team,away_team,first_seen,last_seen
-03aba8ea895b0541fb94781e0b19c237,basketball_wncaab,2026-12-01T00:00:00Z,West Virginia Mountaineers,Coppin St Eagles,2026-11-30T21:05:22Z,
+2fc2092bfc8b0b753a00e7bfb8928de2,basketball_wncaab,2026-11-30T23:00:00Z,Marshall Thundering Herd,Ohio Bobcats,2026-12-01T00:17:56Z,
+3657198cffd1e9d5c9a35c9cb410bb04,basketball_wncaab,2026-11-30T23:00:00Z,Siena Saints,Cornell Big Red,2026-12-01T00:17:56Z,
+5a7ada548a81eb2a458172125e127cca,basketball_wncaab,2026-11-30T23:00:00Z,Maryland-Eastern Shore Hawks,Mt. St. Mary's Mountaineers,2026-12-01T00:17:56Z,
+5d508bbf0cb879af7aee8c870b3200bc,basketball_wncaab,2026-11-30T23:00:00Z,Navy Midshipmen,Old Dominion Monarchs,2026-12-01T00:17:56Z,
+803b96bf8d97805407b8fb1e2aeb419f,basketball_wncaab,2026-11-30T23:00:00Z,New Haven Chargers,Dartmouth Big Green,2026-12-01T00:17:56Z,
 1b482b7fffeb0874dd782974e40db279,basketball_wncaab,2026-12-01T00:00:00Z,Northwestern Wildcats,Illinois St Redbirds,2026-11-30T21:05:22Z,
-3d6d2d1047114fac13e5066a478e662c,basketball_wncaab,2026-12-01T00:00:00Z,Michigan Wolverines,Southern Indiana Screaming Eagles,2026-11-30T21:05:22Z,
+50519ef02eb063e63ffd87e518d2a73e,basketball_wncaab,2026-12-01T00:00:00Z,Sacred Heart Pioneers,Holy Cross Crusaders,2026-12-01T00:17:56Z,
+bb3be81157251d8b2d3ec6d491cbf601,basketball_wncaab,2026-12-01T00:00:00Z,San Francisco Dons,Grand Canyon Antelopes,2026-12-01T00:17:56Z,
+3d6d2d1047114fac13e5066a478e662c,basketball_wncaab,2026-12-01T00:00:59Z,Michigan Wolverines,Southern Indiana Screaming Eagles,2026-11-30T21:05:22Z,
+03aba8ea895b0541fb94781e0b19c237,basketball_wncaab,2026-12-01T00:02:48Z,West Virginia Mountaineers,Coppin St Eagles,2026-11-30T21:05:22Z,

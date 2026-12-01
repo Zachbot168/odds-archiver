@@ -69,14 +69,14 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918255,ncaaw,2026-11-29T23:00Z,SMU Mustangs,Virginia Cavaliers,73,63,STATUS_FINAL,False,2026-11-30T21:02:05Z
 401918886,ncaaw,2026-11-29T23:30Z,Columbia Lions,San Diego State Aztecs,61,51,STATUS_FINAL,True,2026-11-30T21:02:05Z
 401929191,ncaaw,2026-11-29T23:30Z,Tennessee Lady Volunteers,Houston Cougars,103,82,STATUS_FINAL,True,2026-11-30T21:02:05Z
-401909675,ncaaw,2026-11-30T22:00Z,Winthrop Eagles,Hampton Lady Pirates,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401917188,ncaaw,2026-11-30T22:00Z,Yale Bulldogs,Western Connecticut State Colonials,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401914495,ncaaw,2026-11-30T23:00Z,Siena Saints,Cornell Big Red,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401916167,ncaaw,2026-11-30T23:00Z,Maryland Eastern Shore Hawks,Mount St. Mary's Mountaineers,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401918613,ncaaw,2026-11-30T23:00Z,Alabama State Lady Hornets,Auburn Montgomery Senators,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401918662,ncaaw,2026-11-30T23:00Z,Marshall Thundering Herd,Ohio Bobcats,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401919468,ncaaw,2026-11-30T23:00Z,American University Eagles,Washington Adventist Shock,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401921396,ncaaw,2026-11-30T23:00Z,New Haven Chargers,Dartmouth Big Green,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401926089,ncaaw,2026-11-30T23:00Z,Navy Midshipmen,Old Dominion Monarchs,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401928195,ncaaw,2026-11-30T23:00Z,Chattanooga Mocs,King (TN) Tornado,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401930162,ncaaw,2026-11-30T23:00Z,Bryant Bulldogs,American International Yellow Jackets,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
+401909675,ncaaw,2026-11-30T22:00Z,Winthrop Eagles,Hampton Lady Pirates,45,65,STATUS_FINAL,False,2026-12-01T00:17:42Z
+401917188,ncaaw,2026-11-30T22:00Z,Yale Bulldogs,Western Connecticut State Colonials,85,34,STATUS_FINAL,False,2026-12-01T00:17:42Z
+401914495,ncaaw,2026-11-30T23:00Z,Siena Saints,Cornell Big Red,53,43,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
+401916167,ncaaw,2026-11-30T23:00Z,Maryland Eastern Shore Hawks,Mount St. Mary's Mountaineers,31,38,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
+401918613,ncaaw,2026-11-30T23:00Z,Alabama State Lady Hornets,Auburn Montgomery Senators,64,29,STATUS_END_PERIOD,False,2026-12-01T00:17:42Z
+401918662,ncaaw,2026-11-30T23:00Z,Marshall Thundering Herd,Ohio Bobcats,45,41,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
+401919468,ncaaw,2026-11-30T23:00Z,American University Eagles,Washington Adventist Shock,65,28,STATUS_END_PERIOD,False,2026-12-01T00:17:42Z
+401921396,ncaaw,2026-11-30T23:00Z,New Haven Chargers,Dartmouth Big Green,38,38,STATUS_END_PERIOD,False,2026-12-01T00:17:42Z
+401926089,ncaaw,2026-11-30T23:00Z,Navy Midshipmen,Old Dominion Monarchs,61,64,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
+401930162,ncaaw,2026-11-30T23:00Z,Bryant Bulldogs,American International Yellow Jackets,44,18,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
+401928195,ncaaw,2026-11-30T23:30Z,Chattanooga Mocs,King (TN) Tornado,42,16,STATUS_HALFTIME,False,2026-12-01T00:17:42Z
