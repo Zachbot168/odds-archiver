@@ -9,3 +9,6 @@ event_id,sport_key,commence_time,home_team,away_team,first_seen,last_seen
 bb3be81157251d8b2d3ec6d491cbf601,basketball_wncaab,2026-12-01T00:00:00Z,San Francisco Dons,Grand Canyon Antelopes,2026-12-01T00:17:56Z,
 3d6d2d1047114fac13e5066a478e662c,basketball_wncaab,2026-12-01T00:00:59Z,Michigan Wolverines,Southern Indiana Screaming Eagles,2026-11-30T21:05:22Z,
 03aba8ea895b0541fb94781e0b19c237,basketball_wncaab,2026-12-01T00:02:48Z,West Virginia Mountaineers,Coppin St Eagles,2026-11-30T21:05:22Z,
+25d16dffdaa5b90c2570618b193041f4,basketball_wncaab,2026-12-01T00:30:00Z,Middle Tennessee Blue Raiders,Lipscomb Bisons,2026-12-01T01:37:59Z,
+2a7ed61e1e343c40d05c113646f78933,basketball_wncaab,2026-12-01T00:30:00Z,Sam Houston St Bearkats,UT Rio Grande Valley Vaqueros,2026-12-01T01:37:59Z,
+298d12ef384250f3d79befa28049f144,basketball_wncaab,2026-12-01T01:00:00Z,Tarleton State Texans,East Texas A&M Lions,2026-12-01T01:37:59Z,

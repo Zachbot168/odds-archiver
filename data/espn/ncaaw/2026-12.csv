@@ -1,15 +1,15 @@
 game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,updated_at
-401907168,ncaaw,2026-12-01T00:00Z,West Virginia Mountaineers,Coppin State Eagles,18,8,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
-401917731,ncaaw,2026-12-01T00:00Z,San Francisco Dons,Grand Canyon Lopes,15,4,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
-401919441,ncaaw,2026-12-01T00:00Z,Sacred Heart Pioneers,Holy Cross Crusaders,6,11,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
-401919695,ncaaw,2026-12-01T00:00Z,Northwestern Wildcats,Illinois State Redbirds,10,13,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
-401927071,ncaaw,2026-12-01T00:00Z,Michigan Wolverines,Southern Indiana Screaming Eagles,22,12,STATUS_END_PERIOD,False,2026-12-01T00:17:42Z
-401927472,ncaaw,2026-12-01T00:00Z,Prairie View A&M Lady Panthers,UNT Dallas Trailblazers,19,12,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
-401929322,ncaaw,2026-12-01T00:00Z,Western Illinois Leathernecks,Hannibal LaGrange Trojans,13,13,STATUS_IN_PROGRESS,False,2026-12-01T00:17:42Z
-401916073,ncaaw,2026-12-01T00:30Z,Middle Tennessee Blue Raiders,Lipscomb Bisons,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401922845,ncaaw,2026-12-01T00:30Z,Sam Houston Bearkats,UT Rio Grande Valley Vaqueros,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401918437,ncaaw,2026-12-01T01:00Z,Tarleton State Texans,East Texas A&M Lions,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401923330,ncaaw,2026-12-01T01:00Z,Denver Pioneers,Colorado Christian Cougars,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
+401907168,ncaaw,2026-12-01T00:00Z,West Virginia Mountaineers,Coppin State Eagles,78,28,STATUS_IN_PROGRESS,False,2026-12-01T01:37:44Z
+401917731,ncaaw,2026-12-01T00:00Z,San Francisco Dons,Grand Canyon Lopes,61,49,STATUS_END_PERIOD,False,2026-12-01T01:37:44Z
+401919441,ncaaw,2026-12-01T00:00Z,Sacred Heart Pioneers,Holy Cross Crusaders,41,50,STATUS_IN_PROGRESS,False,2026-12-01T01:37:44Z
+401919695,ncaaw,2026-12-01T00:00Z,Northwestern Wildcats,Illinois State Redbirds,58,60,STATUS_IN_PROGRESS,False,2026-12-01T01:37:44Z
+401927071,ncaaw,2026-12-01T00:00Z,Michigan Wolverines,Southern Indiana Screaming Eagles,86,41,STATUS_IN_PROGRESS,False,2026-12-01T01:37:44Z
+401927472,ncaaw,2026-12-01T00:00Z,Prairie View A&M Lady Panthers,UNT Dallas Trailblazers,78,46,STATUS_IN_PROGRESS,False,2026-12-01T01:37:44Z
+401929322,ncaaw,2026-12-01T00:00Z,Western Illinois Leathernecks,Hannibal LaGrange Trojans,88,45,STATUS_END_PERIOD,False,2026-12-01T01:37:44Z
+401916073,ncaaw,2026-12-01T00:30Z,Middle Tennessee Blue Raiders,Lipscomb Bisons,51,17,STATUS_IN_PROGRESS,False,2026-12-01T01:37:44Z
+401922845,ncaaw,2026-12-01T00:30Z,Sam Houston Bearkats,UT Rio Grande Valley Vaqueros,33,27,STATUS_HALFTIME,False,2026-12-01T01:37:44Z
+401918437,ncaaw,2026-12-01T01:00Z,Tarleton State Texans,East Texas A&M Lions,15,16,STATUS_IN_PROGRESS,False,2026-12-01T01:37:44Z
+401923330,ncaaw,2026-12-01T01:00Z,Denver Pioneers,Colorado Christian Cougars,27,16,STATUS_IN_PROGRESS,False,2026-12-01T01:37:44Z
 401927015,ncaaw,2026-12-01T02:00Z,Utah Tech Trailblazers,Park University Gilbert Buccaneers,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
 401927841,ncaaw,2026-12-01T02:00Z,Long Beach State Beach,Hope International Royals,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
 401928313,ncaaw,2026-12-01T02:00Z,Oregon State Beavers,Southern Jaguars,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
