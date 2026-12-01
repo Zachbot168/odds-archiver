@@ -79,7 +79,8 @@ def get(path: str, **params):
         time.sleep(wait)
     params["apiKey"] = key()
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
-    for attempt in range(25):   # 429s are expected when two jobs share the key
+    attempt = 0
+    while attempt < 8:   # 429s don't count: the key is shared, so just wait our turn
         _last_call[path] = time.time()
         try:
             req = urllib.request.Request(url, headers=fs.UA)
@@ -89,16 +90,21 @@ def get(path: str, **params):
             body = e.read()[:300].decode("utf8", "replace")
             if e.code == 429:
                 try:
-                    ms = json.loads(body)["error"].get("retryMs", 5000)
+                    ms = json.loads(body)["error"].get("retryMs", 6000)
                 except Exception:
-                    ms = 5000
-                time.sleep(ms / 1000 + 0.5)
+                    ms = 6000
+                time.sleep(max(ms / 1000, SPACING.get(path, 1.1)) + 0.5)
                 continue
             if e.code == 404:
                 return None
+            if e.code >= 500:
+                attempt += 1
+                time.sleep(10 * attempt)
+                continue
             raise RuntimeError(f"OddsPapi {path} -> HTTP {e.code}: {body}") from None
         except urllib.error.URLError:
-            time.sleep(5 * (attempt + 1))
+            attempt += 1
+            time.sleep(5 * attempt)
     raise RuntimeError(f"OddsPapi {path} failed after retries")
 
 
