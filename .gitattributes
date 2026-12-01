@@ -1,0 +1,2 @@
+# Data CSVs are append-only; let parallel workflow runs merge by keeping both sides lines.
+data/**/*.csv merge=union

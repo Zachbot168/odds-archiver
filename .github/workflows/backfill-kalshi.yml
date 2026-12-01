@@ -56,7 +56,7 @@ jobs:
               git add data
               if ! git diff --cached --quiet; then
                 git commit -q -m "backfill: kalshi $series $m"
-                for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
+                for i in 1 2 3 4 5; do { git pull -q --rebase || { git rebase --abort; false; }; } && git push -q && break; sleep 10; done
               fi
             done
           done
