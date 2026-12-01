@@ -61,6 +61,11 @@ LEAGUES = {
     "czech_extraliga": (15, [237], "oddspapi_czech_extraliga", "pinnacle,draftkings,betrivers"),
     "allsvenskan": (15, [416], "oddspapi_allsvenskan", "pinnacle,draftkings,betrivers"),
 }
+# Tested 2026-12-01: for NCAA women's games OddsPapi history exists only for
+# Kalshi (which we already get free from Kalshi); novig.us, polymarket.us,
+# fanaticsmarkets, crypto.com, robinhood and pinnacle all return 404. So the
+# daily job pulls hockey only.
+DAILY = ["shl", "liiga", "del", "swiss_nl", "czech_extraliga", "allsvenskan"]
 HOCKEY_NAMES = ["shl", "liiga", "del", "national league", "extraliga", "allsvenskan"]
 _last_call: dict[str, float] = {}
 SPACING = {"/historical-odds": 5.2, "/fixtures": 2.2, "/odds": 0.6}

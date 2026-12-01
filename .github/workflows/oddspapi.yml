@@ -39,7 +39,7 @@ jobs:
         run: |
           if [ "$MODE" != "history" ]; then python oddspapi.py "$MODE" --league "$LEAGUE"; exit 0; fi
           if [ -n "$FROM" ]; then python oddspapi.py history --league "$LEAGUE" --from "$FROM" --to "${TO:-$(date -u +%F)}"
-          else for lg in $(python -c "import oddspapi; print(' '.join(oddspapi.LEAGUES))"); do python oddspapi.py history --league "$lg" --days 2; done; fi
+          else for lg in $(python -c "import oddspapi; print(' '.join(oddspapi.DAILY))"); do python oddspapi.py history --league "$lg" --days 2; done; fi
       - name: Commit
         if: always()
         run: |
