@@ -5,7 +5,7 @@ name: paper-trade
 # Kalshi history, score Novig from the oddspapi history, rebuild paper/REPORT.md.
 on:
   schedule:
-    - cron: "25 */2 * * *"
+    - cron: "25 */2 * * *" # test
   workflow_dispatch: {}
   push:                       # trial runs from the development branch: no commit
     branches: [claude/project-thread-82flwt]
