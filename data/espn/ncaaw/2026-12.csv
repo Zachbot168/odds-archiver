@@ -36,13 +36,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918787,ncaaw,2026-12-02T01:00Z,Nebraska Cornhuskers,Omaha Mavericks,81,38,STATUS_FINAL,False,2026-12-02T03:00:35Z
 401903560,ncaaw,2026-12-02T02:00Z,Nevada Wolf Pack,Washington State Cougars,57,56,STATUS_FINAL,False,2026-12-02T04:30:29Z
 401918936,ncaaw,2026-12-02T02:00Z,Utah Utes,Utah State Aggies,76,53,STATUS_FINAL,False,2026-12-02T04:00:32Z
-401913906,ncaaw,2026-12-02T16:00Z,West Georgia Wolves,West Florida Argonauts,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
-401915696,ncaaw,2026-12-02T16:00Z,Manhattan Jaspers,Le Moyne Dolphins,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
-401916190,ncaaw,2026-12-02T16:00Z,Cincinnati Bearcats,Bellarmine Knights,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
-401918514,ncaaw,2026-12-02T16:00Z,Eastern Kentucky Colonels,Presbyterian Blue Hose,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
-401919704,ncaaw,2026-12-02T16:00Z,Indiana State Sycamores,SIU Edwardsville Cougars,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
-401927921,ncaaw,2026-12-02T16:00Z,Charleston Cougars,LaGrange Panthers,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
-401927991,ncaaw,2026-12-02T16:00Z,Mercer Bears,Jacksonville State Gamecocks,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
+401913906,ncaaw,2026-12-02T16:00Z,West Georgia Wolves,West Florida Argonauts,27,19,STATUS_IN_PROGRESS,False,2026-12-02T16:30:31Z
+401915696,ncaaw,2026-12-02T16:00Z,Manhattan Jaspers,Le Moyne Dolphins,27,33,STATUS_IN_PROGRESS,False,2026-12-02T16:30:31Z
+401916190,ncaaw,2026-12-02T16:00Z,Cincinnati Bearcats,Bellarmine Knights,29,12,STATUS_IN_PROGRESS,False,2026-12-02T16:30:31Z
+401918514,ncaaw,2026-12-02T16:00Z,Eastern Kentucky Colonels,Presbyterian Blue Hose,27,18,STATUS_IN_PROGRESS,False,2026-12-02T16:30:31Z
+401919704,ncaaw,2026-12-02T16:00Z,Indiana State Sycamores,SIU Edwardsville Cougars,13,12,STATUS_IN_PROGRESS,False,2026-12-02T16:30:31Z
+401927921,ncaaw,2026-12-02T16:00Z,Charleston Cougars,LaGrange Panthers,29,9,STATUS_IN_PROGRESS,False,2026-12-02T16:30:31Z
+401927991,ncaaw,2026-12-02T16:00Z,Mercer Bears,Jacksonville State Gamecocks,15,10,STATUS_IN_PROGRESS,False,2026-12-02T16:30:31Z
 401911497,ncaaw,2026-12-02T16:30Z,Western Carolina Catamounts,Gardner-Webb Runnin' Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401927057,ncaaw,2026-12-02T16:30Z,UNC Asheville Bulldogs,Warren Wilson Owls,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401919670,ncaaw,2026-12-02T17:00Z,Bradley Braves,Kent State Golden Flashes,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
