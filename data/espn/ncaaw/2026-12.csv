@@ -40,14 +40,14 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401915696,ncaaw,2026-12-02T16:00Z,Manhattan Jaspers,Le Moyne Dolphins,54,75,STATUS_FINAL,False,2026-12-02T18:00:39Z
 401916190,ncaaw,2026-12-02T16:00Z,Cincinnati Bearcats,Bellarmine Knights,75,42,STATUS_FINAL,False,2026-12-02T18:00:39Z
 401918514,ncaaw,2026-12-02T16:00Z,Eastern Kentucky Colonels,Presbyterian Blue Hose,63,51,STATUS_FINAL,False,2026-12-02T18:00:39Z
-401919704,ncaaw,2026-12-02T16:00Z,Indiana State Sycamores,SIU Edwardsville Cougars,76,62,STATUS_IN_PROGRESS,False,2026-12-02T18:00:39Z
+401919704,ncaaw,2026-12-02T16:00Z,Indiana State Sycamores,SIU Edwardsville Cougars,80,65,STATUS_FINAL,False,2026-12-02T18:30:34Z
 401927921,ncaaw,2026-12-02T16:00Z,Charleston Cougars,LaGrange Panthers,95,33,STATUS_FINAL,False,2026-12-02T18:00:39Z
 401927991,ncaaw,2026-12-02T16:00Z,Mercer Bears,Jacksonville State Gamecocks,54,46,STATUS_FINAL,False,2026-12-02T18:00:39Z
-401911497,ncaaw,2026-12-02T16:30Z,Western Carolina Catamounts,Gardner-Webb Runnin' Bulldogs,67,51,STATUS_IN_PROGRESS,False,2026-12-02T18:00:39Z
-401927057,ncaaw,2026-12-02T16:30Z,UNC Asheville Bulldogs,Warren Wilson Owls,56,4,STATUS_IN_PROGRESS,False,2026-12-02T18:00:39Z
-401919670,ncaaw,2026-12-02T17:00Z,Bradley Braves,Kent State Golden Flashes,41,25,STATUS_IN_PROGRESS,False,2026-12-02T18:00:39Z
-401923738,ncaaw,2026-12-02T17:00Z,Tulsa Golden Hurricane,Oklahoma Baptist Bison,57,19,STATUS_IN_PROGRESS,False,2026-12-02T18:00:39Z
-401920502,ncaaw,2026-12-02T18:00Z,Wyoming Cowgirls,Regis University REGIS UNIVERSITY,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
+401911497,ncaaw,2026-12-02T16:30Z,Western Carolina Catamounts,Gardner-Webb Runnin' Bulldogs,76,62,STATUS_FINAL,False,2026-12-02T18:30:34Z
+401927057,ncaaw,2026-12-02T16:30Z,UNC Asheville Bulldogs,Warren Wilson Owls,86,6,STATUS_FINAL,False,2026-12-02T18:30:34Z
+401919670,ncaaw,2026-12-02T17:00Z,Bradley Braves,Kent State Golden Flashes,53,41,STATUS_IN_PROGRESS,False,2026-12-02T18:30:34Z
+401923738,ncaaw,2026-12-02T17:00Z,Tulsa Golden Hurricane,Oklahoma Baptist Bison,79,36,STATUS_IN_PROGRESS,False,2026-12-02T18:30:34Z
+401920502,ncaaw,2026-12-02T18:00Z,Wyoming Cowgirls,Regis University REGIS UNIVERSITY,31,5,STATUS_IN_PROGRESS,False,2026-12-02T18:30:34Z
 401917733,ncaaw,2026-12-02T19:00Z,Pacific Tigers,UC Davis Aggies,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401919495,ncaaw,2026-12-02T20:00Z,Army Black Knights,Binghamton Bearcats,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401913890,ncaaw,2026-12-02T21:00Z,South Carolina Upstate Spartans,Queens University Royals,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
