@@ -18,17 +18,21 @@ def show(name, url, p=None, n=1500):
     txt = json.dumps(j)[:n] if not isinstance(j, str) else j
     print(f"\n### {name} [{s}] {url} {p or ''}\n{txt}")
     return j
-now = int(time.time())
-show("series", f"{K}/series", {"limit": 2})
-show("historical cutoff", f"{K}/historical/cutoff")
-show("markets settled", f"{K}/markets", {"status": "settled", "limit": 2, "series_ticker": "KXHIGHNY"})
-j = show("events open nested", f"{K}/events", {"status": "open", "limit": 2, "with_nested_markets": "true"}, 3000)
-show("batch candles", f"{K}/markets/candlesticks", {"market_tickers": "KXHIGHNY-25DEC01-B45.5", "start_ts": now-86400*400, "end_ts": now, "period_interval": 1440})
-show("hist markets", f"{K}/historical/markets", {"limit": 2, "series_ticker": "KXHIGHNY"})
-# Polymarket international (data only) and Polymarket US
-G = "https://gamma-api.polymarket.com"
-show("pm gamma markets closed", f"{G}/markets", {"closed": "true", "limit": 1, "order": "volumeNum", "ascending": "false"}, 2500)
-show("pm gamma tags", f"{G}/tags", {"limit": 5})
-show("pm clob prices-history", "https://clob.polymarket.com/prices-history", {"market": "0", "interval": "1d"})
-for u in ["https://api.polymarket.us/v1/markets", "https://gateway.polymarket.us/v1/markets", "https://polymarket.us/api/markets", "https://api.polymarket.us/", "https://gateway.polymarket.us/", "https://polymarket.us/"]:
-    show("pmus " + u, u, None, 600)
+def main():
+    now = int(time.time())
+    show("series", f"{K}/series", {"limit": 2})
+    show("historical cutoff", f"{K}/historical/cutoff")
+    show("markets settled", f"{K}/markets", {"status": "settled", "limit": 2, "series_ticker": "KXHIGHNY"})
+    j = show("events open nested", f"{K}/events", {"status": "open", "limit": 2, "with_nested_markets": "true"}, 3000)
+    show("batch candles", f"{K}/markets/candlesticks", {"market_tickers": "KXHIGHNY-25DEC01-B45.5", "start_ts": now-86400*400, "end_ts": now, "period_interval": 1440})
+    show("hist markets", f"{K}/historical/markets", {"limit": 2, "series_ticker": "KXHIGHNY"})
+    # Polymarket international (data only) and Polymarket US
+    G = "https://gamma-api.polymarket.com"
+    show("pm gamma markets closed", f"{G}/markets", {"closed": "true", "limit": 1, "order": "volumeNum", "ascending": "false"}, 2500)
+    show("pm gamma tags", f"{G}/tags", {"limit": 5})
+    show("pm clob prices-history", "https://clob.polymarket.com/prices-history", {"market": "0", "interval": "1d"})
+    for u in ["https://api.polymarket.us/v1/markets", "https://gateway.polymarket.us/v1/markets", "https://polymarket.us/api/markets", "https://api.polymarket.us/", "https://gateway.polymarket.us/", "https://polymarket.us/"]:
+        show("pmus " + u, u, None, 600)
+
+if __name__ == "__main__":
+    main()
