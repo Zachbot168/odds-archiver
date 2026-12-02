@@ -48,5 +48,5 @@ jobs:
           git add data || true
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "oddspapi: $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3 4 5; do { git pull -q --rebase || { git rebase --abort; false; }; } && git push -q && exit 0; sleep 10; done
+          for i in 1 2 3 4 5; do { git pull -q --rebase -X ours || { git rebase --abort; false; }; } && git push -q && exit 0; sleep 10; done
           exit 1
