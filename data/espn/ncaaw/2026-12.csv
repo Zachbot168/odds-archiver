@@ -34,8 +34,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401920009,ncaaw,2026-12-02T00:30Z,Southeast Missouri State Redhawks,Southern Illinois Salukis,59,69,STATUS_FINAL,False,2026-12-02T02:30:37Z
 401918744,ncaaw,2026-12-02T01:00Z,South Dakota Coyotes,Waldorf Warriors,93,22,STATUS_FINAL,False,2026-12-02T03:00:35Z
 401918787,ncaaw,2026-12-02T01:00Z,Nebraska Cornhuskers,Omaha Mavericks,81,38,STATUS_FINAL,False,2026-12-02T03:00:35Z
-401903560,ncaaw,2026-12-02T02:00Z,Nevada Wolf Pack,Washington State Cougars,38,47,STATUS_IN_PROGRESS,False,2026-12-02T03:30:29Z
-401918936,ncaaw,2026-12-02T02:00Z,Utah Utes,Utah State Aggies,66,42,STATUS_IN_PROGRESS,False,2026-12-02T03:30:29Z
+401903560,ncaaw,2026-12-02T02:00Z,Nevada Wolf Pack,Washington State Cougars,57,56,STATUS_IN_PROGRESS,False,2026-12-02T04:00:32Z
+401918936,ncaaw,2026-12-02T02:00Z,Utah Utes,Utah State Aggies,76,53,STATUS_FINAL,False,2026-12-02T04:00:32Z
 401913906,ncaaw,2026-12-02T16:00Z,West Georgia Wolves,West Florida Argonauts,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401915696,ncaaw,2026-12-02T16:00Z,Manhattan Jaspers,Le Moyne Dolphins,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401916190,ncaaw,2026-12-02T16:00Z,Cincinnati Bearcats,Bellarmine Knights,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
