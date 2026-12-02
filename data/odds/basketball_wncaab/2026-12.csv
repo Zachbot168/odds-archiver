@@ -37,3 +37,35 @@ basketball_wncaab,9f4fdc6140149c1f67e159c0f62d3f0a,2026-12-02T00:00:00Z,Drake Bu
 basketball_wncaab,9f4fdc6140149c1f67e159c0f62d3f0a,2026-12-02T00:00:00Z,Drake Bulldogs,Iowa Hawkeyes,novig,h2h,Iowa Hawkeyes,,1.0,2026-12-01T23:30:31Z,2026-12-01T23:30:44Z,close
 basketball_wncaab,c9ef42334cc3ea94ebfe8134b21032bb,2026-12-02T01:05:00Z,Nebraska Cornhuskers,Omaha Mavericks,kalshi,h2h,Nebraska Cornhuskers,,1.0,2026-12-02T00:30:36Z,2026-12-02T00:30:44Z,close
 basketball_wncaab,c9ef42334cc3ea94ebfe8134b21032bb,2026-12-02T01:05:00Z,Nebraska Cornhuskers,Omaha Mavericks,kalshi,h2h,Omaha Mavericks,,100.0,2026-12-02T00:30:36Z,2026-12-02T00:30:44Z,close
+basketball_wncaab,628c2fac1c0904a1cfd5d00519373119,2026-12-02T23:30:00Z,Ohio State Buckeyes,Akron Zips,kalshi,h2h,Akron Zips,,100.0,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,628c2fac1c0904a1cfd5d00519373119,2026-12-02T23:30:00Z,Ohio State Buckeyes,Akron Zips,kalshi,h2h,Ohio State Buckeyes,,1.0,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,e555250a05524c87c1def04fc2434e41,2026-12-02T23:30:00Z,UConn Huskies,UNLV Rebels,kalshi,h2h,UConn Huskies,,1.0,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,e555250a05524c87c1def04fc2434e41,2026-12-02T23:30:00Z,UConn Huskies,UNLV Rebels,kalshi,h2h,UNLV Rebels,,100.0,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:15:00Z,North Carolina Tar Heels,LSU Tigers,draftkings,h2h,LSU Tigers,,1.12,2026-12-02T14:29:52Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:15:00Z,North Carolina Tar Heels,LSU Tigers,draftkings,h2h,North Carolina Tar Heels,,6.75,2026-12-02T14:29:52Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:15:00Z,North Carolina Tar Heels,LSU Tigers,kalshi,h2h,LSU Tigers,,1.12,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:15:00Z,North Carolina Tar Heels,LSU Tigers,kalshi,h2h,North Carolina Tar Heels,,8.33,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:15:00Z,North Carolina Tar Heels,LSU Tigers,novig,h2h,LSU Tigers,,1.11,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:15:00Z,North Carolina Tar Heels,LSU Tigers,novig,h2h,North Carolina Tar Heels,,8.0,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,draftkings,h2h,NC State Wolfpack,,1.77,2026-12-02T14:29:52Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,draftkings,h2h,Ole Miss Rebels,,2.1,2026-12-02T14:29:52Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,kalshi,h2h,NC State Wolfpack,,1.75,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,kalshi,h2h,Ole Miss Rebels,,2.22,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,novig,h2h,NC State Wolfpack,,1.74,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,novig,h2h,Ole Miss Rebels,,2.13,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,draftkings,h2h,Baylor Bears,,1.01,2026-12-02T14:29:52Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,draftkings,h2h,North Texas Mean Green,,23.0,2026-12-02T14:29:52Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,kalshi,h2h,Baylor Bears,,1.04,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,kalshi,h2h,North Texas Mean Green,,20.0,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,novig,h2h,Baylor Bears,,1.04,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,novig,h2h,North Texas Mean Green,,15.38,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,8089ebf44a02fa40959654809304b0b7,2026-12-03T01:00:00Z,Minnesota Golden Gophers,St. Thomas (MN) Tommies,kalshi,h2h,Minnesota Golden Gophers,,1.01,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,8089ebf44a02fa40959654809304b0b7,2026-12-03T01:00:00Z,Minnesota Golden Gophers,St. Thomas (MN) Tommies,kalshi,h2h,St. Thomas (MN) Tommies,,50.0,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,8089ebf44a02fa40959654809304b0b7,2026-12-03T01:00:00Z,Minnesota Golden Gophers,St. Thomas (MN) Tommies,novig,h2h,Minnesota Golden Gophers,,1.0,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,8089ebf44a02fa40959654809304b0b7,2026-12-03T01:00:00Z,Minnesota Golden Gophers,St. Thomas (MN) Tommies,novig,h2h,St. Thomas (MN) Tommies,,47.62,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,40ae36ad2434abce35c82b81f953addc,2026-12-03T02:15:00Z,Texas Longhorns,Louisville Cardinals,draftkings,h2h,Louisville Cardinals,,4.2,2026-12-02T14:29:52Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,40ae36ad2434abce35c82b81f953addc,2026-12-03T02:15:00Z,Texas Longhorns,Louisville Cardinals,draftkings,h2h,Texas Longhorns,,1.24,2026-12-02T14:29:52Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,40ae36ad2434abce35c82b81f953addc,2026-12-03T02:15:00Z,Texas Longhorns,Louisville Cardinals,kalshi,h2h,Louisville Cardinals,,3.85,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,40ae36ad2434abce35c82b81f953addc,2026-12-03T02:15:00Z,Texas Longhorns,Louisville Cardinals,kalshi,h2h,Texas Longhorns,,1.3,2026-12-02T14:30:47Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,40ae36ad2434abce35c82b81f953addc,2026-12-03T02:15:00Z,Texas Longhorns,Louisville Cardinals,novig,h2h,Louisville Cardinals,,3.57,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
+basketball_wncaab,40ae36ad2434abce35c82b81f953addc,2026-12-03T02:15:00Z,Texas Longhorns,Louisville Cardinals,novig,h2h,Texas Longhorns,,1.3,2026-12-02T14:30:40Z,2026-12-02T14:30:47Z,early
