@@ -48,8 +48,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401919670,ncaaw,2026-12-02T17:00Z,Bradley Braves,Kent State Golden Flashes,63,57,STATUS_FINAL,False,2026-12-02T19:00:37Z
 401923738,ncaaw,2026-12-02T17:00Z,Tulsa Golden Hurricane,Oklahoma Baptist Bison,90,46,STATUS_FINAL,False,2026-12-02T19:00:37Z
 401920502,ncaaw,2026-12-02T18:00Z,Wyoming Cowgirls,Regis University REGIS UNIVERSITY,73,34,STATUS_FINAL,False,2026-12-02T20:00:39Z
-401917733,ncaaw,2026-12-02T19:00Z,Pacific Tigers,UC Davis Aggies,24,30,STATUS_IN_PROGRESS,False,2026-12-02T20:00:39Z
-401919495,ncaaw,2026-12-02T20:00Z,Army Black Knights,Binghamton Bearcats,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
+401917733,ncaaw,2026-12-02T19:00Z,Pacific Tigers,UC Davis Aggies,51,48,STATUS_IN_PROGRESS,False,2026-12-02T20:30:34Z
+401919495,ncaaw,2026-12-02T20:00Z,Army Black Knights,Binghamton Bearcats,16,6,STATUS_IN_PROGRESS,False,2026-12-02T20:30:34Z
 401913890,ncaaw,2026-12-02T21:00Z,South Carolina Upstate Spartans,Queens University Royals,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401913792,ncaaw,2026-12-02T21:30Z,NJIT Highlanders,Monmouth Hawks,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
 401906896,ncaaw,2026-12-02T22:00Z,Florida Gators,Miami Hurricanes,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
