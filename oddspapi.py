@@ -51,6 +51,9 @@ SPORT_KEY = "oddspapi_wncaab"
 # Each entry: (sportId, [tournamentIds], output sport_key, bookmakers <= 3).
 LEAGUES = {
     "wncaab": (SPORT_ID, [TOURNAMENT], SPORT_KEY, BOOKS),
+    # NCAA men's basketball regular season (id 648, see cmd_probe2). Pinnacle
+    # prices it, so it anchors the Pinnacle-vs-exchange value test (2026-12-02).
+    "ncaam": (11, [648], "oddspapi_ncaam", "pinnacle,novig.us,polymarket.us"),
     # Ice hockey (sportId 15), ids from `find` on 2026-11-30. Market ids for
     # hockey are not confirmed, so these leagues write every base market
     # (3-digit id) with market = "oddspapi_<id>" and outcome = OddsPapi outcomeId.
