@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-02 11:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-02 13:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -29,8 +29,8 @@ Updated 2026-12-02 11:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 ## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)
 
 - v1 at 24h: 12 games, slope 0.08 (t 0.6), price moved toward the model in 42%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 24h: 12 games, slope 0.18 (t 1.6), price moved toward the model in 42%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 12h: 12 games, slope 0.16 (t 1.5), price moved toward the model in 42%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 24h: 12 games, slope 0.19 (t 1.5), price moved toward the model in 33%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 12h: 12 games, slope 0.15 (t 1.1), price moved toward the model in 42%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
 
@@ -40,8 +40,8 @@ Updated 2026-12-02 11:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 | v1 | 24h | live | no_valid_quote | 1 |
 | v1 | 24h | live | ok | 13 |
 | v2 | 12h | history | ok | 12 |
-| v2 | 12h | live | no_valid_quote | 5 |
-| v2 | 12h | live | ok | 27 |
+| v2 | 12h | live | no_valid_quote | 7 |
+| v2 | 12h | live | ok | 32 |
 | v2 | 24h | history | ok | 7 |
 | v2 | 24h | live | no_valid_quote | 1 |
 | v2 | 24h | live | ok | 13 |
