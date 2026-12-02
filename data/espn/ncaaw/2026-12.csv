@@ -19,19 +19,19 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918546,ncaaw,2026-12-01T17:00Z,Abilene Christian Wildcats,McMurry War Hawks,111,33,STATUS_FINAL,False,2026-12-01T19:30:29Z
 401919713,ncaaw,2026-12-01T17:00Z,UAB Blazers,Murray State Racers,81,86,STATUS_FINAL,False,2026-12-01T19:30:29Z
 401925626,ncaaw,2026-12-01T22:00Z,North Carolina Central Eagles,Carolina University Bruins,96,55,STATUS_FINAL,False,2026-12-02T00:00:33Z
-401920248,ncaaw,2026-12-01T23:00Z,Air Force Falcons,Chadron State Eagles,83,35,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401918921,ncaaw,2026-12-01T23:30Z,Maryland Terrapins,Ball State Cardinals,30,32,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401913868,ncaaw,2026-12-02T00:00Z,South Florida Bulls,Arkansas-Pine Bluff Golden Lions,26,14,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401918945,ncaaw,2026-12-02T00:00Z,Texas Tech Lady Raiders,Texas Southern Tigers,21,11,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401919678,ncaaw,2026-12-02T00:00Z,Drake Bulldogs,Iowa Hawkeyes,21,27,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401923437,ncaaw,2026-12-02T00:00Z,Alcorn State Lady Braves,Rust Bearcats,25,15,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401927090,ncaaw,2026-12-02T00:00Z,Stetson Hatters,Florida A&M Rattlers,13,14,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401927462,ncaaw,2026-12-02T00:00Z,Evansville Purple Aces,North Alabama Lions,18,14,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401927952,ncaaw,2026-12-02T00:00Z,Lindenwood Lions,Hannibal LaGrange Trojans,12,8,STATUS_IN_PROGRESS,False,2026-12-02T00:30:28Z
-401927968,ncaaw,2026-12-02T00:00Z,North Carolina A&T Aggies,Bowling Green Falcons,19,19,STATUS_END_PERIOD,False,2026-12-02T00:30:28Z
-401906988,ncaaw,2026-12-02T00:30Z,Kansas State Wildcats,Central Arkansas Sugar Bears,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401907054,ncaaw,2026-12-02T00:30Z,Oklahoma State Cowgirls,Oral Roberts Golden Eagles,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
-401920009,ncaaw,2026-12-02T00:30Z,Southeast Missouri State Redhawks,Southern Illinois Salukis,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
+401920248,ncaaw,2026-12-01T23:00Z,Air Force Falcons,Chadron State Eagles,98,57,STATUS_FINAL,False,2026-12-02T01:00:33Z
+401918921,ncaaw,2026-12-01T23:30Z,Maryland Terrapins,Ball State Cardinals,60,56,STATUS_IN_PROGRESS,False,2026-12-02T01:00:33Z
+401913868,ncaaw,2026-12-02T00:00Z,South Florida Bulls,Arkansas-Pine Bluff Golden Lions,44,23,STATUS_HALFTIME,False,2026-12-02T01:00:33Z
+401918945,ncaaw,2026-12-02T00:00Z,Texas Tech Lady Raiders,Texas Southern Tigers,48,29,STATUS_HALFTIME,False,2026-12-02T01:00:33Z
+401919678,ncaaw,2026-12-02T00:00Z,Drake Bulldogs,Iowa Hawkeyes,32,42,STATUS_IN_PROGRESS,False,2026-12-02T01:00:33Z
+401923437,ncaaw,2026-12-02T00:00Z,Alcorn State Lady Braves,Rust Bearcats,36,21,STATUS_HALFTIME,False,2026-12-02T01:00:33Z
+401927090,ncaaw,2026-12-02T00:00Z,Stetson Hatters,Florida A&M Rattlers,19,23,STATUS_HALFTIME,False,2026-12-02T01:00:33Z
+401927462,ncaaw,2026-12-02T00:00Z,Evansville Purple Aces,North Alabama Lions,25,26,STATUS_HALFTIME,False,2026-12-02T01:00:33Z
+401927952,ncaaw,2026-12-02T00:00Z,Lindenwood Lions,Hannibal LaGrange Trojans,30,12,STATUS_HALFTIME,False,2026-12-02T01:00:33Z
+401927968,ncaaw,2026-12-02T00:00Z,North Carolina A&T Aggies,Bowling Green Falcons,37,30,STATUS_HALFTIME,False,2026-12-02T01:00:33Z
+401906988,ncaaw,2026-12-02T00:30Z,Kansas State Wildcats,Central Arkansas Sugar Bears,24,17,STATUS_IN_PROGRESS,False,2026-12-02T01:00:33Z
+401907054,ncaaw,2026-12-02T00:30Z,Oklahoma State Cowgirls,Oral Roberts Golden Eagles,41,15,STATUS_IN_PROGRESS,False,2026-12-02T01:00:33Z
+401920009,ncaaw,2026-12-02T00:30Z,Southeast Missouri State Redhawks,Southern Illinois Salukis,22,21,STATUS_IN_PROGRESS,False,2026-12-02T01:00:33Z
 401918744,ncaaw,2026-12-02T01:00Z,South Dakota Coyotes,Waldorf Warriors,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
 401918787,ncaaw,2026-12-02T01:00Z,Nebraska Cornhuskers,Omaha Mavericks,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
 401903560,ncaaw,2026-12-02T02:00Z,Nevada Wolf Pack,Washington State Cougars,0,0,STATUS_SCHEDULED,False,2026-11-30T21:02:05Z
