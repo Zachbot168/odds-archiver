@@ -19,7 +19,7 @@ T1 = int(datetime(2026, 12, 1, tzinfo=timezone.utc).timestamp())
 NCALL = 0
 
 
-def get(url, p=None, pause=0.055):
+def get(url, p=None, pause=0.25):
     global NCALL
     q = url + ("?" + urllib.parse.urlencode(p) if p else "")
     for a in range(5):
@@ -138,58 +138,87 @@ def candles(m, series_ticker):
     return []
 
 
+def _g(dct, k):
+    dct = dct or {}
+    v = dct.get(k + "_dollars")
+    return f(v if v is not None else dct.get(k))
+
+
 def pick(c, t):
-    """Last hourly candle ending at or before t, plus volume in the 24h before t."""
+    """Last hourly candle ending at or before t, plus $ volume in the 24h before t.
+    Live and /historical candles use different key names (close_dollars vs close)."""
     best, vol = None, 0.0
     for x in c:
         e = x.get("end_period_ts")
         if e is None or e > t: continue
         if e > t - 24 * 3600:
             v = f(x.get("volume_fp")) if x.get("volume_fp") is not None else f(x.get("volume"))
-            pr = f((x.get("price") or {}).get("mean_dollars")) or f((x.get("price") or {}).get("close_dollars"))
+            pr = _g(x.get("price"), "mean") or _g(x.get("price"), "close") or _g(x.get("yes_ask"), "close")
             vol += (v or 0) * (pr or 0.5)
         if best is None or e > best.get("end_period_ts"): best = x
     if not best: return None
-    yb = f((best.get("yes_bid") or {}).get("close_dollars")); ya = f((best.get("yes_ask") or {}).get("close_dollars"))
-    lp = f((best.get("price") or {}).get("close_dollars"))
+    yb = _g(best.get("yes_bid"), "close"); ya = _g(best.get("yes_ask"), "close")
+    lp = _g(best.get("price"), "close")
     return yb, ya, lp, round(vol, 2), t - best["end_period_ts"]
 
 
+def do_series(s):
+    """List one series' settled markets and fetch checkpoint candles for its sample."""
+    tk, cat, fm = s["ticker"], s.get("category"), s.get("fee_multiplier")
+    rng = random.Random(f"20261202-{tk}")
+    ms = settled_markets(tk)
+    lrows = [mrow(m, tk, cat) for m in ms]
+    traded = [m for m in ms if (f(m.get("volume_fp")) or 0) > 0]
+    ev = {}
+    for m in traded: ev.setdefault(m["event_ticker"], []).append(m)
+    evs = sorted(ev); rng.shuffle(evs)
+    srows = []
+    for e in evs[:25]:
+        mm = sorted(ev[e], key=lambda m: m["ticker"]); rng.shuffle(mm)
+        for m in mm[:4]:
+            c = candles(m, tk)
+            ct = ts(m["close_time"])
+            for name, h in (("A24", 24), ("B6", 6)):
+                r = pick(c, ct - h * 3600) if c else None
+                srows.append([tk, cat, e, m["ticker"], m["close_time"], m["result"], fm, f(m.get("volume_fp")), name,
+                              "hist" if m.get("_hist") else "live"] + (list(r) if r else [None] * 5))
+    return lrows, srows
+
+
 def cmd_settled():
+    from concurrent.futures import ThreadPoolExecutor, as_completed
     series = all_series(); save_series(series)
-    rng = random.Random(20261202)
-    rows = []
+    order = sorted((s for s in series if not (s.get("ticker") or "").startswith("KXMVE")), key=lambda s: s["ticker"])
+    random.Random(20261202).shuffle(order)
+    budget = float(sys.argv[2]) * 60 if len(sys.argv) > 2 else 125 * 60
     list_f = gzip.open(OUT / "settled_markets.csv.gz", "wt", newline="")
     lw = csv.writer(list_f); lw.writerow(MKT)
     smp_f = gzip.open(OUT / "checkpoints.csv.gz", "wt", newline="")
     sw = csv.writer(smp_f)
     sw.writerow(["series", "category", "event_ticker", "ticker", "close_time", "result", "fee_multiplier", "volume",
-                 "cp", "yes_bid", "yes_ask", "last", "vol24_usd", "lag_s"])
-    t_start = time.time()
-    order = [s for s in series if not (s.get("ticker") or "").startswith("KXMVE")]
-    rng.shuffle(order)
-    for i, s in enumerate(order):
-        if time.time() - t_start > 125 * 60: print("time budget hit at series", i); break
-        tk, cat, fm = s["ticker"], s.get("category"), s.get("fee_multiplier")
-        ms = settled_markets(tk)
-        for m in ms: lw.writerow(mrow(m, tk, cat))
-        traded = [m for m in ms if (f(m.get("volume_fp")) or 0) > 0]
-        ev = {}
-        for m in traded: ev.setdefault(m["event_ticker"], []).append(m)
-        evs = sorted(ev); rng.shuffle(evs)
-        for e in evs[:25]:
-            mm = ev[e]; rng.shuffle(mm)
-            for m in mm[:4]:
-                c = candles(m, tk)
-                ct = ts(m["close_time"])
-                for name, h in (("A24", 24), ("B6", 6)):
-                    r = pick(c, ct - h * 3600) if c else None
-                    sw.writerow([tk, cat, e, m["ticker"], m["close_time"], m["result"], fm, f(m.get("volume_fp")), name]
-                                + (list(r) if r else [None] * 5))
-        if i % 100 == 0:
-            print(f"{i}/{len(order)} series, calls {NCALL}, {time.time()-t_start:.0f}s", flush=True); smp_f.flush(); list_f.flush()
+                 "cp", "src", "yes_bid", "yes_ask", "last", "vol24_usd", "lag_s"])
+    t_start = time.time(); done = 0
+    with ThreadPoolExecutor(6) as ex:
+        it = iter(order); futs = set()
+        for _ in range(12):
+            s = next(it, None)
+            if s: futs.add(ex.submit(do_series, s))
+        while futs:
+            fin = next(as_completed(futs)); futs.remove(fin)
+            try:
+                lrows, srows = fin.result()
+                lw.writerows(lrows); sw.writerows(srows)
+            except Exception as e:
+                print("series failed:", e)
+            done += 1
+            if time.time() - t_start < budget:
+                s = next(it, None)
+                if s: futs.add(ex.submit(do_series, s))
+            if done % 200 == 0:
+                print(f"{done}/{len(order)} series, calls {NCALL}, {time.time()-t_start:.0f}s", flush=True)
+                smp_f.flush(); list_f.flush()
     list_f.close(); smp_f.close()
-    print("done; calls", NCALL)
+    print("done; series", done, "calls", NCALL)
 
 
 if __name__ == "__main__":

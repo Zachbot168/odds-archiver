@@ -1,2 +1,1 @@
-set -e
-python pm/kalshi_survey.py settled
+python pm/kalshi_survey.py settled 150
