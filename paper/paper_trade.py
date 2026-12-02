@@ -728,6 +728,24 @@ def write_report(s: pd.DataFrame, lm: dict, now):
             f"{ck.mean():+.2%}" if len(ck) else "", f"{(fl == 'True').mean():.0%} of {len(fl)}" if len(fl) else "",
             verdict(len(c), c.mean() if len(c) else 0, tstat(c)) + " |"]))
     if len(s) and "clv" in s:
+        lines += ["", "## Kalshi rules with the stake capped at the size shown at the ask (live decisions only)", "",
+                  "Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt decisions have no "
+                  "depth and are left out. Informational: the rules and the tally above are unchanged.", "",
+                  "| Rule | Live bets settled | Full staked | Capped staked | Capped profit | Capped return | "
+                  "CLV, dollar-weighted (capped) |", "|---|---|---|---|---|---|---|"]
+        k = s[s.rule.str.contains("-K@") & s.clv.notna() & (s.source == "live")]
+        k = k[pd.to_numeric(k.depth, errors="coerce").notna()] if len(k) else k
+        for rule in [f"{r[0]}@{r[1]}" for r in RULES if r[3] == "kalshi" and r[1] in MODEL_VERSIONS]:
+            x = k[k.rule == rule] if len(k) else k
+            x = x[x.profit.notna()] if len(x) else x
+            if x.empty:
+                lines.append(f"| {rule} | 0 | | | | | |")
+                continue
+            cap = np.minimum(x.stake, pd.to_numeric(x.depth) * x.cost)
+            prof = np.where(x.won > 0.5, cap * (1 / x.cost - 1), -cap)
+            cs = cap.sum()
+            lines.append(f"| {rule} | {len(x)} | ${x.stake.sum():,.0f} | ${cs:,.2f} | ${prof.sum():,.2f} | "
+                         + (f"{prof.sum() / cs:+.1%} | {(cap * x.clv).sum() / cs:+.2%} |" if cs > 0 else " | |"))
         lines += ["", "## Kalshi rules split by spread at the decision (tight = 2 cents or less)", "",
                   "| Rule | Tight: bets, CLV, t | Wide: bets, CLV, t |", "|---|---|---|"]
         k = s[s.rule.str.contains("-K@") & s.clv.notna()]
