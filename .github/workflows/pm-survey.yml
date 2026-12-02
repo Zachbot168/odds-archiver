@@ -4,7 +4,7 @@ name: pm-survey
 on:
   push:
     branches: [claude/project-thread-w2fmgy]
-    paths: ["pm/**", ".github/workflows/pm-survey.yml"]
+    paths: ["pm/*", ".github/workflows/pm-survey.yml"]
   workflow_dispatch:
 permissions:
   contents: write

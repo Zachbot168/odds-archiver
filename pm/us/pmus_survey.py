@@ -45,7 +45,12 @@ while True:
     ms += new; off += len(page)
     if off > 200000: break
 print("markets listed:", len(ms))
-openm = [m for m in ms if not m.get("closed") and not m.get("archived")]
+from datetime import datetime, timezone, timedelta
+now = datetime.now(timezone.utc)
+def _dt(x):
+    try: return datetime.fromisoformat((x or "").replace("Z", "+00:00"))
+    except ValueError: return None
+openm = [m for m in ms if _dt(m.get("endDate")) and now - timedelta(hours=12) < _dt(m.get("endDate")) < now + timedelta(days=21)]
 print("open:", len(openm))
 cats = {}
 for m in ms: cats[m.get("category")] = cats.get(m.get("category"), 0) + 1
