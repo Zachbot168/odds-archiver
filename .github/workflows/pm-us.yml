@@ -1,0 +1,26 @@
+name: pm-us
+# Polymarket US open-market survey (thread "Find soft niche prediction markets").
+on:
+  push:
+    branches: [claude/project-thread-w2fmgy]
+    paths: ["pm/us/**", ".github/workflows/pm-us.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: pm-us
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python pm/us/pmus_survey.py
+      - run: |
+          git config user.name "odds-archiver"
+          git config user.email "odds-archiver@users.noreply.github.com"
+          git add -f data/pm/polymarket_us
+          git diff --cached --quiet || git commit -q -m "pm survey: polymarket us $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep 10; done
