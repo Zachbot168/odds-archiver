@@ -1,0 +1,52 @@
+name: backfill-kalshi-trades
+
+# One-off for the liquidity study: every pre-tip Kalshi trade for the NCAAW games
+# already in data/raw/kalshi_backfill. Runs on a push that changes the script
+# (on the branch pushed) or by hand. Safe to re-run; finished games are skipped.
+on:
+  push:
+    paths:
+      - backfill_trades.py
+      - .github/workflows/backfill-trades.yml
+  workflow_dispatch:
+    inputs:
+      months:
+        description: "Space-separated YYYY-MM list (blank = every backfilled month)"
+        required: false
+        default: ""
+
+concurrency:
+  group: backfill-trades
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  trades:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe endpoints
+        run: python backfill_trades.py --probe
+      - name: Backfill month by month, committing after each
+        env:
+          MONTHS_INPUT: ${{ github.event.inputs.months }}
+        run: |
+          git config user.name "odds-archiver"
+          git config user.email "odds-archiver@users.noreply.github.com"
+          months="$MONTHS_INPUT"
+          if [ -z "$months" ]; then months=$(ls data/raw/kalshi_backfill | sort -r | tr '\n' ' '); fi
+          for m in $months; do
+            echo "=== $m ==="
+            python backfill_trades.py --month "$m"
+            git add data/raw/kalshi_trades
+            if ! git diff --cached --quiet; then
+              git commit -q -m "backfill: kalshi trades $m"
+              for i in 1 2 3 4 5; do { git pull -q --rebase -X ours origin "$GITHUB_REF_NAME" || { git rebase --abort; false; }; } && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep 10; done
+            fi
+          done
