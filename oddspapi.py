@@ -195,6 +195,15 @@ def cmd_history(start: dt.date, end: dt.date, data: Path):
         if raw_p.exists():
             stats["skipped_done"] += 1
             continue
+        if tag:   # extra passes only matter where Pinnacle (the anchor) has history
+            main_p = data / "raw" / "oddspapi" / month / f"{f['fixtureId']}.json.gz"
+            try:
+                has_pin = "pinnacle" in ((json.load(gzip.open(main_p, "rt")).get("history") or {}).get("bookmakers") or {})
+            except (OSError, ValueError):
+                has_pin = False
+            if not has_pin:
+                stats["skipped_no_anchor"] = stats.get("skipped_no_anchor", 0) + 1
+                continue
         h = get("/historical-odds", fixtureId=f["fixtureId"], bookmakers=BOOKS) or {}
         rows = history_rows(f, h, now)
         raw_p.parent.mkdir(parents=True, exist_ok=True)
@@ -207,7 +216,7 @@ def cmd_history(start: dt.date, end: dt.date, data: Path):
         for r in rows:
             stats["books"][r["bookmaker"]] = stats["books"].get(r["bookmaker"], 0) + 1
         if i % 100 == 0:
-            print(f"  {i}/{len(fxs)} {stats}")
+            print(f"  {i}/{len(fxs)} {stats}", flush=True)
     print(stats)
 
 
