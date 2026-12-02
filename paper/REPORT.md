@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-02 19:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-02 21:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -14,7 +14,7 @@ Updated 2026-12-02 19:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 | LG24-K@v2 | 3 | 3 | $300 | $119 | +39.5% | +2.62% | 3.60 | 100% | +2.62% | 0% of 2 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
-| LG12-K@v2 | 7 | 2 | $200 | $-80 | -39.8% | -5.91% |  | 50% | -5.91% | 20% of 5 | interim |
+| LG12-K@v2 | 7 | 3 | $300 | $-180 | -59.9% | -5.91% |  | 50% | -5.91% | 20% of 5 | interim |
 
 ## Kalshi rules split by spread at the decision (tight = 2 cents or less)
 
@@ -28,9 +28,9 @@ Updated 2026-12-02 19:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 
 ## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)
 
-- v1 at 24h: 16 games, slope 0.32 (t 1.6), price moved toward the model in 50%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 24h: 16 games, slope 0.48 (t 2.9), price moved toward the model in 44%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 12h: 16 games, slope 0.44 (t 2.6), price moved toward the model in 50%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v1 at 24h: 17 games, slope 0.30 (t 1.5), price moved toward the model in 47%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 24h: 17 games, slope 0.47 (t 3.0), price moved toward the model in 41%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 12h: 17 games, slope 0.41 (t 2.4), price moved toward the model in 47%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
 
