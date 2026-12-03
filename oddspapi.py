@@ -90,7 +90,7 @@ def get(path: str, **params):
         time.sleep(wait)
     params["apiKey"] = key()
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
-    attempt = 0
+    attempt, waited = 0, 0.0
     while attempt < 8:   # 429s don't count: the key is shared, so just wait our turn
         _last_call[path] = time.time()
         try:
@@ -104,7 +104,11 @@ def get(path: str, **params):
                     ms = json.loads(body)["error"].get("retryMs", 6000)
                 except Exception:
                     ms = 6000
-                time.sleep(max(ms / 1000, SPACING.get(path, 1.1)) + 0.5)
+                w = max(ms / 1000, SPACING.get(path, 1.1)) + 0.5
+                waited += w
+                if waited > 600:   # 10 min of 429s = monthly quota gone, not a busy key
+                    raise RuntimeError(f"OddsPapi {path}: still 429 after 10 min ({body[:150]})")
+                time.sleep(w)
                 continue
             if e.code == 404:
                 return None
