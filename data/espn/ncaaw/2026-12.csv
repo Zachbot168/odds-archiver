@@ -106,9 +106,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917735,ncaaw,2026-12-03T02:00Z,Portland Pilots,South Carolina State Lady Bulldogs,113,67,STATUS_FINAL,False,2026-12-03T04:30:31Z
 401917736,ncaaw,2026-12-03T02:00Z,San Diego Toreros,Fresno State Bulldogs,54,70,STATUS_FINAL,False,2026-12-03T04:30:31Z
 401906084,ncaaw,2026-12-03T02:15Z,Texas Longhorns,Louisville Cardinals,84,72,STATUS_FINAL,False,2026-12-03T04:30:31Z
-401912983,ncaaw,2026-12-03T02:15Z,SMU Mustangs,Georgia Lady Bulldogs,44,51,STATUS_IN_PROGRESS,False,2026-12-03T04:30:31Z
-401918906,ncaaw,2026-12-03T03:00Z,Oregon Ducks,Southern Jaguars,76,25,STATUS_IN_PROGRESS,False,2026-12-03T04:30:31Z
-401923191,ncaaw,2026-12-03T03:00Z,San José State Spartans,Pepperdine Waves,32,38,STATUS_END_PERIOD,False,2026-12-03T04:30:31Z
+401912983,ncaaw,2026-12-03T02:15Z,SMU Mustangs,Georgia Lady Bulldogs,47,53,STATUS_FINAL,False,2026-12-03T05:00:34Z
+401918906,ncaaw,2026-12-03T03:00Z,Oregon Ducks,Southern Jaguars,81,27,STATUS_FINAL,False,2026-12-03T05:00:34Z
+401923191,ncaaw,2026-12-03T03:00Z,San José State Spartans,Pepperdine Waves,52,66,STATUS_FINAL,False,2026-12-03T05:00:34Z
 401918887,ncaaw,2026-12-03T16:00Z,Lehigh Mountain Hawks,Fairfield Stags,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
 401927979,ncaaw,2026-12-03T16:00Z,UNC Wilmington Seahawks,Bowling Green Falcons,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
 401928010,ncaaw,2026-12-03T16:30Z,Middle Tennessee Blue Raiders,Southern Indiana Screaming Eagles,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
