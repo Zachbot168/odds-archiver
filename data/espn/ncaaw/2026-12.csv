@@ -92,23 +92,23 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401906097,ncaaw,2026-12-03T00:15Z,North Carolina Tar Heels,LSU Tigers,66,84,STATUS_FINAL,False,2026-12-03T02:30:35Z
 401913740,ncaaw,2026-12-03T00:15Z,Ole Miss Rebels,NC State Wolfpack,83,76,STATUS_FINAL,False,2026-12-03T03:00:30Z
 401915987,ncaaw,2026-12-03T00:15Z,Auburn Tigers,Stanford Cardinal,69,62,STATUS_FINAL,False,2026-12-03T02:30:35Z
-401918469,ncaaw,2026-12-03T00:30Z,North Texas Mean Green,Baylor Bears,78,89,STATUS_IN_PROGRESS,False,2026-12-03T03:00:30Z
+401918469,ncaaw,2026-12-03T00:30Z,North Texas Mean Green,Baylor Bears,79,89,STATUS_FINAL,False,2026-12-03T03:30:26Z
 401918893,ncaaw,2026-12-03T00:30Z,Wisconsin Badgers,Western Michigan Broncos,93,51,STATUS_FINAL,False,2026-12-03T02:30:35Z
 401922833,ncaaw,2026-12-03T00:30Z,Stephen F. Austin Ladyjacks,Northwestern State Lady Demons,88,52,STATUS_FINAL,False,2026-12-03T02:30:35Z
 401913837,ncaaw,2026-12-03T01:00Z,Rice Owls,Grambling Lady Tigers,82,54,STATUS_FINAL,False,2026-12-03T03:00:30Z
-401917732,ncaaw,2026-12-03T01:00Z,New Mexico State Aggies,Saint Mary's Gaels,57,45,STATUS_IN_PROGRESS,False,2026-12-03T03:00:30Z
-401918707,ncaaw,2026-12-03T01:00Z,Little Rock Trojans,Arkansas State Red Wolves,62,60,STATUS_IN_PROGRESS,False,2026-12-03T03:00:30Z
+401917732,ncaaw,2026-12-03T01:00Z,New Mexico State Aggies,Saint Mary's Gaels,60,48,STATUS_FINAL,False,2026-12-03T03:30:26Z
+401918707,ncaaw,2026-12-03T01:00Z,Little Rock Trojans,Arkansas State Red Wolves,76,66,STATUS_FINAL,False,2026-12-03T03:30:26Z
 401918730,ncaaw,2026-12-03T01:00Z,Minnesota Golden Gophers,St. Thomas Tommies,55,47,STATUS_FINAL,False,2026-12-03T03:00:30Z
 401918810,ncaaw,2026-12-03T01:00Z,North Dakota Fighting Hawks,Texas State Bobcats,44,81,STATUS_FINAL,False,2026-12-03T03:00:30Z
-401928872,ncaaw,2026-12-03T01:00Z,Loyola Chicago Ramblers,Richmond Spiders,63,66,STATUS_IN_PROGRESS,False,2026-12-03T03:00:30Z
+401928872,ncaaw,2026-12-03T01:00Z,Loyola Chicago Ramblers,Richmond Spiders,63,67,STATUS_FINAL,False,2026-12-03T03:30:26Z
 401929331,ncaaw,2026-12-03T01:00Z,South Dakota State Jackrabbits,Dakota Wesleyan Tigers,88,36,STATUS_FINAL,False,2026-12-03T03:00:30Z
-401917734,ncaaw,2026-12-03T02:00Z,New Mexico Lobos,Loyola Marymount Lions,33,35,STATUS_HALFTIME,False,2026-12-03T03:00:30Z
-401917735,ncaaw,2026-12-03T02:00Z,Portland Pilots,South Carolina State Lady Bulldogs,61,21,STATUS_IN_PROGRESS,False,2026-12-03T03:00:30Z
-401917736,ncaaw,2026-12-03T02:00Z,San Diego Toreros,Fresno State Bulldogs,28,32,STATUS_HALFTIME,False,2026-12-03T03:00:30Z
-401906084,ncaaw,2026-12-03T02:15Z,Texas Longhorns,Louisville Cardinals,38,32,STATUS_IN_PROGRESS,False,2026-12-03T03:00:30Z
-401912983,ncaaw,2026-12-03T02:15Z,SMU Mustangs,Georgia Lady Bulldogs,12,25,STATUS_IN_PROGRESS,False,2026-12-03T03:00:30Z
-401918906,ncaaw,2026-12-03T03:00Z,Oregon Ducks,Southern Jaguars,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
-401923191,ncaaw,2026-12-03T03:00Z,San José State Spartans,Pepperdine Waves,0,0,STATUS_SCHEDULED,False,2026-12-01T00:17:42Z
+401917734,ncaaw,2026-12-03T02:00Z,New Mexico Lobos,Loyola Marymount Lions,43,48,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
+401917735,ncaaw,2026-12-03T02:00Z,Portland Pilots,South Carolina State Lady Bulldogs,80,37,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
+401917736,ncaaw,2026-12-03T02:00Z,San Diego Toreros,Fresno State Bulldogs,40,51,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
+401906084,ncaaw,2026-12-03T02:15Z,Texas Longhorns,Louisville Cardinals,52,40,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
+401912983,ncaaw,2026-12-03T02:15Z,SMU Mustangs,Georgia Lady Bulldogs,21,32,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
+401918906,ncaaw,2026-12-03T03:00Z,Oregon Ducks,Southern Jaguars,33,6,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
+401923191,ncaaw,2026-12-03T03:00Z,San José State Spartans,Pepperdine Waves,14,19,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
 401918887,ncaaw,2026-12-03T16:00Z,Lehigh Mountain Hawks,Fairfield Stags,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
 401927979,ncaaw,2026-12-03T16:00Z,UNC Wilmington Seahawks,Bowling Green Falcons,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
 401928010,ncaaw,2026-12-03T16:30Z,Middle Tennessee Blue Raiders,Southern Indiana Screaming Eagles,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
