@@ -52,6 +52,14 @@ def _dt(x):
     except ValueError: return None
 openm = [m for m in ms if _dt(m.get("endDate")) and now - timedelta(hours=12) < _dt(m.get("endDate")) < now + timedelta(days=21)]
 print("open:", len(openm))
+import random, collections
+print("open by category:", collections.Counter(m.get("category") for m in openm))
+rng = random.Random(20261203)
+nons = [m for m in openm if m.get("category") != "sports"]
+spt = [m for m in openm if m.get("category") == "sports"]
+rng.shuffle(nons); rng.shuffle(spt)
+openm = nons[:1500] + spt[:2500]  # random sample; books read for these only
+print("books to read:", len(openm))
 cats = {}
 for m in ms: cats[m.get("category")] = cats.get(m.get("category"), 0) + 1
 print("all-market categories:", cats)
