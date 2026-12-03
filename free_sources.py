@@ -80,6 +80,9 @@ def _pick(m: dict, *keys):
 
 
 # ---------------------------------------------------------------- Kalshi
+OPEN_MARKETS: dict[str, list[dict]] = {}   # series -> open markets seen this run (for order books)
+
+
 def kalshi_capture(series_list: list[str], data: Path, state: dict, now: dt.datetime) -> dict:
     """Snapshot open game markets and record new settlements. Returns counts."""
     last = state.setdefault("kalshi_last", {})
@@ -97,6 +100,9 @@ def kalshi_capture(series_list: list[str], data: Path, state: dict, now: dt.date
                 for m in ev.get("markets", []):
                     t = m["ticker"]
                     live.add(t)
+                    OPEN_MARKETS.setdefault(series, []).append(
+                        {"ticker": t, "event_ticker": ev.get("event_ticker", ""),
+                         "expected_expiration_time": m.get("expected_expiration_time", "")})
                     row = {"captured_at": _iso(now), "series": series,
                            "event_ticker": ev.get("event_ticker", ""), "event_title": ev.get("title", ""),
                            "market_ticker": t, "outcome": _pick(m, "yes_sub_title", "title"),
@@ -140,6 +146,52 @@ def kalshi_capture(series_list: list[str], data: Path, state: dict, now: dt.date
         counts[series] = (len(live), len(rows), len(res_rows))
     keep = {(now - dt.timedelta(days=i)).strftime("%Y-%m-%d") for i in range(10)}
     state["kalshi_settled"] = {t: d for t, d in settled_seen.items() if d in keep}
+    return counts
+
+
+# ---------------------------------------------------------------- order books
+ORDERBOOK_FIELDS = ["captured_at", "event_ticker", "market_ticker", "hours_to_tip",
+                    "yes_levels", "no_levels"]
+
+
+def kalshi_orderbooks(cfg: dict, data: Path, now: dt.datetime) -> dict:
+    """Full order book depth for game markets at fixed hours before tip-off.
+
+    Kalshi's order book lists resting bids only: YES bids and NO bids. A NO bid at
+    price x is an offer to sell YES at 1 - x, so the YES ask side is the NO bid
+    list. Levels are stored as JSON [[price_dollars, contracts], ...].
+    cfg (config.toml [free.orderbook]): series, tip_offset_hours (expected
+    expiration minus tip-off), hours (targets), band (hours either side).
+    Used by the liquidity study in ncaaw-model (how much is really bettable)."""
+    counts = {}
+    hours = [float(h) for h in cfg.get("hours", [])]
+    band = float(cfg.get("band", 0.26))
+    close_h = float(cfg.get("close_hours", 0.6))
+    for series in cfg.get("series", []):
+        off = float(cfg.get("tip_offset_hours", {}).get(series, 3))
+        rows = []
+        for m in OPEN_MARKETS.get(series, []):
+            exp = m.get("expected_expiration_time")
+            if not exp:
+                continue
+            tip = dt.datetime.fromisoformat(exp.replace("Z", "+00:00")) - dt.timedelta(hours=off)
+            h = (tip - now).total_seconds() / 3600
+            if not (0 < h <= close_h or any(abs(h - t) <= band for t in hours)):
+                continue
+            try:
+                j = _get(f"{KALSHI}/markets/{m['ticker']}/orderbook", pause=0.05)
+            except Exception:
+                continue
+            fp = j.get("orderbook_fp") or {}
+            ob = j.get("orderbook") or {}
+            yes = fp.get("yes_dollars") or ob.get("yes_dollars") or ob.get("yes") or []
+            no = fp.get("no_dollars") or ob.get("no_dollars") or ob.get("no") or []
+            rows.append({"captured_at": _iso(now), "event_ticker": m["event_ticker"],
+                         "market_ticker": m["ticker"], "hours_to_tip": round(h, 2),
+                         "yes_levels": json.dumps(yes, separators=(",", ":")),
+                         "no_levels": json.dumps(no, separators=(",", ":"))})
+        _append(data / "kalshi" / series / "orderbook" / f"{now:%Y-%m}.csv", ORDERBOOK_FIELDS, rows)
+        counts[series] = len(rows)
     return counts
 
 

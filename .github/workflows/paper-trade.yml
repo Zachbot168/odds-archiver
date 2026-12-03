@@ -17,10 +17,11 @@ concurrency:
 
 permissions:
   contents: write
+  issues: write                 # one alert issue instead of an email per failed run
 
 jobs:
   paper:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}   # set repo variable RUNNER=self-hosted to run on your own machine
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -52,3 +53,11 @@ jobs:
           git commit -q -m "paper: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
           exit 1
+      - name: Alert once if failing
+        if: failure() && github.ref == 'refs/heads/main' && github.event_name != 'push'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: bash .github/scripts/alert.sh fail
+      - name: Close alert if recovered
+        if: success() && github.ref == 'refs/heads/main' && github.event_name != 'push'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: bash .github/scripts/alert.sh ok

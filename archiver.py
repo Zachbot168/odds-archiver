@@ -262,6 +262,11 @@ def run_free(args, cfg, store: Store):
     except Exception as e:  # keep going: the Odds API part is independent
         print(f"  kalshi FAILED: {e}")
     try:
+        for s, n in fs.kalshi_orderbooks(fcfg.get("orderbook", {}), Path(args.data), now).items():
+            print(f"  kalshi {s:<22} {n:>4} order books")
+    except Exception as e:
+        print(f"  kalshi order books FAILED: {e}")
+    try:
         for name, n in fs.espn_capture(fcfg.get("espn", {}), Path(args.data), now).items():
             print(f"  espn   {name:<22} {n:>4} games (yesterday to tomorrow)")
     except Exception as e:

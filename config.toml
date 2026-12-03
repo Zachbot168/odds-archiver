@@ -22,6 +22,15 @@ kalshi_series = [
   "KXEUROLEAGUEGAME", "KXNBLGAME",
   "KXKBOGAME", "KXNPBGAME", "KXWNBAGAME",   # summer, empty until in season
 ]
+# Full order book depth at fixed hours before tip-off (liquidity study).
+# About 20 small requests per game per day; tip-off = expected expiration - offset.
+[free.orderbook]
+series = ["KXNCAAWBGAME"]
+hours = [30, 24, 18, 14, 12, 10, 8, 6, 3, 1]
+band = 0.26
+close_hours = 0.6
+tip_offset_hours = { KXNCAAWBGAME = 3 }
+
 # ESPN scoreboard paths for start times and results.
 [free.espn]
 ncaaw = "basketball/womens-college-basketball"
