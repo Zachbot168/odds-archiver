@@ -102,13 +102,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918810,ncaaw,2026-12-03T01:00Z,North Dakota Fighting Hawks,Texas State Bobcats,44,81,STATUS_FINAL,False,2026-12-03T03:00:30Z
 401928872,ncaaw,2026-12-03T01:00Z,Loyola Chicago Ramblers,Richmond Spiders,63,67,STATUS_FINAL,False,2026-12-03T03:30:26Z
 401929331,ncaaw,2026-12-03T01:00Z,South Dakota State Jackrabbits,Dakota Wesleyan Tigers,88,36,STATUS_FINAL,False,2026-12-03T03:00:30Z
-401917734,ncaaw,2026-12-03T02:00Z,New Mexico Lobos,Loyola Marymount Lions,43,48,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
-401917735,ncaaw,2026-12-03T02:00Z,Portland Pilots,South Carolina State Lady Bulldogs,80,37,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
-401917736,ncaaw,2026-12-03T02:00Z,San Diego Toreros,Fresno State Bulldogs,40,51,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
-401906084,ncaaw,2026-12-03T02:15Z,Texas Longhorns,Louisville Cardinals,52,40,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
-401912983,ncaaw,2026-12-03T02:15Z,SMU Mustangs,Georgia Lady Bulldogs,21,32,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
-401918906,ncaaw,2026-12-03T03:00Z,Oregon Ducks,Southern Jaguars,33,6,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
-401923191,ncaaw,2026-12-03T03:00Z,San José State Spartans,Pepperdine Waves,14,19,STATUS_IN_PROGRESS,False,2026-12-03T03:30:26Z
+401917734,ncaaw,2026-12-03T02:00Z,New Mexico Lobos,Loyola Marymount Lions,60,69,STATUS_IN_PROGRESS,False,2026-12-03T04:00:33Z
+401917735,ncaaw,2026-12-03T02:00Z,Portland Pilots,South Carolina State Lady Bulldogs,103,62,STATUS_IN_PROGRESS,False,2026-12-03T04:00:33Z
+401917736,ncaaw,2026-12-03T02:00Z,San Diego Toreros,Fresno State Bulldogs,51,68,STATUS_IN_PROGRESS,False,2026-12-03T04:00:33Z
+401906084,ncaaw,2026-12-03T02:15Z,Texas Longhorns,Louisville Cardinals,67,58,STATUS_END_PERIOD,False,2026-12-03T04:00:33Z
+401912983,ncaaw,2026-12-03T02:15Z,SMU Mustangs,Georgia Lady Bulldogs,30,43,STATUS_IN_PROGRESS,False,2026-12-03T04:00:33Z
+401918906,ncaaw,2026-12-03T03:00Z,Oregon Ducks,Southern Jaguars,46,12,STATUS_IN_PROGRESS,False,2026-12-03T04:00:33Z
+401923191,ncaaw,2026-12-03T03:00Z,San José State Spartans,Pepperdine Waves,26,26,STATUS_HALFTIME,False,2026-12-03T04:00:33Z
 401918887,ncaaw,2026-12-03T16:00Z,Lehigh Mountain Hawks,Fairfield Stags,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
 401927979,ncaaw,2026-12-03T16:00Z,UNC Wilmington Seahawks,Bowling Green Falcons,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
 401928010,ncaaw,2026-12-03T16:30Z,Middle Tennessee Blue Raiders,Southern Indiana Screaming Eagles,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
