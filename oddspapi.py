@@ -51,6 +51,12 @@ SPORT_KEY = "oddspapi_wncaab"
 # Each entry: (sportId, [tournamentIds], output sport_key, bookmakers <= 3).
 LEAGUES = {
     "wncaab": (SPORT_ID, [TOURNAMENT], SPORT_KEY, BOOKS),
+    # NCAA men's basketball regular season (id 648, see cmd_probe2). Pinnacle
+    # prices it, so it anchors the Pinnacle-vs-exchange value test (2026-12-02).
+    "ncaam": (11, [648], "oddspapi_ncaam", "pinnacle,novig.us,polymarket.us"),
+    # Extra passes over the same games (no Pinnacle, so raw files get a books suffix).
+    "ncaam_b2": (11, [648], "oddspapi_ncaam", "draftkings,fanduel,prophetx"),
+    "ncaam_b3": (11, [648], "oddspapi_ncaam", "betmgm,caesars,betrivers"),
     # Ice hockey (sportId 15), ids from `find` on 2026-11-30. Market ids for
     # hockey are not confirmed, so these leagues write every base market
     # (3-digit id) with market = "oddspapi_<id>" and outcome = OddsPapi outcomeId.
@@ -84,7 +90,7 @@ def get(path: str, **params):
         time.sleep(wait)
     params["apiKey"] = key()
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
-    attempt = 0
+    attempt, waited = 0, 0.0
     while attempt < 8:   # 429s don't count: the key is shared, so just wait our turn
         _last_call[path] = time.time()
         try:
@@ -98,7 +104,11 @@ def get(path: str, **params):
                     ms = json.loads(body)["error"].get("retryMs", 6000)
                 except Exception:
                     ms = 6000
-                time.sleep(max(ms / 1000, SPACING.get(path, 1.1)) + 0.5)
+                w = max(ms / 1000, SPACING.get(path, 1.1)) + 0.5
+                waited += w
+                if waited > 600:   # 10 min of 429s = monthly quota gone, not a busy key
+                    raise RuntimeError(f"OddsPapi {path}: still 429 after 10 min ({body[:150]})")
+                time.sleep(w)
                 continue
             if e.code == 404:
                 return None
@@ -113,12 +123,25 @@ def get(path: str, **params):
     raise RuntimeError(f"OddsPapi {path} failed after retries")
 
 
+FIXTURE_CACHE = Path(__file__).resolve().parent / "data" / "raw" / "oddspapi" / "fixtures"
+
+
 def fixtures(start: dt.date, end: dt.date, tournament=None) -> list[dict]:
+    """Fixture lists cost free-tier quota, so windows that ended over 3 days ago
+    are cached on disk (a second bookmaker pass over the same dates is free)."""
     out, d = [], start
     while d <= end:
         e = min(d + dt.timedelta(days=9), end)
-        j = get("/fixtures", tournamentId=tournament or TOURNAMENT, sportId=SPORT_ID,
-                **{"from": f"{d}T00:00:00Z", "to": f"{e}T23:59:59Z"}) or []
+        tid = tournament or TOURNAMENT
+        cache = FIXTURE_CACHE / f"{SPORT_ID}_{tid}_{d}_{e}.json"
+        if cache.exists():
+            j = json.loads(cache.read_text())
+        else:
+            j = get("/fixtures", tournamentId=tid, sportId=SPORT_ID,
+                    **{"from": f"{d}T00:00:00Z", "to": f"{e}T23:59:59Z"}) or []
+            if e < dt.date.today() - dt.timedelta(days=3):
+                cache.parent.mkdir(parents=True, exist_ok=True)
+                cache.write_text(json.dumps(j))
         out.extend(j)
         d = e + dt.timedelta(days=1)
     return out
@@ -171,10 +194,20 @@ def cmd_history(start: dt.date, end: dt.date, data: Path):
     stats = {"fixtures": len(fxs), "skipped_done": 0, "with_odds": 0, "rows": 0, "books": {}}
     for i, f in enumerate(sorted(fxs, key=lambda f: f.get("startTime", "")), 1):
         month = f.get("startTime", "")[:7]
-        raw_p = data / "raw" / "oddspapi" / month / f"{f['fixtureId']}.json.gz"
+        tag = "" if "pinnacle" in BOOKS else "__" + BOOKS.replace(",", "_")   # extra bookmaker passes
+        raw_p = data / "raw" / "oddspapi" / month / f"{f['fixtureId']}{tag}.json.gz"
         if raw_p.exists():
             stats["skipped_done"] += 1
             continue
+        if tag:   # extra passes only matter where Pinnacle (the anchor) has history
+            main_p = data / "raw" / "oddspapi" / month / f"{f['fixtureId']}.json.gz"
+            try:
+                has_pin = "pinnacle" in ((json.load(gzip.open(main_p, "rt")).get("history") or {}).get("bookmakers") or {})
+            except (OSError, ValueError):
+                has_pin = False
+            if not has_pin:
+                stats["skipped_no_anchor"] = stats.get("skipped_no_anchor", 0) + 1
+                continue
         h = get("/historical-odds", fixtureId=f["fixtureId"], bookmakers=BOOKS) or {}
         rows = history_rows(f, h, now)
         raw_p.parent.mkdir(parents=True, exist_ok=True)
@@ -187,7 +220,7 @@ def cmd_history(start: dt.date, end: dt.date, data: Path):
         for r in rows:
             stats["books"][r["bookmaker"]] = stats["books"].get(r["bookmaker"], 0) + 1
         if i % 100 == 0:
-            print(f"  {i}/{len(fxs)} {stats}")
+            print(f"  {i}/{len(fxs)} {stats}", flush=True)
     print(stats)
 
 
