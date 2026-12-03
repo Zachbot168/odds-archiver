@@ -101,3 +101,63 @@ basketball_wncaab,11003a51f1d3ff93ae2cad6623eee177,2026-12-03T00:00:00Z,Indiana 
 basketball_wncaab,11003a51f1d3ff93ae2cad6623eee177,2026-12-03T00:00:00Z,Indiana Hoosiers,Boston College Eagles,novig,h2h,Indiana Hoosiers,,1.01,2026-12-02T23:30:50Z,2026-12-02T23:30:54Z,close
 basketball_wncaab,11003a51f1d3ff93ae2cad6623eee177,2026-12-03T00:00:00Z,Indiana Hoosiers,Boston College Eagles,fanduel,h2h,Boston College Eagles,,26.0,2026-12-02T23:30:41Z,2026-12-02T23:30:54Z,close
 basketball_wncaab,11003a51f1d3ff93ae2cad6623eee177,2026-12-03T00:00:00Z,Indiana Hoosiers,Boston College Eagles,fanduel,h2h,Indiana Hoosiers,,1.0,2026-12-02T23:30:41Z,2026-12-02T23:30:54Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,kalshi,h2h,Auburn Tigers,,1.39,2026-12-03T00:00:49Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,kalshi,h2h,Stanford Cardinal,,3.45,2026-12-03T00:00:49Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,novig,h2h,Auburn Tigers,,1.35,2026-12-03T00:00:23Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,novig,h2h,Stanford Cardinal,,3.23,2026-12-03T00:00:23Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,espnbet,h2h,Auburn Tigers,,1.4,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,espnbet,h2h,Stanford Cardinal,,2.9,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,fanduel,h2h,Auburn Tigers,,1.37,2026-12-03T00:00:26Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,fanduel,h2h,Stanford Cardinal,,2.94,2026-12-03T00:00:26Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,draftkings,h2h,Auburn Tigers,,1.38,2026-12-03T00:00:34Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,draftkings,h2h,Stanford Cardinal,,3.15,2026-12-03T00:00:34Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,betmgm,h2h,Auburn Tigers,,1.36,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,betmgm,h2h,Stanford Cardinal,,3.2,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,betrivers,h2h,Auburn Tigers,,1.32,2026-12-03T00:00:33Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,betrivers,h2h,Stanford Cardinal,,3.2,2026-12-03T00:00:33Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,hardrockbet,h2h,Auburn Tigers,,1.33,2026-12-03T00:00:50Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,82560a6a49760a9f83a1d4af6c566102,2026-12-03T00:15:00Z,Auburn Tigers,Stanford Cardinal,hardrockbet,h2h,Stanford Cardinal,,3.2,2026-12-03T00:00:50Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,draftkings,h2h,NC State Wolfpack,,1.77,2026-12-03T00:00:34Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,draftkings,h2h,Ole Miss Rebels,,2.1,2026-12-03T00:00:34Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,kalshi,h2h,NC State Wolfpack,,1.79,2026-12-03T00:00:49Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,kalshi,h2h,Ole Miss Rebels,,2.22,2026-12-03T00:00:49Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,novig,h2h,NC State Wolfpack,,1.75,2026-12-03T00:00:23Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,novig,h2h,Ole Miss Rebels,,2.13,2026-12-03T00:00:23Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,betrivers,h2h,NC State Wolfpack,,1.71,2026-12-03T00:00:33Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,betrivers,h2h,Ole Miss Rebels,,2.06,2026-12-03T00:00:33Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,betmgm,h2h,NC State Wolfpack,,1.77,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,betmgm,h2h,Ole Miss Rebels,,2.1,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,fanduel,h2h,NC State Wolfpack,,1.77,2026-12-03T00:00:26Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,fanduel,h2h,Ole Miss Rebels,,1.98,2026-12-03T00:00:26Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,hardrockbet,h2h,NC State Wolfpack,,1.74,2026-12-03T00:00:50Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,hardrockbet,h2h,Ole Miss Rebels,,2.1,2026-12-03T00:00:50Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,espnbet,h2h,NC State Wolfpack,,1.77,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,244888b17158ce9f3d11293f2ee787cb,2026-12-03T00:15:00Z,Ole Miss Rebels,NC State Wolfpack,espnbet,h2h,Ole Miss Rebels,,2.0,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,draftkings,h2h,LSU Tigers,,1.12,2026-12-03T00:00:34Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,draftkings,h2h,North Carolina Tar Heels,,6.75,2026-12-03T00:00:34Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,kalshi,h2h,LSU Tigers,,1.16,2026-12-03T00:00:49Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,kalshi,h2h,North Carolina Tar Heels,,7.14,2026-12-03T00:00:49Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,novig,h2h,LSU Tigers,,1.14,2026-12-03T00:00:23Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,novig,h2h,North Carolina Tar Heels,,6.45,2026-12-03T00:00:23Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,betrivers,h2h,LSU Tigers,,1.08,2026-12-03T00:00:33Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,betrivers,h2h,North Carolina Tar Heels,,7.0,2026-12-03T00:00:33Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,hardrockbet,h2h,LSU Tigers,,1.09,2026-12-03T00:00:50Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,hardrockbet,h2h,North Carolina Tar Heels,,7.0,2026-12-03T00:00:50Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,betmgm,h2h,LSU Tigers,,1.11,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,betmgm,h2h,North Carolina Tar Heels,,7.0,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,fanduel,h2h,LSU Tigers,,1.07,2026-12-03T00:00:26Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,fanduel,h2h,North Carolina Tar Heels,,7.3,2026-12-03T00:00:26Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,espnbet,h2h,LSU Tigers,,1.08,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,c056af959904a7b45a471e97598739a9,2026-12-03T00:20:00Z,North Carolina Tar Heels,LSU Tigers,espnbet,h2h,North Carolina Tar Heels,,7.0,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,draftkings,h2h,Baylor Bears,,1.01,2026-12-03T00:00:34Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,draftkings,h2h,North Texas Mean Green,,23.0,2026-12-03T00:00:34Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,kalshi,h2h,Baylor Bears,,1.02,2026-12-03T00:00:49Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,kalshi,h2h,North Texas Mean Green,,33.33,2026-12-03T00:00:49Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,novig,h2h,Baylor Bears,,1.02,2026-12-03T00:00:23Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,novig,h2h,North Texas Mean Green,,30.3,2026-12-03T00:00:23Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,betmgm,h2h,Baylor Bears,,1.01,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,betmgm,h2h,North Texas Mean Green,,23.0,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,fanduel,h2h,Baylor Bears,,1.0,2026-12-03T00:00:26Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,fanduel,h2h,North Texas Mean Green,,21.0,2026-12-03T00:00:26Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,espnbet,h2h,Baylor Bears,,1.01,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
+basketball_wncaab,837248c37ea061f44a7f2616bef657b6,2026-12-03T00:30:00Z,North Texas Mean Green,Baylor Bears,espnbet,h2h,North Texas Mean Green,,26.0,2026-12-03T00:00:24Z,2026-12-03T00:00:58Z,close
