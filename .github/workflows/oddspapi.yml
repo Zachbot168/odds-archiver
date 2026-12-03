@@ -19,11 +19,12 @@ concurrency:
 
 permissions:
   contents: write
+  issues: write                 # one alert issue instead of an email per failed run
 
 jobs:
   run:
-    runs-on: ubuntu-latest
-    timeout-minutes: 340
+    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}   # set repo variable RUNNER=self-hosted to run on your own machine
+    timeout-minutes: 45            # was 340; a hung run burned ~6 h of free minutes a day
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,3 +51,11 @@ jobs:
           git commit -q -m "oddspapi: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4 5; do { git pull -q --rebase -X ours || { git rebase --abort; false; }; } && git push -q && exit 0; sleep 10; done
           exit 1
+      - name: Alert once if failing
+        if: failure() && github.ref == 'refs/heads/main' && github.event_name != 'push'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: bash .github/scripts/alert.sh fail
+      - name: Close alert if recovered
+        if: success() && github.ref == 'refs/heads/main' && github.event_name != 'push'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: bash .github/scripts/alert.sh ok
