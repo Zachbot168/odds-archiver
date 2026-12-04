@@ -1,0 +1,34 @@
+name: tennis-kalshi
+# Thread "Test low-tier tennis value bets": Kalshi hourly history for settled tennis matches.
+# Runs on pushes to the research branch that touch tennis/KALSHI_RUN; one job per series.
+on:
+  push:
+    branches: [claude/project-thread-38r5mf]
+    paths: ["tennis/KALSHI_RUN"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        series: [KXITFMATCH, KXITFWMATCH, KXATPCHALLENGERMATCH, KXWTACHALLENGERMATCH, KXATPMATCH, KXWTAMATCH]
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tennis/kalshi_pull.py ${{ matrix.series }} --since 2026-01-01 --budget-min 320
+      - name: Commit outputs
+        if: always()
+        run: |
+          git config user.name "odds-archiver"
+          git config user.email "odds-archiver@users.noreply.github.com"
+          git add -f data/tennis/kalshi/${{ matrix.series }} 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "tennis kalshi: ${{ matrix.series }} $(date -u +%FT%H:%MZ)"
+            for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase -X ours origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep $((RANDOM % 30 + 10)); done
+          fi
