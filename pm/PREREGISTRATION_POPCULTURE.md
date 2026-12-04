@@ -21,3 +21,14 @@ Planned sources, checked for reachability before use: Netflix's own Top 10 weekl
 
 ## Size
 Report median dollars traded in the 24h before each checkpoint for every bet set, plus the 24h-before-close size.
+
+## Addendum 2026-12-04 ~23:20 UTC, Part A rules frozen after development, before holdout
+Development (results/popculture/partA_dev.md, rules_dev.md): Rotten Tomatoes, Netflix, Billboard and album-sales markets show a strong longshot bias (calibration slopes 1.1 to 1.8; the cheap side loses 60 to 90%). Spotify markets look fair. Favourites won 96.5% at an average 95c ask.
+Frozen for the holdout (all reported):
+- PC1 (primary): RT, Netflix, Billboard, album sales; 24h before close; buy whichever side's ask is above 70c and at most 99c. Dev +0.54% [-1.24, 2.02], 692 bets.
+- PC2 to PC5: same at 72h and 6h, the 70-95c band, Netflix alone. PC6: Spotify control.
+Pass rule unchanged.
+
+## Result (2026-12-04 ~23:40 UTC)
+Holdout scored once (results/popculture/rules_holdout.md). PC1 +1.57% after fees [-0.14, 3.05] on 494 bets, 294 events; median 24h volume $455. FAILS the pass rule narrowly (interval touches 0, volume under $500). PC2 to PC5 also fail. Spotify had almost no quoted holdout checkpoints.
+Part B (outside-data model) was not run: the free sources that would add information at the 24h checkpoint (daily Netflix ranks by country, live Spotify counts) have no free point-in-time history, so a fair backtest is not possible. Netflix's own weekly file and kworb.net are reachable from GitHub Actions and could be archived forward.
