@@ -1,0 +1,2242 @@
+[
+ {
+  "ticker": "KXWTA",
+  "title": "Women's Tournament Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAFINALSQUAL",
+  "title": "Will Player Qualify for WTA Finals",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXUNITEDCUP",
+  "title": "United Cup Champions",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXLAVERCUP",
+  "title": "Laver Cup",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTACHALLENGERSETWINNER",
+  "title": "WTA Challenger Set Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPIT",
+  "title": "ATP Italian Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXITFDOUBLES",
+  "title": "ITF Doubles Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXFALLOUTRELEASE",
+  "title": "Will Bethesda announce a new Fallout game before the middle of 2026?",
+  "category": "Financials",
+  "tags": [
+   "Video games"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXUSOWOMENSINGLES",
+  "title": "US Open women's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMIXEDDOUBLES",
+  "title": "Mixed Doubles Tournament Champion",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXFARAGEOUTREFORM",
+  "title": "Nigel Farage out as Reform UK leader?",
+  "category": "Politics",
+  "tags": [
+   "International",
+   "UK & Ireland"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPRANK",
+  "title": "ATP #1 Ranked Player",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTANATSTAGE",
+  "title": "How many players from country will reach stage at tournament?",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXEXHIBITIONWOMEN",
+  "title": "Women's Tennis Exhibition Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPFINALSQUAL",
+  "title": "Will Player Qualify for ATP Finals?",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPADVANCE",
+  "title": "ATP Stage Qualifiers",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTTMATCH",
+  "title": "Women's Table Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEWTAYLORREP",
+  "title": "Reputation Taylor's Version",
+  "category": "Entertainment",
+  "tags": [
+   "Music"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXITFWDOUBLES",
+  "title": "ITF Women's Doubles Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPS5GWINNER",
+  "title": "ATP set 5 game winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "RTCHALLENGERS",
+  "title": "Challengers Rotten Tomatoes score",
+  "category": "Entertainment",
+  "tags": [
+   "Movies",
+   "Rotten Tomatoes"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPMCO",
+  "title": "Movistar Chile Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPEXACTMATCH",
+  "title": "ATP Exact Match Score",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAFINALS",
+  "title": "WTA Finals Champion",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXDAVISCUP",
+  "title": "Davis Cup Champions",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXSINNERFINISH",
+  "title": "Jannik Sinner to Complete Tennis",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPGRANDSLAMFIELD",
+  "title": "ATP Grand Slam Field Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXFOPENWMENSINGLE",
+  "title": "French Open women's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXLAVERCUPMATCH",
+  "title": "Laver Cup Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXIWMEN",
+  "title": "Indian Wells Men's Singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPEXACTSETS",
+  "title": "testing",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXAOMEN",
+  "title": "Australian Open Mens",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTTSTARMATCH",
+  "title": "TT Star Series Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXBATTLEOFSEXES",
+  "title": "Battle of the Sexes Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMADMEN",
+  "title": "Men's Madrid Open Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAGRANDSLAM",
+  "title": "WTA Grand Slam",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXDDFWOMENSINGLES",
+  "title": "Dubai Duty Free Tennis Championships",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTABLETENNIS",
+  "title": "Table Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "NEWTAYLOR-TS",
+  "title": "New taylor",
+  "category": "Entertainment",
+  "tags": [
+   "Music",
+   "Taylor Swift"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXSCRSENSOUTRIGHT",
+  "title": "Will the South Carolina Republican Senate special primary be won outright?",
+  "category": "Elections",
+  "tags": [
+   "Primaries"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXAOWOMEN",
+  "title": "Australian Open Womens",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAIT",
+  "title": "WTA Italian Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXUNITEDCUPADVANCE",
+  "title": "United Cup Advance",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEWTAYLOR",
+  "title": "Taylor Swift album",
+  "category": "Entertainment",
+  "tags": [
+   "Music"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPACES",
+  "title": "ATP Tennis Aces",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWIMWOMEN",
+  "title": "Wimbledon Championship Women's",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXRTCHALLENGERS",
+  "title": "Challengers Rotten Tomatoes score",
+  "category": "Entertainment",
+  "tags": [
+   "Movies",
+   "Rotten Tomatoes"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMRBEASTSALESFORCECHALLENGE",
+  "title": "MR BEAST SALES FORCE CHALLENGE",
+  "category": "Social",
+  "tags": null,
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXSIXKINGSMATCH",
+  "title": "Six Kings Slam Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPTOTALSETS",
+  "title": "ATP Total Sets",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXIWMENDOUBLES",
+  "title": "Indian Wells Men's Doubles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTENNISSSSSS",
+  "title": "KXTENNISSSSSS",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXGOLFTENNISMAJORS",
+  "title": "More Major Wins, Tennis vs Golf",
+  "category": "Sports",
+  "tags": [
+   "Golf",
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPCHALLENGERMATCH",
+  "title": "Challenger ATP ",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPDOUBLES",
+  "title": "ATP Doubles Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXROMENSDOUBLES",
+  "title": "Rio Open men Doubles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXO13MENSINGLES",
+  "title": "Open 13 (Marseille) Mens' Singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPGAMETOTAL",
+  "title": "ATP Total Games",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTADOUBLES",
+  "title": "WTA Doubles Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPGSPREAD",
+  "title": "ATP Game Spread",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWIMMEN",
+  "title": "Wimbledon Championship Men's",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMUSKCHALLENGERS",
+  "title": "Musk challengers",
+  "category": "Elections",
+  "tags": [
+   "2028",
+   "Mixed Combos",
+   "US Elections",
+   "Other US Elections",
+   "Who runs",
+   "Election Combos"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXSIXKINGSQUARTER",
+  "title": "Six Kings Slam Quarterfinals",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXFOWOMENSINGLES",
+  "title": "French Open women's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPMATCH",
+  "title": "ATP Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPGTOTAL",
+  "title": "ATP Total Games",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPMC",
+  "title": "ATP Monte Carlo",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTRUMPVISITFED",
+  "title": "Will Trump visit the Federal Reserve?",
+  "category": "Politics",
+  "tags": [
+   "Travel & meetings",
+   "Trump"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXAUTRADEBAL",
+  "title": "Australia Balance of Trade ",
+  "category": "Economics",
+  "tags": [
+   "Growth"
+  ],
+  "frequency": "monthly",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXITTFWOMEN",
+  "title": "ITTF Women Tournament Champion",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTACOMPETE",
+  "title": "To compete in WTA tournament",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPT5RANK",
+  "title": "Top 5 Ranked Player ATP",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMCMMEN",
+  "title": "ATP Monte-Carlo Masters Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTENNISGRANDSLAM",
+  "title": "Tennis Grand Slam",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXSIXKINGSSEMI",
+  "title": "Six Kings Slam Semifinals",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPROUND",
+  "title": "Will player reach round?",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPGRANDSLAM",
+  "title": "ATP Grand Slam",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEWTAYLOR-TS",
+  "title": "New taylor",
+  "category": "Entertainment",
+  "tags": [
+   "Music"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMOWOMEN",
+  "title": "Miami Open Winner (Women's)",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXFOPENMENSINGLE",
+  "title": "French Open men's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAMIA",
+  "title": "WTA Miami",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXDAVISCUPSETWINNER",
+  "title": "Davis Cup Set Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEWTARIFFS",
+  "title": "New tariffs this month?",
+  "category": "Politics",
+  "tags": [
+   "Recurring",
+   "Economy",
+   "Trade & tariffs"
+  ],
+  "frequency": "monthly",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPNOVAK25",
+  "title": "When will Novak win his 25th Major?",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPSSPREAD",
+  "title": "ATP Set Spread",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTA1RANK",
+  "title": "WTA #1 Ranked",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTENNISMAJORDJOKOVIC",
+  "title": "Djokovic major",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXSIXKINGSSLAM",
+  "title": "Six Kings Slam Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPTIEBREAK",
+  "title": "Tiebreak to occur in Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPRETURN",
+  "title": "ATP Player to Return by Date",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXBDSFTCHALLENGE",
+  "title": "Bob Does Sports Free Throw Challenge",
+  "category": "Sports",
+  "tags": [
+   "Basketball"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPGAME",
+  "title": "ATP Tennis Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTATOURNWIN",
+  "title": "Will player win tournament",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAIWO",
+  "title": "Indian Wells Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXITFWMATCH",
+  "title": "ITF Women's Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXCALCFO",
+  "title": "Will Carlos Alcaraz play in French Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXDDFMENSINGLES",
+  "title": "Dubai Duty Free Tennis Championships",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPWDDF",
+  "title": "ATP Tour Dubai Duty Free",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPCHALLENGERSETWINNER",
+  "title": "Challenger Set Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXSIXKINGSSLAMMATCH",
+  "title": "Six Kings Slam Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTTMATCH",
+  "title": "Men's Table Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXIWWOMEN",
+  "title": "Indian Wells Women's Singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAADVANCE",
+  "title": "WTA Stage Qualifiers",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "WTAX",
+  "title": "Wealth tax",
+  "category": "Economics",
+  "tags": [
+   "Bills",
+   "Growth"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXPLAYERDEAL",
+  "title": "Next Brand Deal",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPWTA",
+  "title": "Men and Women Tournament Winners",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXVTGOVOUTRIGHT",
+  "title": "Will anyone win the Vermont Governor election outright?",
+  "category": "Elections",
+  "tags": [
+   "US Elections",
+   "Governor"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMADWOMEN",
+  "title": "Madrid Open Winner (Women's)",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTTELITEMATCH",
+  "title": "TT Elite Series Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXGRANDSLAMJFONSECA",
+  "title": "Wil Joao Fonseca Win a grand slam",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "NEWTAYLOR",
+  "title": "Taylor Swift album",
+  "category": "Entertainment",
+  "tags": [
+   "Music",
+   "Taylor Swift"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXESPYTENNIS",
+  "title": "BEST TENNIS PLAYER\u202c",
+  "category": "Entertainment",
+  "tags": [
+   "Awards"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPIWO",
+  "title": "Indian Wells Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPS2GWINNER",
+  "title": "ATP set 2 game winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEWTAYLOR-R",
+  "title": "New Taylor Reputation",
+  "category": "Entertainment",
+  "tags": [
+   "Music"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXQOWOMENSINGLES",
+  "title": "Qatar Open Women's Singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPFINALS",
+  "title": "ATP Finals Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXBELCHALLTOTAL",
+  "title": "Total",
+  "category": "Sports",
+  "tags": [
+   "Soccer"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXDAVISCUPADVANCE",
+  "title": "Davis Cup Advance",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPMEN",
+  "title": "Mens ATP Tournament Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPMIA",
+  "title": "ATP Miami",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAGTOTAL",
+  "title": "WTA Total Games",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPNATWINNER",
+  "title": "Nationality of Tennis Tournament Winner ",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAMOA",
+  "title": "WTA Tour Merida Open Akron",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTADDF",
+  "title": "WTA Tour Dubai Duty Free",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXALCARAZCOACH",
+  "title": "Carlos Alcaraz Next Coach",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXBATTLEOFSEXESSET",
+  "title": "Battle of the Sexes Set Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTTELITEGAME",
+  "title": "TT Elite Series Table Tennis Game",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAMATCH",
+  "title": "WTA Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTASERENA",
+  "title": "Serena Williams WTA",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXLOWTATL",
+  "title": "Low Temperature Atlanta",
+  "category": "Climate and Weather",
+  "tags": [
+   "Daily temperature"
+  ],
+  "frequency": "daily",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPS1GWINNER",
+  "title": "ATP set 1 game winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "NEWTAYLORREP",
+  "title": "Reputation Taylor's Version",
+  "category": "Entertainment",
+  "tags": [
+   "Music",
+   "Taylor Swift"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMOMEN",
+  "title": "Miami Open Winner (Men's)",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXFOMEN",
+  "title": "French Open Men's",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAATX",
+  "title": "WTA Tour ATX Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATP",
+  "title": "Men's Tournament Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXAOMENSINGLES",
+  "title": "Argentina Open men's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWMENSINGLES",
+  "title": "WIMBLEDON men's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPGWINNER",
+  "title": "ATP Game Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMIXEDDOUBLESMATCH",
+  "title": "Mixed Doubles Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNASCARCHALLENGE",
+  "title": "NASCAR In-Season Challenge",
+  "category": "Sports",
+  "tags": [
+   "Motorsport"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXROMENSSINGLES",
+  "title": "Rio Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEWTAYLORAMA",
+  "title": "What will Taylor Swift announce at AMA's?",
+  "category": "Entertainment",
+  "tags": [
+   "Music"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPSETWINNER",
+  "title": "ATP Set Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTTTEAMMATCH",
+  "title": "Team Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXSDRGOVOUTRIGHT",
+  "title": "SD RGov Outright",
+  "category": "Elections",
+  "tags": null,
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEWTAIPEIMAYOR",
+  "title": "New Taipei mayoral election winner",
+  "category": "Elections",
+  "tags": [
+   "International elections",
+   "East Asia"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEWTAYLORAMAS",
+  "title": "Taylor Swift AMAs albums",
+  "category": "Entertainment",
+  "tags": [
+   "Music"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAGAME",
+  "title": "WTA Tennis Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXBELCHALLBTTS",
+  "title": "Both teams to score",
+  "category": "Sports",
+  "tags": [
+   "Soccer"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXITTFWOMENMATCH",
+  "title": "ITTF Women Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTENNISEXHIBITION",
+  "title": "Tennis Exhibition Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXITTFMENMATCH",
+  "title": "ITTF Table Tennis",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAROE",
+  "title": "WTA Round of Elimination",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTACHALLENGERMATCH",
+  "title": "Challenger WTA",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXITFMATCH",
+  "title": "ITF Men's Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPSETSWEEP",
+  "title": "Winner without dropping a set",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXMCMEN",
+  "title": "ATP Monte-Carlo Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXFOMENSINGLES",
+  "title": "French Open men's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTASETWINNER",
+  "title": "WTA Set Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXCHALLENGERMATCH",
+  "title": "Challenger ATP ",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPS3GWINNER",
+  "title": "ATP set 3 game winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXBELCHALLSPREAD",
+  "title": "Spread",
+  "category": "Sports",
+  "tags": [
+   "Soccer"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXQEMOMENSSINGLES",
+  "title": "Qatar ExxonMobil Open",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "NEWTAYLOR-R",
+  "title": "New Taylor Reputation",
+  "category": "Entertainment",
+  "tags": [
+   "Music",
+   "Taylor Swift"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXBELCHALLGAME",
+  "title": "Belgium Challenger Pro League Game",
+  "category": "Sports",
+  "tags": [
+   "Soccer"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXKITKATPOS",
+  "title": "Kit Kat Point of Sale Growth",
+  "category": "Financials",
+  "tags": [
+   "Company metrics",
+   "Point of Sale",
+   "Companies"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXTABLETENNISMATCH",
+  "title": "Men's Table Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXGRANDSLAM",
+  "title": "Grand Slam Wins by Year",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAEXACTMATCH",
+  "title": "WTA Exact Match Score",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPCOMPETE",
+  "title": "ATP Player to Compete",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPMAD",
+  "title": "ATP Madrid",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAX",
+  "title": "Wealth tax",
+  "category": "Politics",
+  "tags": [
+   "Growth"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXKXKXKXKXKD",
+  "title": "kxkxkxk",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPCHALLENGERDOUBLES",
+  "title": "ATP Challenger Doubles Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXLAVERCUPDOUBLESMATCH",
+  "title": "Laver Cup Doubles Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXUSOMENSINGLES",
+  "title": "US Open men's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPNEXTGEN",
+  "title": "ATP Next Gen Finals",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPRETIRE",
+  "title": "ATP Tennis Retirement",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAMAD",
+  "title": "WTA Madrid",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPGAMESPREAD",
+  "title": "ATP Game Spread",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXLIGAPROMATCH",
+  "title": "Russia Liga Pro Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXPICKLEBALLMATCH",
+  "title": "Pickleball Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPMENTION",
+  "title": "ATP Mentions",
+  "category": "Mentions",
+  "tags": [
+   "Sports"
+  ],
+  "frequency": "one_off",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXDEBUTRANKGAGA",
+  "title": "Lady Gaga next album",
+  "category": "Entertainment",
+  "tags": [
+   "Music",
+   "Music charts"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXBELCHALLADVANCE",
+  "title": "Advance",
+  "category": "Sports",
+  "tags": [
+   "Soccer"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTABLETENNISMATCH",
+  "title": "Women's Table Tennis Match",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXEXHIBITIONMEN",
+  "title": "Men's Tennis Exhibition Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXITTFMEN",
+  "title": "ITTF Men Tournament Winner",
+  "category": "Sports",
+  "tags": [
+   "Table Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPS4GWINNER",
+  "title": "ATP set 4 game winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATP1RANK",
+  "title": "ATP #1 Ranked Player",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWTAACES",
+  "title": "WTA Tennis Aces",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXUNITEDCUPMATCH",
+  "title": "United Cup Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXDAVISCUPMATCH",
+  "title": "Davis Cup Match",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXLOWTAUS",
+  "title": "Lowest temperature in Austin",
+  "category": "Climate and Weather",
+  "tags": [
+   "Daily temperature"
+  ],
+  "frequency": "daily",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPAMT",
+  "title": "ATP Tour Abierto Mexican Telcel presentado por HSBC",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPNATSTAGE",
+  "title": "How many players from country reach stage of tournament?",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXFOWOMEN",
+  "title": "French Open Women's",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXWWOMENSINGLES",
+  "title": "Wimbledon women's singles",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "annual",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXATPANYSET",
+  "title": "ATP Any Set Winner",
+  "category": "Sports",
+  "tags": [
+   "Tennis"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ },
+ {
+  "ticker": "KXNEUTRONORBIT",
+  "title": "Neutron rocket orbit",
+  "category": "Science and Technology",
+  "tags": [
+   "Space"
+  ],
+  "frequency": "custom",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1
+ }
+]
