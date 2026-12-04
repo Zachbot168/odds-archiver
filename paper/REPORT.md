@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-03 23:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-04 01:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -10,7 +10,7 @@ Updated 2026-12-03 23:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 | GAP24-K@v1 | 18 | 13 | $1,300 | $-474 | -36.4% | -2.38% | -0.96 | 46% | -2.38% | 22% of 9 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 30 | 18 | $1,620 | $-503 | -31.0% | -3.28% | -1.64 | 39% | -3.28% | 28% of 18 | interim |
+| R24-K@v2 | 30 | 19 | $1,720 | $-274 | -16.0% | -3.28% | -1.64 | 39% | -3.28% | 28% of 18 | interim |
 | LG24-K@v2 | 13 | 8 | $800 | $23 | +2.9% | +3.29% | 1.93 | 75% | +3.29% | 43% of 7 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
@@ -49,13 +49,13 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | Model | Hours | Source | Status | Games |
 |---|---|---|---|---|
 | v1 | 24h | history | ok | 38 |
-| v1 | 24h | live | no_valid_quote | 3 |
-| v1 | 24h | live | ok | 52 |
+| v1 | 24h | live | no_valid_quote | 4 |
+| v1 | 24h | live | ok | 54 |
 | v2 | 12h | history | ok | 12 |
 | v2 | 12h | live | no_valid_quote | 7 |
 | v2 | 12h | live | ok | 54 |
 | v2 | 24h | history | ok | 38 |
-| v2 | 24h | live | no_valid_quote | 3 |
-| v2 | 24h | live | ok | 52 |
+| v2 | 24h | live | no_valid_quote | 4 |
+| v2 | 24h | live | ok | 54 |
 
 Columns and method: `paper/README.md`. Raw logs: `paper/log/`.
