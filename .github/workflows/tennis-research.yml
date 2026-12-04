@@ -1,0 +1,39 @@
+name: tennis-research
+# Thread "Test low-tier tennis value bets": Kalshi ITF/Challenger vs Pinnacle.
+# Runs only on pushes to the research branch; writes to data/tennis/ on that branch.
+on:
+  push:
+    branches: [claude/project-thread-38r5mf]
+    paths: ["tennis/*", ".github/workflows/tennis-research.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tennis-research
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Run step named in tennis/STEP
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+        run: |
+          step=$(cat tennis/STEP)
+          echo "step=$step"
+          bash tennis/run_$step.sh
+      - name: Commit outputs
+        if: always()
+        run: |
+          git config user.name "odds-archiver"
+          git config user.email "odds-archiver@users.noreply.github.com"
+          git add -f data/tennis 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "tennis research: $(cat tennis/STEP) $(date -u +%FT%H:%MZ)"
+            for i in 1 2 3 4 5; do git pull -q --rebase -X ours origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep 10; done
+          fi
