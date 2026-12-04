@@ -160,20 +160,20 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921581,ncaaw,2026-12-04T01:00Z,UC San Diego Tritons,California Baptist Lancers,75,53,STATUS_FINAL,False,2026-12-04T03:00:39Z
 401923134,ncaaw,2026-12-04T01:00Z,Utah Valley Wolverines,Long Beach State Beach,77,43,STATUS_FINAL,False,2026-12-04T03:00:39Z
 401923331,ncaaw,2026-12-04T01:00Z,Denver Pioneers,Colorado Buffaloes,62,65,STATUS_IN_PROGRESS,False,2026-12-04T03:00:39Z
-401906069,ncaaw,2026-12-04T02:00Z,California Golden Bears,Texas A&M Aggies,42,30,STATUS_HALFTIME,False,2026-12-04T03:00:39Z
-401906111,ncaaw,2026-12-04T02:00Z,Arkansas Razorbacks,Wake Forest Demon Deacons,26,47,STATUS_IN_PROGRESS,False,2026-12-04T03:00:39Z
+401906069,ncaaw,2026-12-04T02:00Z,California Golden Bears,Texas A&M Aggies,42,30,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
+401906111,ncaaw,2026-12-04T02:00Z,Arkansas Razorbacks,Wake Forest Demon Deacons,29,49,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
 401912958,ncaaw,2026-12-04T02:00Z,Virginia Tech Hokies,Tennessee Lady Volunteers,37,37,STATUS_HALFTIME,False,2026-12-04T03:00:39Z
-401914329,ncaaw,2026-12-04T02:00Z,Eastern Washington Eagles,Portland State Vikings,38,25,STATUS_IN_PROGRESS,False,2026-12-04T03:00:39Z
-401914330,ncaaw,2026-12-04T02:00Z,Idaho Vandals,Northern Colorado Bears,32,33,STATUS_HALFTIME,False,2026-12-04T03:00:39Z
-401914331,ncaaw,2026-12-04T02:00Z,Idaho State Bengals,Southern Utah Thunderbirds,38,29,STATUS_IN_PROGRESS,False,2026-12-04T03:00:39Z
-401914332,ncaaw,2026-12-04T02:00Z,Montana Lady Griz,Northern Arizona Lumberjacks,45,28,STATUS_HALFTIME,False,2026-12-04T03:00:39Z
+401914329,ncaaw,2026-12-04T02:00Z,Eastern Washington Eagles,Portland State Vikings,40,29,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
+401914330,ncaaw,2026-12-04T02:00Z,Idaho Vandals,Northern Colorado Bears,37,33,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
+401914331,ncaaw,2026-12-04T02:00Z,Idaho State Bengals,Southern Utah Thunderbirds,40,34,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
+401914332,ncaaw,2026-12-04T02:00Z,Montana Lady Griz,Northern Arizona Lumberjacks,45,30,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
 401916009,ncaaw,2026-12-04T02:00Z,Mississippi State Bulldogs,Virginia Cavaliers,39,33,STATUS_HALFTIME,False,2026-12-04T03:00:39Z
 401918834,ncaaw,2026-12-04T02:00Z,Vanderbilt Commodores,Notre Dame Fighting Irish,32,35,STATUS_HALFTIME,False,2026-12-04T03:00:39Z
-401921466,ncaaw,2026-12-04T02:00Z,Cal Poly Mustangs,Cal State Northridge Matadors,22,26,STATUS_IN_PROGRESS,False,2026-12-04T03:00:39Z
-401921497,ncaaw,2026-12-04T02:00Z,UC Santa Barbara Gauchos,Cal State Bakersfield Roadrunners,29,22,STATUS_HALFTIME,False,2026-12-04T03:00:39Z
-401921619,ncaaw,2026-12-04T02:00Z,UC Riverside Highlanders,UC Irvine Anteaters,14,16,STATUS_IN_PROGRESS,False,2026-12-04T03:00:39Z
-401921524,ncaaw,2026-12-04T02:30Z,Sacramento State Hornets,Cal State Fullerton Titans,27,13,STATUS_IN_PROGRESS,False,2026-12-04T03:00:39Z
-401917737,ncaaw,2026-12-04T03:00Z,Santa Clara Broncos,San Diego State Aztecs,0,0,STATUS_SCHEDULED,False,2026-12-02T00:00:33Z
+401921466,ncaaw,2026-12-04T02:00Z,Cal Poly Mustangs,Cal State Northridge Matadors,26,31,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
+401921497,ncaaw,2026-12-04T02:00Z,UC Santa Barbara Gauchos,Cal State Bakersfield Roadrunners,29,22,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
+401921619,ncaaw,2026-12-04T02:00Z,UC Riverside Highlanders,UC Irvine Anteaters,20,16,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
+401921524,ncaaw,2026-12-04T02:30Z,Sacramento State Hornets,Cal State Fullerton Titans,27,18,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
+401917737,ncaaw,2026-12-04T03:00Z,Santa Clara Broncos,San Diego State Aztecs,0,0,STATUS_IN_PROGRESS,False,2026-12-04T03:04:38Z
 401923014,ncaaw,2026-12-04T16:00Z,Xavier Musketeers,Marquette Golden Eagles,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401923119,ncaaw,2026-12-04T19:00Z,St. John's Red Storm,Providence Friars,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401916191,ncaaw,2026-12-04T23:30Z,Cincinnati Bearcats,Ball State Cardinals,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
