@@ -174,7 +174,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921619,ncaaw,2026-12-04T02:00Z,UC Riverside Highlanders,UC Irvine Anteaters,50,58,STATUS_FINAL,False,2026-12-04T04:30:37Z
 401921524,ncaaw,2026-12-04T02:30Z,Sacramento State Hornets,Cal State Fullerton Titans,61,69,STATUS_FINAL,False,2026-12-04T04:30:37Z
 401917737,ncaaw,2026-12-04T03:00Z,Santa Clara Broncos,San Diego State Aztecs,85,69,STATUS_FINAL,False,2026-12-04T05:00:50Z
-401923014,ncaaw,2026-12-04T16:00Z,Xavier Musketeers,Marquette Golden Eagles,45,46,STATUS_IN_PROGRESS,False,2026-12-04T17:30:48Z
+401923014,ncaaw,2026-12-04T16:00Z,Xavier Musketeers,Marquette Golden Eagles,64,59,STATUS_IN_PROGRESS,False,2026-12-04T18:00:49Z
 401923119,ncaaw,2026-12-04T19:00Z,St. John's Red Storm,Providence Friars,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401916191,ncaaw,2026-12-04T23:30Z,Cincinnati Bearcats,Ball State Cardinals,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401907170,ncaaw,2026-12-05T00:00Z,West Virginia Mountaineers,Harvard Crimson,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
