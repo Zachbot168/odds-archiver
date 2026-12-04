@@ -230,7 +230,6 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401913818,ncaaw,2026-12-05T21:00Z,Stonehill Skyhawks,UMass Lowell River Hawks,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401913838,ncaaw,2026-12-05T21:00Z,Rice Owls,Princeton Tigers,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401914336,ncaaw,2026-12-05T21:00Z,Idaho State Bengals,Utah Tech Trailblazers,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
-401914337,ncaaw,2026-12-05T21:00Z,Montana State Bobcats,Northern Arizona Lumberjacks,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401914338,ncaaw,2026-12-05T21:00Z,Weber State Wildcats,Southern Utah Thunderbirds,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401917740,ncaaw,2026-12-05T21:00Z,Seattle U Redhawks,North Texas Mean Green,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401919089,ncaaw,2026-12-05T21:00Z,Robert Morris Colonials,Milwaukee Panthers,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
@@ -252,4 +251,5 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401919088,ncaaw,2026-12-05T22:30Z,Youngstown State Penguins,Green Bay Phoenix,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401921848,ncaaw,2026-12-05T23:00Z,Iowa Hawkeyes,Nebraska Cornhuskers,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401921850,ncaaw,2026-12-05T23:00Z,Washington Huskies,USC Trojans,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
+401914337,ncaaw,2026-12-06T01:00Z,Montana State Bobcats,Northern Arizona Lumberjacks,0,0,STATUS_SCHEDULED,False,2026-12-04T22:30:38Z
 401913062,ncaaw,2026-12-06T03:30Z,New Mexico Lobos,Arizona Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
