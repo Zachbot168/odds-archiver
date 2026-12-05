@@ -207,7 +207,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922330,ncaaw,2026-12-05T19:00Z,Longwood Lancers,Furman Paladins,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401926104,ncaaw,2026-12-05T19:00Z,Little Rock Trojans,Jacksonville Dolphins,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401927041,ncaaw,2026-12-05T19:00Z,Presbyterian Blue Hose,Western Carolina Catamounts,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
-401927072,ncaaw,2026-12-05T19:00Z,Oklahoma Sooners,Michigan Wolverines,32,30,STATUS_IN_PROGRESS,True,2026-12-05T15:00:43Z
+401927072,ncaaw,2026-12-05T19:00Z,Oklahoma Sooners,Michigan Wolverines,0,0,STATUS_SCHEDULED,True,2026-12-05T15:30:38Z
 401927099,ncaaw,2026-12-05T19:00Z,South Carolina Upstate Spartans,Samford Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401927463,ncaaw,2026-12-05T19:00Z,UT Martin Skyhawks,North Alabama Lions,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401928577,ncaaw,2026-12-05T19:00Z,Utah State Aggies,San José State Spartans,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
