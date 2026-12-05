@@ -187,7 +187,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918788,ncaaw,2026-12-05T00:30Z,Omaha Mavericks,Stephen F. Austin Ladyjacks,74,79,STATUS_FINAL,False,2026-12-05T03:00:41Z
 401918438,ncaaw,2026-12-05T01:00Z,Tarleton State Texans,Schreiner Mountaineers,98,24,STATUS_FINAL,False,2026-12-05T03:00:41Z
 401917189,ncaaw,2026-12-05T02:00Z,Gonzaga Bulldogs,Yale Bulldogs,87,45,STATUS_FINAL,False,2026-12-05T04:00:38Z
-401917739,ncaaw,2026-12-05T02:00Z,San Francisco Dons,Boise State Broncos,86,79,STATUS_IN_PROGRESS,False,2026-12-05T04:00:38Z
+401917739,ncaaw,2026-12-05T02:00Z,San Francisco Dons,Boise State Broncos,86,81,STATUS_FINAL,False,2026-12-05T04:30:45Z
 401915672,ncaaw,2026-12-05T16:00Z,Dartmouth Big Green,Iona Gaels,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401920318,ncaaw,2026-12-05T17:00Z,SE Louisiana Lady Lions,Incarnate Word Cardinals,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401921849,ncaaw,2026-12-05T17:00Z,Rutgers Scarlet Knights,Ohio State Buckeyes,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
