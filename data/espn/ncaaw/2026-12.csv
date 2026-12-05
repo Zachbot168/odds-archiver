@@ -188,9 +188,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918438,ncaaw,2026-12-05T01:00Z,Tarleton State Texans,Schreiner Mountaineers,98,24,STATUS_FINAL,False,2026-12-05T03:00:41Z
 401917189,ncaaw,2026-12-05T02:00Z,Gonzaga Bulldogs,Yale Bulldogs,87,45,STATUS_FINAL,False,2026-12-05T04:00:38Z
 401917739,ncaaw,2026-12-05T02:00Z,San Francisco Dons,Boise State Broncos,86,81,STATUS_FINAL,False,2026-12-05T04:30:45Z
-401915672,ncaaw,2026-12-05T16:00Z,Dartmouth Big Green,Iona Gaels,44,53,STATUS_END_PERIOD,False,2026-12-05T17:30:43Z
-401920318,ncaaw,2026-12-05T17:00Z,SE Louisiana Lady Lions,Incarnate Word Cardinals,14,18,STATUS_IN_PROGRESS,False,2026-12-05T17:30:43Z
-401921849,ncaaw,2026-12-05T17:00Z,Rutgers Scarlet Knights,Ohio State Buckeyes,16,15,STATUS_IN_PROGRESS,False,2026-12-05T17:30:43Z
+401915672,ncaaw,2026-12-05T16:00Z,Dartmouth Big Green,Iona Gaels,60,69,STATUS_FINAL,False,2026-12-05T18:00:47Z
+401920318,ncaaw,2026-12-05T17:00Z,SE Louisiana Lady Lions,Incarnate Word Cardinals,16,26,STATUS_IN_PROGRESS,False,2026-12-05T18:00:47Z
+401921849,ncaaw,2026-12-05T17:00Z,Rutgers Scarlet Knights,Ohio State Buckeyes,25,24,STATUS_HALFTIME,False,2026-12-05T18:00:47Z
 401909690,ncaaw,2026-12-05T18:00Z,Brown Bears,George Washington Revolutionaries,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401911512,ncaaw,2026-12-05T18:00Z,Ohio Bobcats,Radford Highlanders,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401919518,ncaaw,2026-12-05T18:00Z,Boston University Terriers,UNLV Lady Rebels,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
