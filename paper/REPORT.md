@@ -1,20 +1,20 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-05 21:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-05 21:58 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
 | Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R24-K@v1 | 63 | 37 | $3,557 | $-274 | -7.7% | -1.03% | -0.74 | 47% | -1.03% | 27% of 49 | interim |
-| GAP24-K@v1 | 32 | 19 | $1,900 | $-265 | -14.0% | -0.47% | -0.22 | 56% | -0.47% | 22% of 23 | interim |
+| R24-K@v1 | 63 | 40 | $3,842 | $-559 | -14.6% | -1.03% | -0.74 | 47% | -1.03% | 27% of 49 | interim |
+| GAP24-K@v1 | 32 | 21 | $2,100 | $-465 | -22.2% | -0.47% | -0.22 | 56% | -0.47% | 22% of 23 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 57 | 37 | $3,454 | $-35 | -1.0% | -2.60% | -1.56 | 45% | -2.60% | 22% of 45 | interim |
-| LG24-K@v2 | 25 | 14 | $1,400 | $105 | +7.5% | +3.08% | 1.75 | 71% | +3.08% | 26% of 19 | interim |
+| R24-K@v2 | 57 | 39 | $3,654 | $-235 | -6.4% | -2.60% | -1.56 | 45% | -2.60% | 22% of 45 | interim |
+| LG24-K@v2 | 25 | 15 | $1,500 | $5 | +0.4% | +3.08% | 1.75 | 71% | +3.08% | 26% of 19 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
-| LG12-K@v2 | 23 | 17 | $1,700 | $-287 | -16.9% | -0.46% | -0.23 | 50% | -0.46% | 12% of 17 | interim |
+| LG12-K@v2 | 23 | 19 | $1,900 | $-487 | -25.6% | -0.46% | -0.23 | 50% | -0.46% | 12% of 17 | interim |
 
 ## Kalshi rules with the stake capped at the size shown at the ask (live decisions only)
 
