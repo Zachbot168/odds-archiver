@@ -10,11 +10,12 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write               # to commit the new data back to the repo
+  contents: write
+  issues: write                 # one alert issue instead of an email per failed run               # to commit the new data back to the repo
 
 jobs:
   archive:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}   # set repo variable RUNNER=self-hosted to run on your own machine
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -25,6 +26,11 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python archiver.py
+      - name: Hockey value paper trading (paper/RULES-HOCKEY-VALUE-2026-12-03.md)
+        continue-on-error: true       # never let it stop the archive commit
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python paper/hockey_value.py run
       - name: Pop culture paper trading (paper/RULES-POPCULTURE-2026-12-05.md)
         continue-on-error: true       # never let it stop the archive commit
         run: python paper/popculture.py run
@@ -35,8 +41,16 @@ jobs:
         run: |
           git config user.name "odds-archiver"
           git config user.email "odds-archiver@users.noreply.github.com"
-          git add data
+          git add data paper/hockey paper/popculture
           if git diff --cached --quiet; then echo "no new data"; exit 0; fi
           git commit -q -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do { git pull -q --rebase -X ours || { git rebase --abort; false; }; } && git push -q && exit 0; sleep 5; done
           exit 1
+      - name: Alert once if failing
+        if: failure() && github.ref == 'refs/heads/main' && github.event_name != 'push'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: bash .github/scripts/alert.sh fail
+      - name: Close alert if recovered
+        if: success() && github.ref == 'refs/heads/main' && github.event_name != 'push'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: bash .github/scripts/alert.sh ok
