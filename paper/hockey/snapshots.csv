@@ -175,3 +175,33 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-05T08:20:44Z,icehockey_sweden_hockey_league,56827fcce751e4ad6acb3797eb00e038,2026-12-05T14:15:00Z,Örebro HK,Malmö Redhawks,6,espnbet,A,1.95,1.95,2026-12-05T08:19:52Z,own
 2026-12-05T08:20:44Z,icehockey_sweden_hockey_league,56827fcce751e4ad6acb3797eb00e038,2026-12-05T14:15:00Z,Örebro HK,Malmö Redhawks,6,draftkings,H,1.85,1.85,2026-12-05T08:19:59Z,own
 2026-12-05T08:20:44Z,icehockey_sweden_hockey_league,56827fcce751e4ad6acb3797eb00e038,2026-12-05T14:15:00Z,Örebro HK,Malmö Redhawks,6,draftkings,A,1.98,1.98,2026-12-05T08:19:59Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,pinnacle,H,2.35,2.35,2026-12-05T09:00:51Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,pinnacle,A,1.59,1.59,2026-12-05T09:00:51Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,espnbet,H,2.3,2.3,2026-12-05T09:00:34Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,espnbet,A,1.62,1.62,2026-12-05T09:00:34Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,hardrockbet,H,2.25,2.25,2026-12-05T09:00:00Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,hardrockbet,A,1.62,1.62,2026-12-05T09:00:00Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,draftkings,H,2.36,2.36,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,draftkings,A,1.62,1.62,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,betrivers,H,2.4,2.4,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,59f7a7507b8ca8f1b082613e8335b95d,2026-12-05T15:00:00Z,HPK,Tappara,6,betrivers,A,1.56,1.56,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,pinnacle,H,2.09,2.09,2026-12-05T09:00:51Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,pinnacle,A,1.74,1.74,2026-12-05T09:00:51Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,espnbet,H,2.0,2.0,2026-12-05T09:00:34Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,espnbet,A,1.8,1.8,2026-12-05T09:00:34Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,hardrockbet,H,2.05,2.05,2026-12-05T09:00:00Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,hardrockbet,A,1.74,1.74,2026-12-05T09:00:00Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,draftkings,H,2.1,2.1,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,draftkings,A,1.77,1.77,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,betrivers,H,2.1,2.1,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,f45caa53f15b269cc19a410b3d04e984,2026-12-05T15:00:00Z,JYP,Ilves,6,betrivers,A,1.74,1.74,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,pinnacle,H,2.9,2.9,2026-12-05T09:00:51Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,pinnacle,A,1.4,1.4,2026-12-05T09:00:51Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,espnbet,H,2.7,2.7,2026-12-05T09:00:34Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,espnbet,A,1.45,1.45,2026-12-05T09:00:34Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,hardrockbet,H,2.7,2.7,2026-12-05T09:00:00Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,hardrockbet,A,1.44,1.44,2026-12-05T09:00:00Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,betrivers,H,2.85,2.85,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,betrivers,A,1.43,1.43,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,draftkings,H,2.85,2.85,2026-12-05T08:59:46Z,own
+2026-12-05T09:00:56Z,icehockey_liiga,d0a8db61c38e4ecc0361a9574a61cfe3,2026-12-05T15:00:00Z,KooKoo,Kiekko-Espoo,6,draftkings,A,1.44,1.44,2026-12-05T08:59:46Z,own
