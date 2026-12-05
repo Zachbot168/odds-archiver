@@ -167,6 +167,8 @@ def run(now: dt.datetime):
         except Exception as e:
             print(f"{s}: listing failed: {e!r}")
             continue
+        hrs = sorted((parse(m["close_time"]) - now).total_seconds() / 3600 for m in ms if m.get("close_time"))
+        print(f"{s}: {len(ms)} open markets; next closes in " + ", ".join(f"{h:.1f}h" for h in hrs[:3] if h > 0))
         for m in ms:
             if m["ticker"] in decided or not m.get("close_time"):
                 continue
