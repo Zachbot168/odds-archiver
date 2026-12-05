@@ -176,13 +176,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917737,ncaaw,2026-12-04T03:00Z,Santa Clara Broncos,San Diego State Aztecs,85,69,STATUS_FINAL,False,2026-12-04T05:00:50Z
 401923014,ncaaw,2026-12-04T16:00Z,Xavier Musketeers,Marquette Golden Eagles,66,59,STATUS_FINAL,False,2026-12-04T18:30:38Z
 401923119,ncaaw,2026-12-04T19:00Z,St. John's Red Storm,Providence Friars,66,47,STATUS_FINAL,False,2026-12-04T21:00:49Z
-401916191,ncaaw,2026-12-04T23:30Z,Cincinnati Bearcats,Ball State Cardinals,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
+401916191,ncaaw,2026-12-04T23:30Z,Cincinnati Bearcats,Ball State Cardinals,24,18,STATUS_IN_PROGRESS,False,2026-12-05T00:00:49Z
 401907170,ncaaw,2026-12-05T00:00Z,West Virginia Mountaineers,Harvard Crimson,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401913869,ncaaw,2026-12-05T00:00Z,South Florida Bulls,Morgan State Lady Bears,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401918745,ncaaw,2026-12-05T00:00Z,Lindenwood Lions,South Dakota Coyotes,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401923115,ncaaw,2026-12-05T00:00Z,Butler Bulldogs,Seton Hall Pirates,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401927049,ncaaw,2026-12-05T00:00Z,North Florida Ospreys,South Alabama Jaguars,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
-401927473,ncaaw,2026-12-05T00:00Z,Prairie View A&M Lady Panthers,Hofstra Pride,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
+401927473,ncaaw,2026-12-05T00:00Z,Prairie View A&M Lady Panthers,Hofstra Pride,0,0,STATUS_IN_PROGRESS,False,2026-12-05T00:00:49Z
 401927939,ncaaw,2026-12-05T00:00Z,Howard Bison,Hampton Lady Pirates,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401918788,ncaaw,2026-12-05T00:30Z,Omaha Mavericks,Stephen F. Austin Ladyjacks,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401918438,ncaaw,2026-12-05T01:00Z,Tarleton State Texans,Schreiner Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
@@ -253,3 +253,86 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921850,ncaaw,2026-12-05T23:00Z,Washington Huskies,USC Trojans,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
 401914337,ncaaw,2026-12-06T01:00Z,Montana State Bobcats,Northern Arizona Lumberjacks,0,0,STATUS_SCHEDULED,False,2026-12-04T22:30:38Z
 401913062,ncaaw,2026-12-06T03:30Z,New Mexico Lobos,Arizona Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-04T00:00:44Z
+401915770,ncaaw,2026-12-06T17:00Z,Buffalo Bulls,Duquesne Dukes,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401917190,ncaaw,2026-12-06T17:00Z,Akron Zips,Yale Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918256,ncaaw,2026-12-06T17:00Z,Notre Dame Fighting Irish,Florida State Seminoles,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401923487,ncaaw,2026-12-06T17:00Z,Texas A&M Aggies,Hofstra Pride,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401930981,ncaaw,2026-12-06T17:00Z,Villanova Wildcats,Drexel Dragons,0,0,STATUS_SCHEDULED,True,2026-12-05T00:00:49Z
+401906969,ncaaw,2026-12-06T18:00Z,Kansas Jayhawks,Kansas City Roos,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913769,ncaaw,2026-12-06T18:00Z,Maine Black Bears,Quinnipiac Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913781,ncaaw,2026-12-06T18:00Z,New Haven Chargers,New Hampshire Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913854,ncaaw,2026-12-06T18:00Z,Brown Bears,Nichols Bison,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913924,ncaaw,2026-12-06T18:00Z,Marshall Thundering Herd,Harvard Crimson,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401915599,ncaaw,2026-12-06T18:00Z,Eastern Michigan Eagles,Canisius Golden Griffins,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401916168,ncaaw,2026-12-06T18:00Z,Dayton Flyers,Mount St. Mary's Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401916199,ncaaw,2026-12-06T18:00Z,Mercyhurst Lakers,Niagara Purple Eagles,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918701,ncaaw,2026-12-06T18:00Z,Coastal Carolina Chanticleers,UNC Wilmington Seahawks,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919093,ncaaw,2026-12-06T18:00Z,Northern Kentucky Norse,Detroit Mercy Titans,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919412,ncaaw,2026-12-06T18:00Z,Lafayette Leopards,Rider Broncs,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919470,ncaaw,2026-12-06T18:00Z,American University Eagles,Long Island University Sharks,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919705,ncaaw,2026-12-06T18:00Z,Miami (OH) RedHawks,Indiana State Sycamores,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401920020,ncaaw,2026-12-06T18:00Z,Central Michigan Chippewas,Valparaiso Beacons,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401923121,ncaaw,2026-12-06T18:00Z,Xavier Musketeers,St. John's Red Storm,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401906098,ncaaw,2026-12-06T19:00Z,North Carolina Tar Heels,Elon Phoenix,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401906990,ncaaw,2026-12-06T19:00Z,Kansas State Wildcats,Stephen F. Austin Ladyjacks,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401912959,ncaaw,2026-12-06T19:00Z,Tennessee Lady Volunteers,Georgia State Panthers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913682,ncaaw,2026-12-06T19:00Z,Richmond Spiders,UNC Greensboro Spartans,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913721,ncaaw,2026-12-06T19:00Z,Georgia Tech Yellow Jackets,Lipscomb Bisons,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913731,ncaaw,2026-12-06T19:00Z,Miami Hurricanes,Stony Brook Seawolves,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913751,ncaaw,2026-12-06T19:00Z,Pittsburgh Panthers,Sacred Heart Pioneers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913827,ncaaw,2026-12-06T19:00Z,East Carolina Pirates,Maryland Eastern Shore Hawks,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913880,ncaaw,2026-12-06T19:00Z,Middle Tennessee Blue Raiders,Wichita State Shockers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913891,ncaaw,2026-12-06T19:00Z,Queens University Royals,West Georgia Wolves,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401914497,ncaaw,2026-12-06T19:00Z,Cornell Big Red,Le Moyne Dolphins,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401915789,ncaaw,2026-12-06T19:00Z,VCU Rams,Charlotte 49ers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401916192,ncaaw,2026-12-06T19:00Z,Toledo Rockets,Cincinnati Bearcats,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918042,ncaaw,2026-12-06T19:00Z,Virginia Cavaliers,Boston College Eagles,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918257,ncaaw,2026-12-06T19:00Z,Syracuse Orange,SMU Mustangs,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918258,ncaaw,2026-12-06T19:00Z,Duke Blue Devils,Virginia Tech Hokies,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918802,ncaaw,2026-12-06T19:00Z,North Dakota State Bison,Northern Iowa Panthers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918835,ncaaw,2026-12-06T19:00Z,Vanderbilt Commodores,South Alabama Jaguars,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919090,ncaaw,2026-12-06T19:00Z,Cleveland State Vikings,Northern Illinois Huskies,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919091,ncaaw,2026-12-06T19:00Z,Oakland Golden Grizzlies,IU Indianapolis Jaguars,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919092,ncaaw,2026-12-06T19:00Z,Purdue Fort Wayne Mastodons,Wright State Raiders,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919327,ncaaw,2026-12-06T19:00Z,Wagner Seahawks,Columbia Lions,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919901,ncaaw,2026-12-06T19:00Z,Delaware State Hornets,Fairleigh Dickinson Knights,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401921852,ncaaw,2026-12-06T19:00Z,Purdue Boilermakers,Minnesota Golden Gophers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401923116,ncaaw,2026-12-06T19:00Z,Georgetown Hoyas,DePaul Blue Demons,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401926097,ncaaw,2026-12-06T19:00Z,Kentucky Wildcats,Bellarmine Knights,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401927025,ncaaw,2026-12-06T19:00Z,Florida A&M Rattlers,Florida Gulf Coast Eagles,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401927943,ncaaw,2026-12-06T19:00Z,Howard Bison,Monmouth Hawks,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401927961,ncaaw,2026-12-06T19:00Z,East Tennessee State Buccaneers,Morehead State Eagles,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401929299,ncaaw,2026-12-06T19:00Z,Southern Indiana Screaming Eagles,Brescia Bearcats,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401930163,ncaaw,2026-12-06T19:00Z,West Florida Argonauts,Southeastern Baptist Chargers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401930983,ncaaw,2026-12-06T19:15Z,La Salle Explorers,Saint Joseph's Hawks,0,0,STATUS_SCHEDULED,True,2026-12-05T00:00:49Z
+401906897,ncaaw,2026-12-06T19:45Z,Florida Gators,North Florida Ospreys,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401911761,ncaaw,2026-12-06T20:00Z,Iowa State Cyclones,Loyola Chicago Ramblers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401912973,ncaaw,2026-12-06T20:00Z,Northwestern State Lady Demons,LSU Tigers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401912998,ncaaw,2026-12-06T20:00Z,Alabama Crimson Tide,Tennessee State Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918470,ncaaw,2026-12-06T20:00Z,Baylor Bears,UTSA Roadrunners,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918523,ncaaw,2026-12-06T20:00Z,Missouri State Lady Bears,Central Arkansas Sugar Bears,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918651,ncaaw,2026-12-06T20:00Z,Ole Miss Rebels,UL Monroe Warhawks,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918708,ncaaw,2026-12-06T20:00Z,Arkansas Razorbacks,Arkansas State Red Wolves,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919686,ncaaw,2026-12-06T20:00Z,Evansville Purple Aces,Western Kentucky Lady Toppers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401919697,ncaaw,2026-12-06T20:00Z,Illinois State Redbirds,South Dakota State Jackrabbits,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401920272,ncaaw,2026-12-06T20:00Z,Texas State Bobcats,Nevada Wolf Pack,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401920503,ncaaw,2026-12-06T20:00Z,Colorado Buffaloes,Wyoming Cowgirls,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401923015,ncaaw,2026-12-06T20:00Z,Marquette Golden Eagles,Butler Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401926082,ncaaw,2026-12-06T20:00Z,UAB Blazers,Southern Miss Lady Eagles,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401927936,ncaaw,2026-12-06T20:00Z,Missouri Tigers,Eastern Illinois Panthers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401928000,ncaaw,2026-12-06T20:00Z,Tennessee Tech Golden Eagles,Kennesaw State Owls,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401906085,ncaaw,2026-12-06T21:00Z,Louisville Cardinals,Eastern Kentucky Colonels,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401907095,ncaaw,2026-12-06T21:00Z,South Carolina Gamecocks,Oklahoma State Cowgirls,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401916088,ncaaw,2026-12-06T21:00Z,Arizona State Sun Devils,Gonzaga Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401917743,ncaaw,2026-12-06T21:00Z,Santa Clara Broncos,UC Santa Cruz Banana Slugs,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918937,ncaaw,2026-12-06T21:00Z,Utah Utes,Denver Pioneers,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401921853,ncaaw,2026-12-06T21:00Z,Michigan State Spartans,Penn State Lady Lions,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401930982,ncaaw,2026-12-06T21:30Z,Pennsylvania Quakers,Temple Owls,0,0,STATUS_SCHEDULED,True,2026-12-05T00:00:49Z
+401917744,ncaaw,2026-12-06T22:00Z,Pepperdine Waves,Boise State Broncos,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918007,ncaaw,2026-12-06T22:00Z,Texas Longhorns,TCU Horned Frogs,0,0,STATUS_SCHEDULED,True,2026-12-05T00:00:49Z
+401920470,ncaaw,2026-12-06T22:00Z,UC Davis Aggies,Chico State Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401911498,ncaaw,2026-12-06T23:00Z,Clemson Tigers,Gardner-Webb Runnin' Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401913741,ncaaw,2026-12-06T23:00Z,NC State Wolfpack,Davidson Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401918860,ncaaw,2026-12-06T23:00Z,Mississippi State Bulldogs,Sam Houston Bearkats,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401921854,ncaaw,2026-12-06T23:00Z,Oregon Ducks,UCLA Bruins,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
+401906112,ncaaw,2026-12-07T00:00Z,Auburn Tigers,Wake Forest Demon Deacons,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
