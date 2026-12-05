@@ -34,3 +34,7 @@ captured_at,sport_key,tier,n_events,n_rows_new,credits,remaining_after
 2026-12-04T23:00:57Z,basketball_wncaab,close,1,6,1,430
 2026-12-04T23:30:51Z,basketball_wncaab,close,1,14,1,429
 2026-12-05T01:30:49Z,basketball_wncaab,close,1,8,1,428
+2026-12-05T14:01:01Z,icehockey_sweden_hockey_league,close,4,32,1,421
+2026-12-05T14:01:02Z,basketball_wncaab,early,7,80,1,420
+2026-12-05T14:01:02Z,icehockey_sweden_hockey_league,early,3,24,1,419
+2026-12-05T14:01:02Z,icehockey_liiga,early,7,68,1,418
