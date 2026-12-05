@@ -1,17 +1,17 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-05 01:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-05 02:34 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
 | Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R24-K@v1 | 51 | 30 | $2,857 | $-309 | -10.8% | -1.14% | -0.74 | 47% | -1.14% | 32% of 37 | interim |
+| R24-K@v1 | 51 | 31 | $2,957 | $-269 | -9.1% | -1.14% | -0.74 | 47% | -1.14% | 32% of 37 | interim |
 | GAP24-K@v1 | 25 | 18 | $1,800 | $-292 | -16.2% | -0.47% | -0.22 | 56% | -0.47% | 25% of 16 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 47 | 29 | $2,720 | $-118 | -4.3% | -2.77% | -1.49 | 45% | -2.77% | 26% of 35 | interim |
-| LG24-K@v2 | 19 | 12 | $1,200 | $-49 | -4.0% | +2.87% | 1.41 | 67% | +2.87% | 31% of 13 | interim |
+| R24-K@v2 | 47 | 30 | $2,820 | $-78 | -2.8% | -2.77% | -1.49 | 45% | -2.77% | 26% of 35 | interim |
+| LG24-K@v2 | 19 | 13 | $1,300 | $-9 | -0.7% | +2.87% | 1.41 | 67% | +2.87% | 31% of 13 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG12-K@v2 | 13 | 13 | $1,300 | $-332 | -25.6% | -0.45% | -0.21 | 54% | -0.45% | 14% of 7 | interim |
