@@ -176,14 +176,14 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917737,ncaaw,2026-12-04T03:00Z,Santa Clara Broncos,San Diego State Aztecs,85,69,STATUS_FINAL,False,2026-12-04T05:00:50Z
 401923014,ncaaw,2026-12-04T16:00Z,Xavier Musketeers,Marquette Golden Eagles,66,59,STATUS_FINAL,False,2026-12-04T18:30:38Z
 401923119,ncaaw,2026-12-04T19:00Z,St. John's Red Storm,Providence Friars,66,47,STATUS_FINAL,False,2026-12-04T21:00:49Z
-401916191,ncaaw,2026-12-04T23:30Z,Cincinnati Bearcats,Ball State Cardinals,24,18,STATUS_IN_PROGRESS,False,2026-12-05T00:00:49Z
-401907170,ncaaw,2026-12-05T00:00Z,West Virginia Mountaineers,Harvard Crimson,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
-401913869,ncaaw,2026-12-05T00:00Z,South Florida Bulls,Morgan State Lady Bears,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
-401918745,ncaaw,2026-12-05T00:00Z,Lindenwood Lions,South Dakota Coyotes,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
-401923115,ncaaw,2026-12-05T00:00Z,Butler Bulldogs,Seton Hall Pirates,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
-401927049,ncaaw,2026-12-05T00:00Z,North Florida Ospreys,South Alabama Jaguars,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
-401927473,ncaaw,2026-12-05T00:00Z,Prairie View A&M Lady Panthers,Hofstra Pride,0,0,STATUS_IN_PROGRESS,False,2026-12-05T00:00:49Z
-401927939,ncaaw,2026-12-05T00:00Z,Howard Bison,Hampton Lady Pirates,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
+401916191,ncaaw,2026-12-04T23:30Z,Cincinnati Bearcats,Ball State Cardinals,26,19,STATUS_IN_PROGRESS,False,2026-12-05T00:07:45Z
+401907170,ncaaw,2026-12-05T00:00Z,West Virginia Mountaineers,Harvard Crimson,8,0,STATUS_IN_PROGRESS,False,2026-12-05T00:07:45Z
+401913869,ncaaw,2026-12-05T00:00Z,South Florida Bulls,Morgan State Lady Bears,10,15,STATUS_IN_PROGRESS,False,2026-12-05T00:07:45Z
+401918745,ncaaw,2026-12-05T00:00Z,Lindenwood Lions,South Dakota Coyotes,2,0,STATUS_IN_PROGRESS,False,2026-12-05T00:07:45Z
+401923115,ncaaw,2026-12-05T00:00Z,Butler Bulldogs,Seton Hall Pirates,0,5,STATUS_IN_PROGRESS,False,2026-12-05T00:07:45Z
+401927049,ncaaw,2026-12-05T00:00Z,North Florida Ospreys,South Alabama Jaguars,6,3,STATUS_IN_PROGRESS,False,2026-12-05T00:07:45Z
+401927473,ncaaw,2026-12-05T00:00Z,Prairie View A&M Lady Panthers,Hofstra Pride,8,6,STATUS_IN_PROGRESS,False,2026-12-05T00:07:45Z
+401927939,ncaaw,2026-12-05T00:00Z,Howard Bison,Hampton Lady Pirates,0,2,STATUS_IN_PROGRESS,False,2026-12-05T00:07:45Z
 401918788,ncaaw,2026-12-05T00:30Z,Omaha Mavericks,Stephen F. Austin Ladyjacks,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401918438,ncaaw,2026-12-05T01:00Z,Tarleton State Texans,Schreiner Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
 401917189,ncaaw,2026-12-05T02:00Z,Gonzaga Bulldogs,Yale Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-03T00:00:36Z
