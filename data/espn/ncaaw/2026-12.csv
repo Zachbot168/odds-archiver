@@ -252,7 +252,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921848,ncaaw,2026-12-05T23:00Z,Iowa Hawkeyes,Nebraska Cornhuskers,77,51,STATUS_FINAL,False,2026-12-06T01:30:34Z
 401921850,ncaaw,2026-12-05T23:00Z,Washington Huskies,USC Trojans,63,82,STATUS_FINAL,False,2026-12-06T01:00:48Z
 401914337,ncaaw,2026-12-06T01:00Z,Montana State Bobcats,Northern Arizona Lumberjacks,85,51,STATUS_FINAL,False,2026-12-06T03:30:37Z
-401913062,ncaaw,2026-12-06T03:30Z,New Mexico Lobos,Arizona Wildcats,9,31,STATUS_IN_PROGRESS,False,2026-12-06T04:15:42Z
+401913062,ncaaw,2026-12-06T03:30Z,New Mexico Lobos,Arizona Wildcats,12,43,STATUS_IN_PROGRESS,False,2026-12-06T04:30:38Z
 401915770,ncaaw,2026-12-06T17:00Z,Buffalo Bulls,Duquesne Dukes,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
 401917190,ncaaw,2026-12-06T17:00Z,Akron Zips,Yale Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
 401918256,ncaaw,2026-12-06T17:00Z,Notre Dame Fighting Irish,Florida State Seminoles,0,0,STATUS_SCHEDULED,False,2026-12-05T00:00:49Z
