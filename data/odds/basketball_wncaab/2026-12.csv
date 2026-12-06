@@ -999,3 +999,25 @@ basketball_wncaab,988fadd9ec0c4ce27d3fd7f297880f70,2026-12-06T19:00:00Z,Syracuse
 basketball_wncaab,988fadd9ec0c4ce27d3fd7f297880f70,2026-12-06T19:00:00Z,Syracuse Orange,SMU Mustangs,fanduel,h2h,Syracuse Orange,,1.11,2026-12-06T18:30:27Z,2026-12-06T18:31:05Z,close
 basketball_wncaab,78bfef1bb981f9156da8552d0a365db3,2026-12-06T19:00:00Z,Vanderbilt Commodores,South Alabama Jaguars,kalshi,h2h,South Alabama Jaguars,,100.0,2026-12-06T18:30:55Z,2026-12-06T18:31:05Z,close
 basketball_wncaab,78bfef1bb981f9156da8552d0a365db3,2026-12-06T19:00:00Z,Vanderbilt Commodores,South Alabama Jaguars,kalshi,h2h,Vanderbilt Commodores,,1.0,2026-12-06T18:30:55Z,2026-12-06T18:31:05Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,draftkings,h2h,Baylor Bears,,1.0,2026-12-06T19:30:40Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,draftkings,h2h,UTSA Roadrunners,,51.0,2026-12-06T19:30:40Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,kalshi,h2h,Baylor Bears,,1.0,2026-12-06T19:30:43Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,kalshi,h2h,UTSA Roadrunners,,50.0,2026-12-06T19:30:43Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,novig,h2h,Baylor Bears,,1.01,2026-12-06T19:30:36Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,novig,h2h,UTSA Roadrunners,,76.92,2026-12-06T19:30:36Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,espnbet,h2h,Baylor Bears,,1.0,2026-12-06T19:30:54Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,espnbet,h2h,UTSA Roadrunners,,41.0,2026-12-06T19:30:54Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,fanduel,h2h,Baylor Bears,,1.0,2026-12-06T19:30:41Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,38ac196fb57ef531ce845e63d8d85dcf,2026-12-06T20:00:00Z,Baylor Bears,UTSA Roadrunners,fanduel,h2h,UTSA Roadrunners,,36.0,2026-12-06T19:30:41Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,37d2180bc8c7629635fb33a2f0c03647,2026-12-06T20:00:00Z,Marquette Golden Eagles,Butler Bulldogs,kalshi,h2h,Butler Bulldogs,,1.25,2026-12-06T19:30:43Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,37d2180bc8c7629635fb33a2f0c03647,2026-12-06T20:00:00Z,Marquette Golden Eagles,Butler Bulldogs,kalshi,h2h,Marquette Golden Eagles,,4.76,2026-12-06T19:30:43Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,37d2180bc8c7629635fb33a2f0c03647,2026-12-06T20:00:00Z,Marquette Golden Eagles,Butler Bulldogs,novig,h2h,Butler Bulldogs,,1.22,2026-12-06T19:30:36Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,37d2180bc8c7629635fb33a2f0c03647,2026-12-06T20:00:00Z,Marquette Golden Eagles,Butler Bulldogs,novig,h2h,Marquette Golden Eagles,,4.44,2026-12-06T19:30:36Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,37d2180bc8c7629635fb33a2f0c03647,2026-12-06T20:00:00Z,Marquette Golden Eagles,Butler Bulldogs,fanduel,h2h,Butler Bulldogs,,1.23,2026-12-06T19:30:41Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,37d2180bc8c7629635fb33a2f0c03647,2026-12-06T20:00:00Z,Marquette Golden Eagles,Butler Bulldogs,fanduel,h2h,Marquette Golden Eagles,,4.2,2026-12-06T19:30:41Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,b9f7ba8f4ad314b01eb5d212df67b0aa,2026-12-06T20:00:00Z,Northwestern St Demons,LSU Tigers,kalshi,h2h,LSU Tigers,,1.0,2026-12-06T19:30:43Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,b9f7ba8f4ad314b01eb5d212df67b0aa,2026-12-06T20:00:00Z,Northwestern St Demons,LSU Tigers,kalshi,h2h,Northwestern St Demons,,100.0,2026-12-06T19:30:43Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,b9f7ba8f4ad314b01eb5d212df67b0aa,2026-12-06T20:00:00Z,Northwestern St Demons,LSU Tigers,novig,h2h,LSU Tigers,,1.0,2026-12-06T19:30:36Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,b9f7ba8f4ad314b01eb5d212df67b0aa,2026-12-06T20:00:00Z,Northwestern St Demons,LSU Tigers,novig,h2h,Northwestern St Demons,,83.33,2026-12-06T19:30:36Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,028087f21182ba5c095486b771cc8317,2026-12-06T20:00:00Z,Ole Miss Rebels,UL Monroe Warhawks,kalshi,h2h,Ole Miss Rebels,,1.0,2026-12-06T19:30:43Z,2026-12-06T19:30:59Z,close
+basketball_wncaab,028087f21182ba5c095486b771cc8317,2026-12-06T20:00:00Z,Ole Miss Rebels,UL Monroe Warhawks,kalshi,h2h,UL Monroe Warhawks,,100.0,2026-12-06T19:30:43Z,2026-12-06T19:30:59Z,close
