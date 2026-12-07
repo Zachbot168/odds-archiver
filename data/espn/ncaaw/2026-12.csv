@@ -336,7 +336,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918860,ncaaw,2026-12-06T23:00Z,Mississippi State Bulldogs,Sam Houston Bearkats,96,55,STATUS_FINAL,False,2026-12-07T01:30:39Z
 401921854,ncaaw,2026-12-06T23:00Z,Oregon Ducks,UCLA Bruins,70,81,STATUS_FINAL,False,2026-12-07T01:30:39Z
 401906112,ncaaw,2026-12-07T00:45Z,Auburn Tigers,Wake Forest Demon Deacons,66,51,STATUS_FINAL,False,2026-12-07T03:00:37Z
-401918691,ncaaw,2026-12-07T16:00Z,Georgia Southern Eagles,Charleston Southern Buccaneers,30,10,STATUS_IN_PROGRESS,False,2026-12-07T16:30:44Z
+401918691,ncaaw,2026-12-07T16:00Z,Georgia Southern Eagles,Charleston Southern Buccaneers,40,22,STATUS_HALFTIME,False,2026-12-07T17:00:48Z
 401919879,ncaaw,2026-12-07T17:00Z,Illinois Fighting Illini,Chicago State Cougars,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
 401920091,ncaaw,2026-12-07T17:00Z,Lamar Cardinals,Prairie View A&M Lady Panthers,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
 401913042,ncaaw,2026-12-07T23:00Z,Rhode Island Rams,Providence Friars,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
