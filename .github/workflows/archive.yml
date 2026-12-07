@@ -31,11 +31,17 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python paper/hockey_value.py run
+      - name: Pop culture paper trading (paper/RULES-POPCULTURE-2026-12-05.md)
+        continue-on-error: true       # never let it stop the archive commit
+        run: python paper/popculture.py run
+      - name: Chart archive (Netflix Top 10, Spotify via kworb; every 6 h)
+        continue-on-error: true
+        run: python charts_archive.py
       - name: Commit new data
         run: |
           git config user.name "odds-archiver"
           git config user.email "odds-archiver@users.noreply.github.com"
-          git add data paper/hockey
+          git add data paper/hockey paper/popculture
           if git diff --cached --quiet; then echo "no new data"; exit 0; fi
           git commit -q -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do { git pull -q --rebase -X ours || { git rebase --abort; false; }; } && git push -q && exit 0; sleep 5; done

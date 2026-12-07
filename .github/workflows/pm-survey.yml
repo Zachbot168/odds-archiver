@@ -1,0 +1,36 @@
+name: pm-survey
+# Prediction-market survey (thread "Find soft niche prediction markets").
+# Runs on pushes to the research branch only; writes to data/pm/ on that branch.
+on:
+  push:
+    branches: [claude/project-thread-w2fmgy]
+    paths: ["pm/*", ".github/workflows/pm-survey.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pm-survey
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Run step named in pm/STEP
+        run: |
+          step=$(cat pm/STEP)
+          echo "step=$step"
+          bash pm/run_$step.sh
+      - name: Commit outputs
+        run: |
+          git config user.name "odds-archiver"
+          git config user.email "odds-archiver@users.noreply.github.com"
+          git add -f data/pm 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "pm survey: $(cat pm/STEP) $(date -u +%FT%H:%MZ)"
+            for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep 10; done
+          fi
