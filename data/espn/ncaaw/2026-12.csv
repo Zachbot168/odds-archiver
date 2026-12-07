@@ -339,10 +339,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918691,ncaaw,2026-12-07T16:00Z,Georgia Southern Eagles,Charleston Southern Buccaneers,88,44,STATUS_FINAL,False,2026-12-07T18:30:41Z
 401919879,ncaaw,2026-12-07T17:00Z,Illinois Fighting Illini,Chicago State Cougars,107,34,STATUS_FINAL,False,2026-12-07T19:00:43Z
 401920091,ncaaw,2026-12-07T17:00Z,Lamar Cardinals,Prairie View A&M Lady Panthers,71,48,STATUS_FINAL,False,2026-12-07T19:00:43Z
-401913042,ncaaw,2026-12-07T23:00Z,Rhode Island Rams,Providence Friars,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
-401916040,ncaaw,2026-12-07T23:00Z,UMBC Retrievers,Coppin State Eagles,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
-401920144,ncaaw,2026-12-07T23:00Z,Massachusetts Minutewomen,Holy Cross Crusaders,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
-401921082,ncaaw,2026-12-07T23:00Z,Navy Midshipmen,George Mason Patriots,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
+401913042,ncaaw,2026-12-07T23:00Z,Rhode Island Rams,Providence Friars,22,16,STATUS_IN_PROGRESS,False,2026-12-07T23:30:40Z
+401916040,ncaaw,2026-12-07T23:00Z,UMBC Retrievers,Coppin State Eagles,29,10,STATUS_IN_PROGRESS,False,2026-12-07T23:30:40Z
+401920144,ncaaw,2026-12-07T23:00Z,Massachusetts Minutewomen,Holy Cross Crusaders,22,9,STATUS_IN_PROGRESS,False,2026-12-07T23:30:40Z
+401921082,ncaaw,2026-12-07T23:00Z,Navy Midshipmen,George Mason Patriots,21,23,STATUS_IN_PROGRESS,False,2026-12-07T23:30:40Z
 401919064,ncaaw,2026-12-07T23:30Z,UCF Knights,Morgan State Lady Bears,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
 401929234,ncaaw,2026-12-07T23:30Z,Arkansas-Pine Bluff Golden Lions,LeMoyne-Owen Magicians,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
 401915328,ncaaw,2026-12-08T00:00Z,Houston Christian Huskies,Princeton Tigers,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
