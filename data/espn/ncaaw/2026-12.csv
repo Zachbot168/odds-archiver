@@ -331,11 +331,11 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917744,ncaaw,2026-12-06T22:00Z,Pepperdine Waves,Boise State Broncos,65,64,STATUS_FINAL,False,2026-12-07T00:30:38Z
 401918007,ncaaw,2026-12-06T22:00Z,Texas Longhorns,TCU Horned Frogs,72,57,STATUS_FINAL,True,2026-12-07T00:00:45Z
 401920470,ncaaw,2026-12-06T22:00Z,UC Davis Aggies,Chico State Wildcats,81,58,STATUS_FINAL,False,2026-12-07T00:00:45Z
-401911498,ncaaw,2026-12-06T23:00Z,Clemson Tigers,Gardner-Webb Runnin' Bulldogs,59,16,STATUS_END_PERIOD,False,2026-12-07T00:30:38Z
-401913741,ncaaw,2026-12-06T23:00Z,NC State Wolfpack,Davidson Wildcats,53,44,STATUS_IN_PROGRESS,False,2026-12-07T00:30:38Z
-401918860,ncaaw,2026-12-06T23:00Z,Mississippi State Bulldogs,Sam Houston Bearkats,72,38,STATUS_IN_PROGRESS,False,2026-12-07T00:30:38Z
-401921854,ncaaw,2026-12-06T23:00Z,Oregon Ducks,UCLA Bruins,49,59,STATUS_END_PERIOD,False,2026-12-07T00:30:38Z
-401906112,ncaaw,2026-12-07T00:45Z,Auburn Tigers,Wake Forest Demon Deacons,0,0,STATUS_SCHEDULED,False,2026-12-07T00:30:38Z
+401911498,ncaaw,2026-12-06T23:00Z,Clemson Tigers,Gardner-Webb Runnin' Bulldogs,71,29,STATUS_FINAL,False,2026-12-07T01:00:45Z
+401913741,ncaaw,2026-12-06T23:00Z,NC State Wolfpack,Davidson Wildcats,59,52,STATUS_FINAL,False,2026-12-07T01:00:45Z
+401918860,ncaaw,2026-12-06T23:00Z,Mississippi State Bulldogs,Sam Houston Bearkats,96,53,STATUS_IN_PROGRESS,False,2026-12-07T01:00:45Z
+401921854,ncaaw,2026-12-06T23:00Z,Oregon Ducks,UCLA Bruins,70,81,STATUS_IN_PROGRESS,False,2026-12-07T01:00:45Z
+401906112,ncaaw,2026-12-07T00:45Z,Auburn Tigers,Wake Forest Demon Deacons,12,8,STATUS_IN_PROGRESS,False,2026-12-07T01:00:45Z
 401918691,ncaaw,2026-12-07T16:00Z,Georgia Southern Eagles,Charleston Southern Buccaneers,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
 401919879,ncaaw,2026-12-07T17:00Z,Illinois Fighting Illini,Chicago State Cougars,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
 401920091,ncaaw,2026-12-07T17:00Z,Lamar Cardinals,Prairie View A&M Lady Panthers,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
