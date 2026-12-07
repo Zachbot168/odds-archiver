@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-07 19:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-07 21:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -40,9 +40,9 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 
 ## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)
 
-- v1 at 24h: 173 games, slope 0.13 (t 2.5), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 24h: 173 games, slope 0.36 (t 5.5), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 12h: 173 games, slope 0.26 (t 3.8), price moved toward the model in 57%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v1 at 24h: 174 games, slope 0.14 (t 2.6), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 24h: 174 games, slope 0.38 (t 5.7), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 12h: 174 games, slope 0.26 (t 3.9), price moved toward the model in 57%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
 
@@ -50,12 +50,12 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 |---|---|---|---|---|
 | v1 | 24h | history | ok | 38 |
 | v1 | 24h | live | no_valid_quote | 13 |
-| v1 | 24h | live | ok | 139 |
+| v1 | 24h | live | ok | 140 |
 | v2 | 12h | history | ok | 27 |
 | v2 | 12h | live | no_valid_quote | 24 |
 | v2 | 12h | live | ok | 136 |
 | v2 | 24h | history | ok | 38 |
 | v2 | 24h | live | no_valid_quote | 13 |
-| v2 | 24h | live | ok | 139 |
+| v2 | 24h | live | ok | 140 |
 
 Columns and method: `paper/README.md`. Raw logs: `paper/log/`.
