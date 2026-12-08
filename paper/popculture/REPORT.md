@@ -1,15 +1,15 @@
 # Pop culture paper trading: Rotten Tomatoes and Netflix favourites
 
-Updated 2026-12-08 20:30 UTC. Rules: [RULES-POPCULTURE-2026-12-05.md](../RULES-POPCULTURE-2026-12-05.md). Paper only. No real money before 2027-01-20.
+Updated 2026-12-08 21:01 UTC. Rules: [RULES-POPCULTURE-2026-12-05.md](../RULES-POPCULTURE-2026-12-05.md). Paper only. No real money before 2027-01-20.
 
-Markets decided: 100. Paper bets: 17 (17 open, 0 settled).
+Markets decided: 100. Paper bets: 17 (2 open, 15 settled).
 
 | Group | Settled bets | Events | Won | Return per $ after fee | 95% range (by event) | Median $ traded in prior 24h | Paper P&L (stake capped at shown size) |
 |---|---|---|---|---|---|---|---|
-| All (the verdict) | 0 | | | | | | |
+| All (the verdict) | 15 | 6 | 100.0% | +0.92% | [+0.00, +1.85] | $13 | $+4.97 on $507 |
 | Rotten Tomatoes | 0 | | | | | | |
-| Netflix | 0 | | | | | | |
+| Netflix | 15 | 6 | 100.0% | +0.92% | [+0.00, +1.85] | $13 | $+4.97 on $507 |
 
-Verdict at 300 settled bets (0 so far). Backtest (Jul-Nov 2026): +1.6% per $ [-0.1, +3.1] on 494 bets, which narrowly failed.
+Verdict at 300 settled bets (15 so far). Backtest (Jul-Nov 2026): +1.6% per $ [-0.1, +3.1] on 494 bets, which narrowly failed.
 
 Bets fire when a market's close is 23 to 25 hours away. Kalshi's taker fee is included. Logs: decisions.csv (every market checked), bets.csv, settled.csv.
