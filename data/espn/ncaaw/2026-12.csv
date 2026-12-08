@@ -353,7 +353,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401926045,ncaaw,2026-12-08T00:30Z,Louisiana Tech Lady Techsters,Memphis Tigers,78,57,STATUS_FINAL,False,2026-12-08T02:30:39Z
 401920263,ncaaw,2026-12-08T01:00Z,Grand Canyon Lopes,Southeast Missouri State Redhawks,74,58,STATUS_FINAL,False,2026-12-08T03:00:41Z
 401923483,ncaaw,2026-12-08T01:00Z,Houston Cougars,Montana State Bobcats,79,89,STATUS_FINAL,False,2026-12-08T03:30:42Z
-401906070,ncaaw,2026-12-08T03:30Z,Loyola Marymount Lions,California Golden Bears,12,29,STATUS_IN_PROGRESS,False,2026-12-08T04:00:45Z
+401906070,ncaaw,2026-12-08T03:30Z,Loyola Marymount Lions,California Golden Bears,28,41,STATUS_IN_PROGRESS,False,2026-12-08T04:30:37Z
 401911772,ncaaw,2026-12-08T16:00Z,Cornell Big Red,St. Bonaventure Bonnies,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401919537,ncaaw,2026-12-08T16:00Z,Bucknell Bison,Susquehanna River Hawks,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401919650,ncaaw,2026-12-08T16:00Z,Norfolk State Spartans,Chowan Hawks,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
