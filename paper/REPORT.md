@@ -1,16 +1,16 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-08 03:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-08 05:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
 | Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R24-K@v1 | 67 | 64 | $6,208 | $-309 | -5.0% | -3.24% | -2.52 | 40% | -3.24% | 26% of 53 | interim |
-| GAP24-K@v1 | 34 | 33 | $3,300 | $-290 | -8.8% | -4.47% | -2.56 | 38% | -4.47% | 24% of 25 | interim |
+| R24-K@v1 | 67 | 64 | $6,208 | $-309 | -5.0% | -3.27% | -2.59 | 39% | -3.27% | 26% of 53 | interim |
+| GAP24-K@v1 | 34 | 33 | $3,300 | $-290 | -8.8% | -4.49% | -2.66 | 36% | -4.49% | 24% of 25 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 62 | 58 | $5,464 | $-106 | -1.9% | -3.31% | -2.45 | 40% | -3.31% | 24% of 50 | interim |
+| R24-K@v2 | 62 | 58 | $5,464 | $-106 | -1.9% | -3.34% | -2.52 | 40% | -3.34% | 24% of 50 | interim |
 | LG24-K@v2 | 26 | 25 | $2,500 | $381 | +15.2% | -2.21% | -1.13 | 48% | -2.21% | 25% of 20 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
@@ -22,9 +22,9 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 
 | Rule | Live bets settled | Full staked | Capped staked | Capped profit | Capped return | CLV, dollar-weighted (capped) |
 |---|---|---|---|---|---|---|
-| R24-K@v1 | 49 | $4,765 | $1,856.47 | $299.64 | +16.1% | +0.80% |
-| GAP24-K@v1 | 23 | $2,300 | $843.17 | $285.11 | +33.8% | +1.30% |
-| R24-K@v2 | 45 | $4,299 | $1,491.38 | $102.96 | +6.9% | +1.12% |
+| R24-K@v1 | 50 | $4,865 | $1,956.47 | $337.68 | +17.3% | +0.48% |
+| GAP24-K@v1 | 24 | $2,400 | $943.17 | $323.15 | +34.3% | +0.59% |
+| R24-K@v2 | 46 | $4,399 | $1,591.38 | $141.00 | +8.9% | +0.71% |
 | LG24-K@v2 | 19 | $1,900 | $709.41 | $257.18 | +36.3% | +2.51% |
 | LG12-K@v2 | 23 | $2,300 | $1,122.27 | $-3.53 | -0.3% | -5.05% |
 
@@ -32,17 +32,17 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 
 | Rule | Tight: bets, CLV, t | Wide: bets, CLV, t |
 |---|---|---|
-| R24-K@v1 | 13, -3.01%, t -0.66 | 50, -3.30%, t -2.89 |
-| GAP24-K@v1 | 7, -2.52%, t -0.50 | 25, -5.01%, t -2.81 |
-| R24-K@v2 | 11, -0.73%, t -0.16 | 46, -3.92%, t -3.03 |
+| R24-K@v1 | 14, -3.18%, t -0.75 | 50, -3.30%, t -2.89 |
+| GAP24-K@v1 | 8, -2.88%, t -0.65 | 25, -5.01%, t -2.81 |
+| R24-K@v2 | 12, -1.12%, t -0.27 | 46, -3.92%, t -3.03 |
 | LG24-K@v2 | 7, -3.76%, t -0.83 | 18, -1.60%, t -0.74 |
 | LG12-K@v2 | 22, -3.34%, t -1.78 | 7, +1.69%, t 0.50 |
 
 ## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)
 
-- v1 at 24h: 178 games, slope 0.15 (t 2.8), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 24h: 178 games, slope 0.39 (t 5.8), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 12h: 178 games, slope 0.25 (t 3.7), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v1 at 24h: 180 games, slope 0.15 (t 2.7), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 24h: 180 games, slope 0.38 (t 5.6), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 12h: 180 games, slope 0.23 (t 3.3), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
 
