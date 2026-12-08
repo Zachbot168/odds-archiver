@@ -359,11 +359,11 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401919650,ncaaw,2026-12-08T16:00Z,Norfolk State Spartans,Chowan Hawks,74,45,STATUS_FINAL,False,2026-12-08T18:00:54Z
 401926037,ncaaw,2026-12-08T16:00Z,Florida Atlantic Owls,Stony Brook Seawolves,60,63,STATUS_FINAL,False,2026-12-08T18:30:54Z
 401918789,ncaaw,2026-12-08T19:00Z,Cal State Bakersfield Roadrunners,Omaha Mavericks,44,46,STATUS_FINAL,False,2026-12-08T21:30:44Z
-401911750,ncaaw,2026-12-08T22:00Z,Delaware State Hornets,Fordham Rams,24,22,STATUS_HALFTIME,False,2026-12-08T23:00:42Z
-401913012,ncaaw,2026-12-08T23:00Z,Rutgers Scarlet Knights,Seton Hall Pirates,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
-401913671,ncaaw,2026-12-08T23:00Z,George Washington Revolutionaries,Loyola Maryland Greyhounds,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
-401913761,ncaaw,2026-12-08T23:00Z,Bryant Bulldogs,Merrimack Warriors,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
-401926003,ncaaw,2026-12-08T23:00Z,Vermont Catamounts,Scranton Royals,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
+401911750,ncaaw,2026-12-08T22:00Z,Delaware State Hornets,Fordham Rams,32,42,STATUS_IN_PROGRESS,False,2026-12-08T23:30:36Z
+401913012,ncaaw,2026-12-08T23:00Z,Rutgers Scarlet Knights,Seton Hall Pirates,20,15,STATUS_IN_PROGRESS,False,2026-12-08T23:30:36Z
+401913671,ncaaw,2026-12-08T23:00Z,George Washington Revolutionaries,Loyola Maryland Greyhounds,16,12,STATUS_IN_PROGRESS,False,2026-12-08T23:30:36Z
+401913761,ncaaw,2026-12-08T23:00Z,Bryant Bulldogs,Merrimack Warriors,24,17,STATUS_IN_PROGRESS,False,2026-12-08T23:30:36Z
+401926003,ncaaw,2026-12-08T23:00Z,Vermont Catamounts,Scranton Royals,28,14,STATUS_IN_PROGRESS,False,2026-12-08T23:30:36Z
 401906991,ncaaw,2026-12-08T23:30Z,Kansas State Wildcats,Western Illinois Leathernecks,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401913806,ncaaw,2026-12-08T23:30Z,UAlbany Great Danes,Colgate Raiders,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401916089,ncaaw,2026-12-08T23:30Z,Arizona State Sun Devils,UT Rio Grande Valley Vaqueros,0,0,STATUS_SCHEDULED,False,2026-12-08T04:00:45Z
