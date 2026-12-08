@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-07 23:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-08 01:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -10,8 +10,8 @@ Updated 2026-12-07 23:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 | GAP24-K@v1 | 33 | 32 | $3,200 | $-328 | -10.2% | -4.47% | -2.56 | 38% | -4.47% | 25% of 24 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 60 | 57 | $5,364 | $-144 | -2.7% | -3.31% | -2.45 | 40% | -3.31% | 25% of 48 | interim |
-| LG24-K@v2 | 25 | 25 | $2,500 | $381 | +15.2% | -2.21% | -1.13 | 48% | -2.21% | 26% of 19 | interim |
+| R24-K@v2 | 61 | 57 | $5,364 | $-144 | -2.7% | -3.31% | -2.45 | 40% | -3.31% | 24% of 49 | interim |
+| LG24-K@v2 | 26 | 25 | $2,500 | $381 | +15.2% | -2.21% | -1.13 | 48% | -2.21% | 25% of 20 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG12-K@v2 | 29 | 29 | $2,900 | $-357 | -12.3% | -2.13% | -1.28 | 48% | -2.13% | 22% of 23 | interim |
@@ -50,12 +50,12 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 |---|---|---|---|---|
 | v1 | 24h | history | ok | 38 |
 | v1 | 24h | live | no_valid_quote | 13 |
-| v1 | 24h | live | ok | 145 |
+| v1 | 24h | live | ok | 146 |
 | v2 | 12h | history | ok | 27 |
 | v2 | 12h | live | no_valid_quote | 24 |
 | v2 | 12h | live | ok | 136 |
 | v2 | 24h | history | ok | 38 |
 | v2 | 24h | live | no_valid_quote | 13 |
-| v2 | 24h | live | ok | 145 |
+| v2 | 24h | live | ok | 146 |
 
 Columns and method: `paper/README.md`. Raw logs: `paper/log/`.
