@@ -356,7 +356,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401906070,ncaaw,2026-12-08T03:30Z,Loyola Marymount Lions,California Golden Bears,61,86,STATUS_FINAL,False,2026-12-08T05:30:43Z
 401911772,ncaaw,2026-12-08T16:00Z,Cornell Big Red,St. Bonaventure Bonnies,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401919537,ncaaw,2026-12-08T16:00Z,Bucknell Bison,Susquehanna River Hawks,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
-401919650,ncaaw,2026-12-08T16:00Z,Norfolk State Spartans,Chowan Hawks,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
+401919650,ncaaw,2026-12-08T16:00Z,Norfolk State Spartans,Chowan Hawks,0,0,STATUS_IN_PROGRESS,False,2026-12-08T16:00:50Z
 401926037,ncaaw,2026-12-08T16:00Z,Florida Atlantic Owls,Stony Brook Seawolves,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401918789,ncaaw,2026-12-08T19:00Z,Cal State Bakersfield Roadrunners,Omaha Mavericks,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401911750,ncaaw,2026-12-08T22:00Z,Delaware State Hornets,Fordham Rams,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
