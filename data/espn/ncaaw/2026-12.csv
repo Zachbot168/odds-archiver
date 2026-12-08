@@ -347,12 +347,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401929234,ncaaw,2026-12-07T23:30Z,Arkansas-Pine Bluff Golden Lions,LeMoyne-Owen Magicians,80,48,STATUS_FINAL,False,2026-12-08T01:30:45Z
 401915328,ncaaw,2026-12-08T00:00Z,Houston Christian Huskies,Princeton Tigers,54,75,STATUS_FINAL,False,2026-12-08T02:00:40Z
 401918922,ncaaw,2026-12-08T00:00Z,Maryland Terrapins,Lehigh Mountain Hawks,88,39,STATUS_FINAL,False,2026-12-08T02:00:40Z
-401920010,ncaaw,2026-12-08T00:00Z,SIU Edwardsville Cougars,Southern Illinois Salukis,71,64,STATUS_IN_PROGRESS,False,2026-12-08T02:00:40Z
+401920010,ncaaw,2026-12-08T00:00Z,SIU Edwardsville Cougars,Southern Illinois Salukis,72,64,STATUS_FINAL,False,2026-12-08T02:30:39Z
 401927073,ncaaw,2026-12-08T00:00Z,Michigan Wolverines,Kent State Golden Flashes,109,33,STATUS_FINAL,False,2026-12-08T02:00:40Z
 401927091,ncaaw,2026-12-08T00:00Z,Stetson Hatters,Fort Lauderdale Eagles,133,31,STATUS_FINAL,False,2026-12-08T02:00:40Z
-401926045,ncaaw,2026-12-08T00:30Z,Louisiana Tech Lady Techsters,Memphis Tigers,55,40,STATUS_END_PERIOD,False,2026-12-08T02:00:40Z
-401920263,ncaaw,2026-12-08T01:00Z,Grand Canyon Lopes,Southeast Missouri State Redhawks,34,18,STATUS_HALFTIME,False,2026-12-08T02:00:40Z
-401923483,ncaaw,2026-12-08T01:00Z,Houston Cougars,Montana State Bobcats,38,45,STATUS_HALFTIME,False,2026-12-08T02:00:40Z
+401926045,ncaaw,2026-12-08T00:30Z,Louisiana Tech Lady Techsters,Memphis Tigers,78,57,STATUS_FINAL,False,2026-12-08T02:30:39Z
+401920263,ncaaw,2026-12-08T01:00Z,Grand Canyon Lopes,Southeast Missouri State Redhawks,57,37,STATUS_IN_PROGRESS,False,2026-12-08T02:30:39Z
+401923483,ncaaw,2026-12-08T01:00Z,Houston Cougars,Montana State Bobcats,52,54,STATUS_IN_PROGRESS,False,2026-12-08T02:30:39Z
 401906070,ncaaw,2026-12-08T03:30Z,Loyola Marymount Lions,California Golden Bears,0,0,STATUS_SCHEDULED,False,2026-12-06T00:00:38Z
 401911772,ncaaw,2026-12-08T16:00Z,Cornell Big Red,St. Bonaventure Bonnies,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401919537,ncaaw,2026-12-08T16:00Z,Bucknell Bison,Susquehanna River Hawks,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
