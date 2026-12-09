@@ -379,11 +379,11 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401903562,ncaaw,2026-12-09T02:00Z,Washington State Cougars,Eastern Washington Eagles,69,81,STATUS_FINAL,False,2026-12-09T04:00:45Z
 401917745,ncaaw,2026-12-09T02:30Z,Sacramento State Hornets,San Francisco Dons,53,64,STATUS_FINAL,False,2026-12-09T04:30:41Z
 401927109,ncaaw,2026-12-09T03:00Z,USC Trojans,Grambling Lady Tigers,120,55,STATUS_FINAL,False,2026-12-09T05:30:45Z
-401906099,ncaaw,2026-12-09T16:00Z,North Carolina Tar Heels,Winthrop Eagles,47,21,STATUS_HALFTIME,False,2026-12-09T17:00:44Z
-401919328,ncaaw,2026-12-09T16:00Z,Saint Joseph's Hawks,Columbia Lions,33,30,STATUS_HALFTIME,False,2026-12-09T17:00:44Z
-401929144,ncaaw,2026-12-09T16:00Z,Ball State Cardinals,IU Indianapolis Jaguars,37,27,STATUS_HALFTIME,False,2026-12-09T17:00:44Z
-401929174,ncaaw,2026-12-09T16:00Z,Kent State Golden Flashes,Hiram Terriers,58,27,STATUS_HALFTIME,False,2026-12-09T17:00:44Z
-401918471,ncaaw,2026-12-09T17:00Z,Baylor Bears,Texas Southern Tigers,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
+401906099,ncaaw,2026-12-09T16:00Z,North Carolina Tar Heels,Winthrop Eagles,80,44,STATUS_IN_PROGRESS,False,2026-12-09T17:30:42Z
+401919328,ncaaw,2026-12-09T16:00Z,Saint Joseph's Hawks,Columbia Lions,48,52,STATUS_END_PERIOD,False,2026-12-09T17:30:42Z
+401929144,ncaaw,2026-12-09T16:00Z,Ball State Cardinals,IU Indianapolis Jaguars,63,40,STATUS_END_PERIOD,False,2026-12-09T17:30:42Z
+401929174,ncaaw,2026-12-09T16:00Z,Kent State Golden Flashes,Hiram Terriers,87,33,STATUS_IN_PROGRESS,False,2026-12-09T17:30:42Z
+401918471,ncaaw,2026-12-09T17:00Z,Baylor Bears,Texas Southern Tigers,31,14,STATUS_IN_PROGRESS,False,2026-12-09T17:30:42Z
 401913063,ncaaw,2026-12-09T18:00Z,Arizona Wildcats,Southeast Missouri State Redhawks,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
 401920011,ncaaw,2026-12-09T19:00Z,Southern Illinois Salukis,Little Rock Trojans,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
 401916158,ncaaw,2026-12-09T21:00Z,BYU Cougars,Southern Utah Thunderbirds,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
