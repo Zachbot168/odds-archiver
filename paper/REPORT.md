@@ -1,16 +1,16 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-09 13:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-09 15:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
 | Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R24-K@v1 | 73 | 67 | $6,508 | $-169 | -2.6% | -3.08% | -2.54 | 40% | -3.08% | 25% of 59 | interim |
-| GAP24-K@v1 | 38 | 34 | $3,400 | $-237 | -7.0% | -4.23% | -2.55 | 38% | -4.23% | 21% of 29 | interim |
+| R24-K@v1 | 74 | 67 | $6,508 | $-169 | -2.6% | -3.08% | -2.54 | 40% | -3.08% | 25% of 60 | interim |
+| GAP24-K@v1 | 39 | 34 | $3,400 | $-237 | -7.0% | -4.23% | -2.55 | 38% | -4.23% | 20% of 30 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 69 | 62 | $5,864 | $297 | +5.1% | -3.11% | -2.49 | 40% | -3.11% | 25% of 57 | interim |
+| R24-K@v2 | 70 | 62 | $5,864 | $297 | +5.1% | -3.11% | -2.49 | 40% | -3.11% | 24% of 58 | interim |
 | LG24-K@v2 | 28 | 26 | $2,600 | $599 | +23.0% | -2.00% | -1.05 | 50% | -2.00% | 23% of 22 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
@@ -50,12 +50,12 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 |---|---|---|---|---|
 | v1 | 24h | history | ok | 38 |
 | v1 | 24h | live | no_valid_quote | 15 |
-| v1 | 24h | live | ok | 164 |
+| v1 | 24h | live | ok | 165 |
 | v2 | 12h | history | ok | 27 |
 | v2 | 12h | live | no_valid_quote | 31 |
 | v2 | 12h | live | ok | 159 |
 | v2 | 24h | history | ok | 38 |
 | v2 | 24h | live | no_valid_quote | 15 |
-| v2 | 24h | live | ok | 164 |
+| v2 | 24h | live | ok | 165 |
 
 Columns and method: `paper/README.md`. Raw logs: `paper/log/`.
