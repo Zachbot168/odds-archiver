@@ -385,8 +385,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401929174,ncaaw,2026-12-09T16:00Z,Kent State Golden Flashes,Hiram Terriers,109,39,STATUS_FINAL,False,2026-12-09T18:00:53Z
 401918471,ncaaw,2026-12-09T17:00Z,Baylor Bears,Texas Southern Tigers,115,51,STATUS_FINAL,False,2026-12-09T19:00:57Z
 401913063,ncaaw,2026-12-09T18:00Z,Arizona Wildcats,Southeast Missouri State Redhawks,82,50,STATUS_FINAL,False,2026-12-09T20:30:42Z
-401920011,ncaaw,2026-12-09T19:00Z,Southern Illinois Salukis,Little Rock Trojans,68,50,STATUS_END_PERIOD,False,2026-12-09T21:00:46Z
-401916158,ncaaw,2026-12-09T21:00Z,BYU Cougars,Southern Utah Thunderbirds,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
+401920011,ncaaw,2026-12-09T19:00Z,Southern Illinois Salukis,Little Rock Trojans,68,50,STATUS_FINAL,False,2026-12-09T21:30:39Z
+401916158,ncaaw,2026-12-09T21:00Z,BYU Cougars,Southern Utah Thunderbirds,20,17,STATUS_IN_PROGRESS,False,2026-12-09T21:30:39Z
 401917191,ncaaw,2026-12-09T21:30Z,Yale Bulldogs,Saint Peter's Peacocks,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
 401917746,ncaaw,2026-12-09T22:00Z,Saint Mary's Gaels,San Diego State Aztecs,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
 401918836,ncaaw,2026-12-09T22:00Z,Davidson Wildcats,Vanderbilt Commodores,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
