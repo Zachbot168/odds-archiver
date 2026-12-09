@@ -377,8 +377,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918746,ncaaw,2026-12-09T01:00Z,South Dakota Coyotes,Bradley Braves,58,65,STATUS_FINAL,False,2026-12-09T03:00:44Z
 401918811,ncaaw,2026-12-09T01:00Z,Nebraska Cornhuskers,North Dakota Fighting Hawks,81,37,STATUS_FINAL,False,2026-12-09T03:00:44Z
 401903562,ncaaw,2026-12-09T02:00Z,Washington State Cougars,Eastern Washington Eagles,69,81,STATUS_FINAL,False,2026-12-09T04:00:45Z
-401917745,ncaaw,2026-12-09T02:30Z,Sacramento State Hornets,San Francisco Dons,46,58,STATUS_IN_PROGRESS,False,2026-12-09T04:00:45Z
-401927109,ncaaw,2026-12-09T03:00Z,USC Trojans,Grambling Lady Tigers,78,32,STATUS_HALFTIME,False,2026-12-09T04:00:45Z
+401917745,ncaaw,2026-12-09T02:30Z,Sacramento State Hornets,San Francisco Dons,53,64,STATUS_FINAL,False,2026-12-09T04:30:41Z
+401927109,ncaaw,2026-12-09T03:00Z,USC Trojans,Grambling Lady Tigers,98,44,STATUS_IN_PROGRESS,False,2026-12-09T04:30:41Z
 401906099,ncaaw,2026-12-09T16:00Z,North Carolina Tar Heels,Winthrop Eagles,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
 401919328,ncaaw,2026-12-09T16:00Z,Saint Joseph's Hawks,Columbia Lions,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
 401929144,ncaaw,2026-12-09T16:00Z,Ball State Cardinals,IU Indianapolis Jaguars,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
