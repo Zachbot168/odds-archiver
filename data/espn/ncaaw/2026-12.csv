@@ -369,14 +369,14 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401916089,ncaaw,2026-12-08T23:30Z,Arizona State Sun Devils,UT Rio Grande Valley Vaqueros,61,40,STATUS_FINAL,False,2026-12-09T01:15:53Z
 401925997,ncaaw,2026-12-08T23:30Z,Temple Owls,Binghamton Bearcats,80,68,STATUS_FINAL,False,2026-12-09T02:00:57Z
 401927058,ncaaw,2026-12-08T23:30Z,UNC Asheville Bulldogs,Furman Paladins,51,97,STATUS_FINAL,False,2026-12-09T02:00:57Z
-401912512,ncaaw,2026-12-09T00:00Z,Liberty Flames,James Madison Dukes,53,61,STATUS_IN_PROGRESS,False,2026-12-09T02:00:57Z
+401912512,ncaaw,2026-12-09T00:00Z,Liberty Flames,James Madison Dukes,53,62,STATUS_FINAL,False,2026-12-09T02:30:40Z
 401912960,ncaaw,2026-12-09T00:00Z,Tennessee Lady Volunteers,North Carolina Central Eagles,131,41,STATUS_FINAL,False,2026-12-09T02:00:57Z
 401918588,ncaaw,2026-12-09T00:00Z,Bethune-Cookman Wildcats,Webber International Warriors,114,38,STATUS_FINAL,False,2026-12-09T02:00:57Z
 401927992,ncaaw,2026-12-09T00:00Z,Jacksonville State Gamecocks,Point Skyhawks,90,51,STATUS_FINAL,False,2026-12-09T02:00:57Z
 401929196,ncaaw,2026-12-09T00:00Z,Toledo Rockets,Roosevelt Lakers,97,38,STATUS_FINAL,False,2026-12-09T02:00:57Z
-401918746,ncaaw,2026-12-09T01:00Z,South Dakota Coyotes,Bradley Braves,42,38,STATUS_IN_PROGRESS,False,2026-12-09T02:00:57Z
-401918811,ncaaw,2026-12-09T01:00Z,Nebraska Cornhuskers,North Dakota Fighting Hawks,40,5,STATUS_IN_PROGRESS,False,2026-12-09T02:00:57Z
-401903562,ncaaw,2026-12-09T02:00Z,Washington State Cougars,Eastern Washington Eagles,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
+401918746,ncaaw,2026-12-09T01:00Z,South Dakota Coyotes,Bradley Braves,54,54,STATUS_IN_PROGRESS,False,2026-12-09T02:30:40Z
+401918811,ncaaw,2026-12-09T01:00Z,Nebraska Cornhuskers,North Dakota Fighting Hawks,67,25,STATUS_IN_PROGRESS,False,2026-12-09T02:30:40Z
+401903562,ncaaw,2026-12-09T02:00Z,Washington State Cougars,Eastern Washington Eagles,19,41,STATUS_IN_PROGRESS,False,2026-12-09T02:30:40Z
 401917745,ncaaw,2026-12-09T02:30Z,Sacramento State Hornets,San Francisco Dons,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401927109,ncaaw,2026-12-09T03:00Z,USC Trojans,Grambling Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-07T00:00:45Z
 401906099,ncaaw,2026-12-09T16:00Z,North Carolina Tar Heels,Winthrop Eagles,0,0,STATUS_SCHEDULED,False,2026-12-08T00:00:46Z
