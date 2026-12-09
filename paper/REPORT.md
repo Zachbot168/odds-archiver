@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-09 11:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-09 13:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -14,7 +14,7 @@ Updated 2026-12-09 11:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 | LG24-K@v2 | 28 | 26 | $2,600 | $599 | +23.0% | -2.00% | -1.05 | 50% | -2.00% | 23% of 22 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
-| LG12-K@v2 | 32 | 30 | $3,000 | $-139 | -4.6% | -1.95% | -1.20 | 50% | -1.95% | 19% of 26 | interim |
+| LG12-K@v2 | 34 | 30 | $3,000 | $-139 | -4.6% | -1.95% | -1.20 | 50% | -1.95% | 21% of 28 | interim |
 
 ## Kalshi rules with the stake capped at the size shown at the ask (live decisions only)
 
@@ -42,7 +42,7 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 
 - v1 at 24h: 191 games, slope 0.14 (t 2.7), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 - v2 at 24h: 191 games, slope 0.38 (t 5.8), price moved toward the model in 55%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 12h: 191 games, slope 0.23 (t 3.6), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 12h: 191 games, slope 0.23 (t 3.4), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
 
@@ -52,8 +52,8 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | v1 | 24h | live | no_valid_quote | 15 |
 | v1 | 24h | live | ok | 164 |
 | v2 | 12h | history | ok | 27 |
-| v2 | 12h | live | no_valid_quote | 27 |
-| v2 | 12h | live | ok | 156 |
+| v2 | 12h | live | no_valid_quote | 31 |
+| v2 | 12h | live | ok | 159 |
 | v2 | 24h | history | ok | 38 |
 | v2 | 24h | live | no_valid_quote | 15 |
 | v2 | 24h | live | ok | 164 |
