@@ -409,21 +409,21 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401928017,ncaaw,2026-12-10T00:00Z,Oklahoma Sooners,SIU Edwardsville Cougars,99,43,STATUS_FINAL,False,2026-12-10T02:00:49Z
 401929033,ncaaw,2026-12-10T00:00Z,Indiana Hoosiers,Northern Kentucky Norse,74,29,STATUS_FINAL,False,2026-12-10T02:00:49Z
 401929117,ncaaw,2026-12-10T00:00Z,UNC Greensboro Spartans,Virginia Lynchburg Dragons,80,36,STATUS_FINAL,False,2026-12-10T02:00:49Z
-401915968,ncaaw,2026-12-10T00:30Z,Tulsa Golden Hurricane,SMU Mustangs,71,55,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
+401915968,ncaaw,2026-12-10T00:30Z,Tulsa Golden Hurricane,SMU Mustangs,74,55,STATUS_FINAL,False,2026-12-10T03:00:42Z
 401918535,ncaaw,2026-12-10T00:30Z,Bellarmine Knights,Austin Peay Governors,34,68,STATUS_FINAL,False,2026-12-10T02:30:38Z
-401918673,ncaaw,2026-12-10T00:30Z,McNeese Cowgirls,Louisiana Ragin' Cajuns,70,72,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
+401918673,ncaaw,2026-12-10T00:30Z,McNeese Cowgirls,Louisiana Ragin' Cajuns,73,76,STATUS_FINAL,False,2026-12-10T03:00:42Z
 401929024,ncaaw,2026-12-10T00:30Z,Green Bay Phoenix,Wisconsin Stout Blue Devils,100,44,STATUS_FINAL,False,2026-12-10T02:30:38Z
-401916062,ncaaw,2026-12-10T01:00Z,Tulane Green Wave,SE Louisiana Lady Lions,53,32,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401917936,ncaaw,2026-12-10T01:00Z,Iowa Hawkeyes,Iowa State Cyclones,52,44,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401918912,ncaaw,2026-12-10T01:00Z,Minnesota Golden Gophers,Northern Iowa Panthers,80,44,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401920273,ncaaw,2026-12-10T01:00Z,Denver Pioneers,Nevada Wolf Pack,54,42,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401923135,ncaaw,2026-12-10T01:00Z,Utah Valley Wolverines,Utah State Aggies,54,43,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401929332,ncaaw,2026-12-10T01:00Z,South Dakota State Jackrabbits,Dakota State Trojans,95,30,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401918823,ncaaw,2026-12-10T01:30Z,Air Force Falcons,Kansas City Roos,34,30,STATUS_HALFTIME,False,2026-12-10T02:30:38Z
-401925984,ncaaw,2026-12-10T01:30Z,Colorado State Rams,South Carolina State Lady Bulldogs,35,31,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401906086,ncaaw,2026-12-10T02:00Z,Kentucky Wildcats,Louisville Cardinals,7,15,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401921583,ncaaw,2026-12-10T02:00Z,California Baptist Lancers,Pepperdine Waves,30,22,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
-401926981,ncaaw,2026-12-10T02:00Z,Long Beach State Beach,Idaho Vandals,17,25,STATUS_IN_PROGRESS,False,2026-12-10T02:30:38Z
+401916062,ncaaw,2026-12-10T01:00Z,Tulane Green Wave,SE Louisiana Lady Lions,65,49,STATUS_FINAL,False,2026-12-10T03:00:42Z
+401917936,ncaaw,2026-12-10T01:00Z,Iowa Hawkeyes,Iowa State Cyclones,65,51,STATUS_FINAL,False,2026-12-10T03:00:42Z
+401918912,ncaaw,2026-12-10T01:00Z,Minnesota Golden Gophers,Northern Iowa Panthers,84,46,STATUS_FINAL,False,2026-12-10T03:00:42Z
+401920273,ncaaw,2026-12-10T01:00Z,Denver Pioneers,Nevada Wolf Pack,64,52,STATUS_FINAL,False,2026-12-10T03:00:42Z
+401923135,ncaaw,2026-12-10T01:00Z,Utah Valley Wolverines,Utah State Aggies,63,53,STATUS_FINAL,False,2026-12-10T03:00:42Z
+401929332,ncaaw,2026-12-10T01:00Z,South Dakota State Jackrabbits,Dakota State Trojans,106,41,STATUS_FINAL,False,2026-12-10T03:00:42Z
+401918823,ncaaw,2026-12-10T01:30Z,Air Force Falcons,Kansas City Roos,45,45,STATUS_IN_PROGRESS,False,2026-12-10T03:00:42Z
+401925984,ncaaw,2026-12-10T01:30Z,Colorado State Rams,South Carolina State Lady Bulldogs,55,47,STATUS_IN_PROGRESS,False,2026-12-10T03:00:42Z
+401906086,ncaaw,2026-12-10T02:00Z,Kentucky Wildcats,Louisville Cardinals,22,25,STATUS_HALFTIME,False,2026-12-10T03:00:42Z
+401921583,ncaaw,2026-12-10T02:00Z,California Baptist Lancers,Pepperdine Waves,41,34,STATUS_IN_PROGRESS,False,2026-12-10T03:00:42Z
+401926981,ncaaw,2026-12-10T02:00Z,Long Beach State Beach,Idaho Vandals,27,43,STATUS_IN_PROGRESS,False,2026-12-10T03:00:42Z
 401906061,ncaaw,2026-12-10T16:00Z,Boston College Eagles,Bryant Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401915329,ncaaw,2026-12-10T16:00Z,Princeton Tigers,Rhode Island Rams,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401921456,ncaaw,2026-12-10T16:00Z,Purdue Boilermakers,Central Michigan Chippewas,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
