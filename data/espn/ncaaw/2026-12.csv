@@ -429,7 +429,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921456,ncaaw,2026-12-10T16:00Z,Purdue Boilermakers,Central Michigan Chippewas,73,61,STATUS_FINAL,False,2026-12-10T18:00:39Z
 401923120,ncaaw,2026-12-10T16:00Z,Providence Friars,Seton Hall Pirates,51,69,STATUS_FINAL,False,2026-12-10T18:00:39Z
 401918652,ncaaw,2026-12-10T17:00Z,UL Monroe Warhawks,Central Baptist Mustangs,112,43,STATUS_FINAL,False,2026-12-10T19:00:41Z
-401929056,ncaaw,2026-12-10T21:00Z,Detroit Mercy Titans,Buffalo Bulls,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
+401929056,ncaaw,2026-12-10T21:00Z,Detroit Mercy Titans,Buffalo Bulls,32,10,STATUS_IN_PROGRESS,False,2026-12-10T21:30:42Z
 401918731,ncaaw,2026-12-10T22:00Z,St. Thomas Tommies,Grand Canyon Lopes,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401916169,ncaaw,2026-12-10T23:00Z,Morgan State Lady Bears,Mount St. Mary's Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401919458,ncaaw,2026-12-10T23:00Z,Siena Saints,Wagner Seahawks,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
