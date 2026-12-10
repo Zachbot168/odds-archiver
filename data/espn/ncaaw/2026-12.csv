@@ -424,10 +424,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401906086,ncaaw,2026-12-10T02:00Z,Kentucky Wildcats,Louisville Cardinals,66,65,STATUS_FINAL,False,2026-12-10T04:31:41Z
 401921583,ncaaw,2026-12-10T02:00Z,California Baptist Lancers,Pepperdine Waves,75,66,STATUS_FINAL,False,2026-12-10T04:00:41Z
 401926981,ncaaw,2026-12-10T02:00Z,Long Beach State Beach,Idaho Vandals,46,80,STATUS_FINAL,False,2026-12-10T04:00:41Z
-401906061,ncaaw,2026-12-10T16:00Z,Boston College Eagles,Bryant Bulldogs,32,23,STATUS_IN_PROGRESS,False,2026-12-10T16:31:01Z
-401915329,ncaaw,2026-12-10T16:00Z,Princeton Tigers,Rhode Island Rams,23,4,STATUS_IN_PROGRESS,False,2026-12-10T16:31:01Z
-401921456,ncaaw,2026-12-10T16:00Z,Purdue Boilermakers,Central Michigan Chippewas,27,18,STATUS_IN_PROGRESS,False,2026-12-10T16:31:01Z
-401923120,ncaaw,2026-12-10T16:00Z,Providence Friars,Seton Hall Pirates,14,29,STATUS_IN_PROGRESS,False,2026-12-10T16:31:01Z
+401906061,ncaaw,2026-12-10T16:00Z,Boston College Eagles,Bryant Bulldogs,48,34,STATUS_HALFTIME,False,2026-12-10T17:00:48Z
+401915329,ncaaw,2026-12-10T16:00Z,Princeton Tigers,Rhode Island Rams,39,17,STATUS_HALFTIME,False,2026-12-10T17:00:48Z
+401921456,ncaaw,2026-12-10T16:00Z,Purdue Boilermakers,Central Michigan Chippewas,34,29,STATUS_IN_PROGRESS,False,2026-12-10T17:00:48Z
+401923120,ncaaw,2026-12-10T16:00Z,Providence Friars,Seton Hall Pirates,24,41,STATUS_HALFTIME,False,2026-12-10T17:00:48Z
 401918652,ncaaw,2026-12-10T17:00Z,UL Monroe Warhawks,Central Baptist Mustangs,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401929056,ncaaw,2026-12-10T21:00Z,Detroit Mercy Titans,Buffalo Bulls,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401918731,ncaaw,2026-12-10T22:00Z,St. Thomas Tommies,Grand Canyon Lopes,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
