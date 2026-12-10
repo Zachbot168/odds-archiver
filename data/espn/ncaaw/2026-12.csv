@@ -421,7 +421,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401929332,ncaaw,2026-12-10T01:00Z,South Dakota State Jackrabbits,Dakota State Trojans,106,41,STATUS_FINAL,False,2026-12-10T03:00:42Z
 401918823,ncaaw,2026-12-10T01:30Z,Air Force Falcons,Kansas City Roos,67,60,STATUS_FINAL,False,2026-12-10T03:30:40Z
 401925984,ncaaw,2026-12-10T01:30Z,Colorado State Rams,South Carolina State Lady Bulldogs,74,60,STATUS_FINAL,False,2026-12-10T03:30:40Z
-401906086,ncaaw,2026-12-10T02:00Z,Kentucky Wildcats,Louisville Cardinals,63,63,STATUS_IN_PROGRESS,False,2026-12-10T04:00:41Z
+401906086,ncaaw,2026-12-10T02:00Z,Kentucky Wildcats,Louisville Cardinals,66,65,STATUS_FINAL,False,2026-12-10T04:30:34Z
 401921583,ncaaw,2026-12-10T02:00Z,California Baptist Lancers,Pepperdine Waves,75,66,STATUS_FINAL,False,2026-12-10T04:00:41Z
 401926981,ncaaw,2026-12-10T02:00Z,Long Beach State Beach,Idaho Vandals,46,80,STATUS_FINAL,False,2026-12-10T04:00:41Z
 401906061,ncaaw,2026-12-10T16:00Z,Boston College Eagles,Bryant Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
