@@ -419,11 +419,11 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401920273,ncaaw,2026-12-10T01:00Z,Denver Pioneers,Nevada Wolf Pack,64,52,STATUS_FINAL,False,2026-12-10T03:00:42Z
 401923135,ncaaw,2026-12-10T01:00Z,Utah Valley Wolverines,Utah State Aggies,63,53,STATUS_FINAL,False,2026-12-10T03:00:42Z
 401929332,ncaaw,2026-12-10T01:00Z,South Dakota State Jackrabbits,Dakota State Trojans,106,41,STATUS_FINAL,False,2026-12-10T03:00:42Z
-401918823,ncaaw,2026-12-10T01:30Z,Air Force Falcons,Kansas City Roos,45,45,STATUS_IN_PROGRESS,False,2026-12-10T03:00:42Z
-401925984,ncaaw,2026-12-10T01:30Z,Colorado State Rams,South Carolina State Lady Bulldogs,55,47,STATUS_IN_PROGRESS,False,2026-12-10T03:00:42Z
-401906086,ncaaw,2026-12-10T02:00Z,Kentucky Wildcats,Louisville Cardinals,22,25,STATUS_HALFTIME,False,2026-12-10T03:00:42Z
-401921583,ncaaw,2026-12-10T02:00Z,California Baptist Lancers,Pepperdine Waves,41,34,STATUS_IN_PROGRESS,False,2026-12-10T03:00:42Z
-401926981,ncaaw,2026-12-10T02:00Z,Long Beach State Beach,Idaho Vandals,27,43,STATUS_IN_PROGRESS,False,2026-12-10T03:00:42Z
+401918823,ncaaw,2026-12-10T01:30Z,Air Force Falcons,Kansas City Roos,67,60,STATUS_FINAL,False,2026-12-10T03:30:40Z
+401925984,ncaaw,2026-12-10T01:30Z,Colorado State Rams,South Carolina State Lady Bulldogs,74,60,STATUS_FINAL,False,2026-12-10T03:30:40Z
+401906086,ncaaw,2026-12-10T02:00Z,Kentucky Wildcats,Louisville Cardinals,44,47,STATUS_IN_PROGRESS,False,2026-12-10T03:30:40Z
+401921583,ncaaw,2026-12-10T02:00Z,California Baptist Lancers,Pepperdine Waves,63,59,STATUS_IN_PROGRESS,False,2026-12-10T03:30:40Z
+401926981,ncaaw,2026-12-10T02:00Z,Long Beach State Beach,Idaho Vandals,38,70,STATUS_IN_PROGRESS,False,2026-12-10T03:30:40Z
 401906061,ncaaw,2026-12-10T16:00Z,Boston College Eagles,Bryant Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401915329,ncaaw,2026-12-10T16:00Z,Princeton Tigers,Rhode Island Rams,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401921456,ncaaw,2026-12-10T16:00Z,Purdue Boilermakers,Central Michigan Chippewas,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
