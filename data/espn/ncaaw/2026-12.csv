@@ -452,7 +452,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401926991,ncaaw,2026-12-11T02:00Z,Montana State Bobcats,Montana State-Billings Yellowjackets,90,53,STATUS_FINAL,False,2026-12-11T04:00:41Z
 401927849,ncaaw,2026-12-11T02:00Z,UC San Diego Tritons,Cal State San Marcos Cougars,68,35,STATUS_FINAL,False,2026-12-11T04:00:41Z
 401927839,ncaaw,2026-12-11T03:00Z,Washington Huskies,Southern Jaguars,60,23,STATUS_FINAL,False,2026-12-11T05:00:41Z
-401913839,ncaaw,2026-12-11T17:15Z,Rice Owls,Houston Cougars,6,6,STATUS_IN_PROGRESS,False,2026-12-11T17:30:39Z
+401913839,ncaaw,2026-12-11T17:15Z,Rice Owls,Houston Cougars,29,24,STATUS_HALFTIME,False,2026-12-11T18:00:43Z
 401918559,ncaaw,2026-12-11T18:00Z,Northwestern State Lady Demons,Jackson State Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401923420,ncaaw,2026-12-11T18:00Z,Mississippi Valley State Devilettes,South Carolina State Lady Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401911773,ncaaw,2026-12-11T23:00Z,St. Bonaventure Bonnies,Howard Bison,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
