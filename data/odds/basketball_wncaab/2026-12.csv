@@ -1423,3 +1423,17 @@ basketball_wncaab,051a445666b7d600f179232e6e88b8f9,2026-12-11T00:30:00Z,TCU Horn
 basketball_wncaab,051a445666b7d600f179232e6e88b8f9,2026-12-11T00:30:00Z,TCU Horned Frogs,UTSA Roadrunners,kalshi,h2h,UTSA Roadrunners,,100.0,2026-12-11T00:00:57Z,2026-12-11T00:00:58Z,close
 basketball_wncaab,051a445666b7d600f179232e6e88b8f9,2026-12-11T00:30:00Z,TCU Horned Frogs,UTSA Roadrunners,novig,h2h,TCU Horned Frogs,,1.0,2026-12-11T00:00:57Z,2026-12-11T00:00:58Z,close
 basketball_wncaab,051a445666b7d600f179232e6e88b8f9,2026-12-11T00:30:00Z,TCU Horned Frogs,UTSA Roadrunners,novig,h2h,UTSA Roadrunners,,52.63,2026-12-11T00:00:57Z,2026-12-11T00:00:58Z,close
+basketball_wncaab,35dc0af03b3ce7e53baa14a39ada7b78,2026-12-11T01:00:00Z,Texas Longhorns,Arkansas St Red Wolves,kalshi,h2h,Arkansas St Red Wolves,,100.0,2026-12-11T00:30:27Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,35dc0af03b3ce7e53baa14a39ada7b78,2026-12-11T01:00:00Z,Texas Longhorns,Arkansas St Red Wolves,kalshi,h2h,Texas Longhorns,,1.0,2026-12-11T00:30:27Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,draftkings,h2h,Illinois Fighting Illini,,1.02,2026-12-11T00:30:08Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,draftkings,h2h,Missouri Tigers,,17.0,2026-12-11T00:30:08Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,kalshi,h2h,Illinois Fighting Illini,,1.03,2026-12-11T00:30:27Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,kalshi,h2h,Missouri Tigers,,20.0,2026-12-11T00:30:27Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,novig,h2h,Illinois Fighting Illini,,1.03,2026-12-11T00:30:18Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,novig,h2h,Missouri Tigers,,22.22,2026-12-11T00:30:18Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,betmgm,h2h,Illinois Fighting Illini,,1.02,2026-12-11T00:30:05Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,betmgm,h2h,Missouri Tigers,,14.5,2026-12-11T00:30:05Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,fanduel,h2h,Illinois Fighting Illini,,1.02,2026-12-11T00:30:40Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,fanduel,h2h,Missouri Tigers,,14.0,2026-12-11T00:30:40Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,espnbet,h2h,Illinois Fighting Illini,,1.02,2026-12-11T00:30:40Z,2026-12-11T00:30:50Z,close
+basketball_wncaab,ca3cd0e72c6b6be8869d666d800b23a3,2026-12-11T01:00:00Z,Illinois Fighting Illini,Missouri Tigers,espnbet,h2h,Missouri Tigers,,14.0,2026-12-11T00:30:40Z,2026-12-11T00:30:50Z,close
