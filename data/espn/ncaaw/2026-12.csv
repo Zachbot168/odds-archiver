@@ -455,9 +455,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401913839,ncaaw,2026-12-11T17:15Z,Rice Owls,Houston Cougars,75,44,STATUS_FINAL,False,2026-12-11T19:30:48Z
 401918559,ncaaw,2026-12-11T18:00Z,Northwestern State Lady Demons,Jackson State Lady Tigers,69,50,STATUS_FINAL,False,2026-12-11T20:30:38Z
 401923420,ncaaw,2026-12-11T18:00Z,Mississippi Valley State Devilettes,South Carolina State Lady Bulldogs,65,69,STATUS_FINAL,False,2026-12-11T20:30:38Z
-401911773,ncaaw,2026-12-11T23:00Z,St. Bonaventure Bonnies,Howard Bison,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
-401919429,ncaaw,2026-12-11T23:00Z,Coppin State Eagles,Monmouth Hawks,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
-401919955,ncaaw,2026-12-11T23:00Z,Stonehill Skyhawks,Framingham State Rams,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
+401911773,ncaaw,2026-12-11T23:00Z,St. Bonaventure Bonnies,Howard Bison,14,14,STATUS_IN_PROGRESS,False,2026-12-11T23:30:36Z
+401919429,ncaaw,2026-12-11T23:00Z,Coppin State Eagles,Monmouth Hawks,25,27,STATUS_IN_PROGRESS,False,2026-12-11T23:30:36Z
+401919955,ncaaw,2026-12-11T23:00Z,Stonehill Skyhawks,Framingham State Rams,39,14,STATUS_IN_PROGRESS,False,2026-12-11T23:30:36Z
 401918589,ncaaw,2026-12-12T00:00Z,Bethune-Cookman Wildcats,LSU New Orleans Privateers,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401919945,ncaaw,2026-12-12T00:00Z,Cleveland State Vikings,Mercyhurst Lakers,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401921855,ncaaw,2026-12-12T00:00Z,Maryland Terrapins,Michigan Wolverines,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
