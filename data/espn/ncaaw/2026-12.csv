@@ -453,8 +453,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401927849,ncaaw,2026-12-11T02:00Z,UC San Diego Tritons,Cal State San Marcos Cougars,68,35,STATUS_FINAL,False,2026-12-11T04:00:41Z
 401927839,ncaaw,2026-12-11T03:00Z,Washington Huskies,Southern Jaguars,60,23,STATUS_FINAL,False,2026-12-11T05:00:41Z
 401913839,ncaaw,2026-12-11T17:15Z,Rice Owls,Houston Cougars,75,44,STATUS_FINAL,False,2026-12-11T19:30:48Z
-401918559,ncaaw,2026-12-11T18:00Z,Northwestern State Lady Demons,Jackson State Lady Tigers,58,39,STATUS_IN_PROGRESS,False,2026-12-11T20:00:43Z
-401923420,ncaaw,2026-12-11T18:00Z,Mississippi Valley State Devilettes,South Carolina State Lady Bulldogs,58,58,STATUS_END_PERIOD,False,2026-12-11T20:00:43Z
+401918559,ncaaw,2026-12-11T18:00Z,Northwestern State Lady Demons,Jackson State Lady Tigers,69,50,STATUS_FINAL,False,2026-12-11T20:30:38Z
+401923420,ncaaw,2026-12-11T18:00Z,Mississippi Valley State Devilettes,South Carolina State Lady Bulldogs,65,69,STATUS_FINAL,False,2026-12-11T20:30:38Z
 401911773,ncaaw,2026-12-11T23:00Z,St. Bonaventure Bonnies,Howard Bison,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401919429,ncaaw,2026-12-11T23:00Z,Coppin State Eagles,Monmouth Hawks,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401919955,ncaaw,2026-12-11T23:00Z,Stonehill Skyhawks,Framingham State Rams,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
