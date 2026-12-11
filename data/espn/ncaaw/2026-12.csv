@@ -442,15 +442,15 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401906970,ncaaw,2026-12-11T00:30Z,Kansas Jayhawks,North Dakota State Bison,70,56,STATUS_FINAL,False,2026-12-11T02:30:35Z
 401918008,ncaaw,2026-12-11T00:30Z,TCU Horned Frogs,UTSA Roadrunners,65,48,STATUS_FINAL,False,2026-12-11T02:30:35Z
 401925731,ncaaw,2026-12-11T00:30Z,Stephen F. Austin Ladyjacks,Louisiana Tech Lady Techsters,57,74,STATUS_FINAL,False,2026-12-11T02:30:35Z
-401927464,ncaaw,2026-12-11T00:30Z,North Alabama Lions,Tennessee State Lady Tigers,50,52,STATUS_IN_PROGRESS,False,2026-12-11T02:30:35Z
-401918709,ncaaw,2026-12-11T01:00Z,Texas Longhorns,Arkansas State Red Wolves,90,29,STATUS_END_PERIOD,False,2026-12-11T02:30:35Z
-401919687,ncaaw,2026-12-11T01:00Z,Evansville Purple Aces,UT Martin Skyhawks,47,47,STATUS_IN_PROGRESS,False,2026-12-11T02:30:35Z
-401927064,ncaaw,2026-12-11T01:00Z,Illinois Fighting Illini,Missouri Tigers,63,48,STATUS_IN_PROGRESS,False,2026-12-11T02:30:35Z
-401917747,ncaaw,2026-12-11T02:00Z,Gonzaga Bulldogs,Loyola Marymount Lions,20,20,STATUS_IN_PROGRESS,False,2026-12-11T02:30:35Z
-401921550,ncaaw,2026-12-11T02:00Z,Cal State Northridge Matadors,Westcliff Warriors,35,28,STATUS_IN_PROGRESS,False,2026-12-11T02:30:35Z
-401923118,ncaaw,2026-12-11T02:00Z,Marquette Golden Eagles,Villanova Wildcats,20,16,STATUS_IN_PROGRESS,False,2026-12-11T02:30:35Z
-401926991,ncaaw,2026-12-11T02:00Z,Montana State Bobcats,Montana State-Billings Yellowjackets,22,15,STATUS_IN_PROGRESS,False,2026-12-11T02:30:35Z
-401927849,ncaaw,2026-12-11T02:00Z,UC San Diego Tritons,Cal State San Marcos Cougars,20,12,STATUS_IN_PROGRESS,False,2026-12-11T02:30:35Z
+401927464,ncaaw,2026-12-11T00:30Z,North Alabama Lions,Tennessee State Lady Tigers,50,54,STATUS_FINAL,False,2026-12-11T03:00:39Z
+401918709,ncaaw,2026-12-11T01:00Z,Texas Longhorns,Arkansas State Red Wolves,104,42,STATUS_FINAL,False,2026-12-11T03:00:39Z
+401919687,ncaaw,2026-12-11T01:00Z,Evansville Purple Aces,UT Martin Skyhawks,56,64,STATUS_FINAL,False,2026-12-11T03:00:39Z
+401927064,ncaaw,2026-12-11T01:00Z,Illinois Fighting Illini,Missouri Tigers,86,68,STATUS_FINAL,False,2026-12-11T03:00:39Z
+401917747,ncaaw,2026-12-11T02:00Z,Gonzaga Bulldogs,Loyola Marymount Lions,42,28,STATUS_HALFTIME,False,2026-12-11T03:00:39Z
+401921550,ncaaw,2026-12-11T02:00Z,Cal State Northridge Matadors,Westcliff Warriors,60,32,STATUS_IN_PROGRESS,False,2026-12-11T03:00:39Z
+401923118,ncaaw,2026-12-11T02:00Z,Marquette Golden Eagles,Villanova Wildcats,33,33,STATUS_HALFTIME,False,2026-12-11T03:00:39Z
+401926991,ncaaw,2026-12-11T02:00Z,Montana State Bobcats,Montana State-Billings Yellowjackets,40,20,STATUS_END_PERIOD,False,2026-12-11T03:00:39Z
+401927849,ncaaw,2026-12-11T02:00Z,UC San Diego Tritons,Cal State San Marcos Cougars,36,15,STATUS_HALFTIME,False,2026-12-11T03:00:39Z
 401927839,ncaaw,2026-12-11T03:00Z,Washington Huskies,Southern Jaguars,0,0,STATUS_SCHEDULED,False,2026-12-09T00:00:46Z
 401913839,ncaaw,2026-12-11T17:15Z,Rice Owls,Houston Cougars,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401918559,ncaaw,2026-12-11T18:00Z,Northwestern State Lady Demons,Jackson State Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
