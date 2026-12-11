@@ -1,6 +1,6 @@
 # Hockey value paper trading (SHL, Liiga)
 
-Updated 2026-12-11T17:00:58Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
+Updated 2026-12-11T17:30:52Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
 
 Bet when a venue beats Pinnacle's no-vig price by 2% or more at the 6 h, 2 h or 30 min check. CLV is against the latest Pinnacle price we saw before start; ROI uses Kalshi settlements.
 
