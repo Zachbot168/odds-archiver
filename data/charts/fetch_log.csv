@@ -97,3 +97,7 @@ fetched_at,source,saved
 2026-12-11T06:00:56Z,global_daily,global_daily/2026-12-09.csv.gz
 2026-12-11T06:00:56Z,us_weekly,
 2026-12-11T06:00:56Z,global_weekly,
+2026-12-11T12:01:02Z,us_daily,
+2026-12-11T12:01:02Z,global_daily,
+2026-12-11T12:01:02Z,us_weekly,
+2026-12-11T12:01:02Z,global_weekly,
