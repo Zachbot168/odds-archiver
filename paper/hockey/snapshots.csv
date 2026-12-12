@@ -1039,3 +1039,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-12T13:01:03Z,icehockey_liiga,271a35c50f92f78cc50e062a99ccff33,2026-12-12T15:00:00Z,Ässät,Tappara,2,draftkings,A,1.65,1.65,2026-12-12T12:59:58Z,own
 2026-12-12T13:01:03Z,icehockey_liiga,271a35c50f92f78cc50e062a99ccff33,2026-12-12T15:00:00Z,Ässät,Tappara,2,betrivers,H,2.25,2.25,2026-12-12T13:00:44Z,own
 2026-12-12T13:01:03Z,icehockey_liiga,271a35c50f92f78cc50e062a99ccff33,2026-12-12T15:00:00Z,Ässät,Tappara,2,betrivers,A,1.65,1.65,2026-12-12T13:00:44Z,own
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,espnbet,H,1.77,1.77,2026-12-12T14:00:44Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,espnbet,A,2.05,2.05,2026-12-12T14:00:44Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,pinnacle,H,1.77,1.77,2026-12-12T14:01:01Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,pinnacle,A,2.07,2.07,2026-12-12T14:01:01Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,hardrockbet,H,1.77,1.77,2026-12-12T14:00:14Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,hardrockbet,A,2.0,2.0,2026-12-12T14:00:14Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,draftkings,H,1.8,1.8,2026-12-12T14:00:48Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,draftkings,A,2.05,2.05,2026-12-12T14:00:48Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,betrivers,H,1.74,1.74,2026-12-12T14:00:31Z,archiver
+2026-12-12T14:01:04Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,2,betrivers,A,2.1,2.1,2026-12-12T14:00:31Z,archiver
