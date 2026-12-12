@@ -463,9 +463,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921855,ncaaw,2026-12-12T00:00Z,Maryland Terrapins,Michigan Wolverines,51,93,STATUS_FINAL,False,2026-12-12T02:00:41Z
 401929112,ncaaw,2026-12-12T00:00Z,Robert Morris Colonials,Shippensburg Raiders,73,17,STATUS_FINAL,False,2026-12-12T02:00:41Z
 401921601,ncaaw,2026-12-12T01:30Z,Boise State Broncos,Sacramento State Hornets,58,65,STATUS_FINAL,False,2026-12-12T03:30:50Z
-401917748,ncaaw,2026-12-12T02:00Z,Pacific Tigers,San Diego State Aztecs,45,57,STATUS_IN_PROGRESS,False,2026-12-12T03:30:50Z
-401927519,ncaaw,2026-12-12T02:30Z,Fresno State Bulldogs,Southern Miss Lady Eagles,31,31,STATUS_HALFTIME,False,2026-12-12T03:30:50Z
-401918900,ncaaw,2026-12-12T03:00Z,UCLA Bruins,Cal State Bakersfield Roadrunners,30,7,STATUS_IN_PROGRESS,False,2026-12-12T03:30:50Z
+401917748,ncaaw,2026-12-12T02:00Z,Pacific Tigers,San Diego State Aztecs,47,59,STATUS_IN_PROGRESS,False,2026-12-12T03:40:41Z
+401927519,ncaaw,2026-12-12T02:30Z,Fresno State Bulldogs,Southern Miss Lady Eagles,31,33,STATUS_IN_PROGRESS,False,2026-12-12T03:40:41Z
+401918900,ncaaw,2026-12-12T03:00Z,UCLA Bruins,Cal State Bakersfield Roadrunners,43,14,STATUS_IN_PROGRESS,False,2026-12-12T03:40:41Z
 401907096,ncaaw,2026-12-12T17:00Z,Oklahoma Sooners,Oklahoma State Cowgirls,0,0,STATUS_SCHEDULED,True,2026-12-11T00:00:43Z
 401916103,ncaaw,2026-12-12T17:00Z,Boston University Terriers,Marist Red Foxes,0,0,STATUS_SCHEDULED,False,2026-12-11T00:00:43Z
 401918853,ncaaw,2026-12-12T17:00Z,South Carolina Gamecocks,Wofford Terriers,0,0,STATUS_SCHEDULED,False,2026-12-11T00:00:43Z
