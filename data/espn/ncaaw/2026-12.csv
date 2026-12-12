@@ -579,6 +579,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401913064,ncaaw,2026-12-13T21:00Z,Arizona Wildcats,Northern Arizona Lumberjacks,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401917753,ncaaw,2026-12-13T21:00Z,Boise State Broncos,Santa Clara Broncos,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401918263,ncaaw,2026-12-13T21:00Z,California Golden Bears,Stanford Cardinal,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
+401918439,ncaaw,2026-12-13T21:00Z,Texas Southern Tigers,Tarleton State Texans,0,0,STATUS_SCHEDULED,False,2026-12-12T16:30:48Z
 401918777,ncaaw,2026-12-13T21:00Z,Troy Trojans,Oral Roberts Golden Eagles,0,0,STATUS_SCHEDULED,True,2026-12-12T00:00:46Z
 401918907,ncaaw,2026-12-13T21:00Z,Oregon State Beavers,Oregon Ducks,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401920494,ncaaw,2026-12-13T21:00Z,UNLV Lady Rebels,UC Santa Barbara Gauchos,0,0,STATUS_SCHEDULED,True,2026-12-12T00:00:46Z
@@ -596,5 +597,4 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918261,ncaaw,2026-12-13T23:00Z,North Carolina Tar Heels,NC State Wolfpack,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401919707,ncaaw,2026-12-13T23:00Z,Butler Bulldogs,Indiana State Sycamores,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401916090,ncaaw,2026-12-13T23:30Z,Arizona State Sun Devils,Colorado State Rams,0,0,STATUS_SCHEDULED,True,2026-12-12T00:00:46Z
-401918439,ncaaw,2026-12-14T00:00Z,Texas Southern Tigers,Tarleton State Texans,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401928068,ncaaw,2026-12-14T00:00Z,Hawai'i Rainbow Wahine,Chaminade Silverswords,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
