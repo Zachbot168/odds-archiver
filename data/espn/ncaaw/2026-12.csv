@@ -462,9 +462,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401919945,ncaaw,2026-12-12T00:00Z,Cleveland State Vikings,Mercyhurst Lakers,44,62,STATUS_FINAL,False,2026-12-12T02:00:41Z
 401921855,ncaaw,2026-12-12T00:00Z,Maryland Terrapins,Michigan Wolverines,51,93,STATUS_FINAL,False,2026-12-12T02:00:41Z
 401929112,ncaaw,2026-12-12T00:00Z,Robert Morris Colonials,Shippensburg Raiders,73,17,STATUS_FINAL,False,2026-12-12T02:00:41Z
-401921601,ncaaw,2026-12-12T01:30Z,Boise State Broncos,Sacramento State Hornets,28,45,STATUS_IN_PROGRESS,False,2026-12-12T02:30:35Z
-401917748,ncaaw,2026-12-12T02:00Z,Pacific Tigers,San Diego State Aztecs,21,23,STATUS_IN_PROGRESS,False,2026-12-12T02:30:35Z
-401927519,ncaaw,2026-12-12T02:30Z,Fresno State Bulldogs,Southern Miss Lady Eagles,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
+401921601,ncaaw,2026-12-12T01:30Z,Boise State Broncos,Sacramento State Hornets,50,53,STATUS_IN_PROGRESS,False,2026-12-12T03:00:37Z
+401917748,ncaaw,2026-12-12T02:00Z,Pacific Tigers,San Diego State Aztecs,35,35,STATUS_IN_PROGRESS,False,2026-12-12T03:00:37Z
+401927519,ncaaw,2026-12-12T02:30Z,Fresno State Bulldogs,Southern Miss Lady Eagles,15,21,STATUS_IN_PROGRESS,False,2026-12-12T03:00:37Z
 401918900,ncaaw,2026-12-12T03:00Z,UCLA Bruins,Cal State Bakersfield Roadrunners,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401907096,ncaaw,2026-12-12T17:00Z,Oklahoma Sooners,Oklahoma State Cowgirls,0,0,STATUS_SCHEDULED,True,2026-12-11T00:00:43Z
 401916103,ncaaw,2026-12-12T17:00Z,Boston University Terriers,Marist Red Foxes,0,0,STATUS_SCHEDULED,False,2026-12-11T00:00:43Z
