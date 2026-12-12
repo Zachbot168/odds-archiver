@@ -1,17 +1,17 @@
 # Hockey value paper trading (SHL, Liiga)
 
-Updated 2026-12-12T08:30:49Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
+Updated 2026-12-12T09:01:04Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
 
 Bet when a venue beats Pinnacle's no-vig price by 2% or more at the 6 h, 2 h or 30 min check. CLV is against the latest Pinnacle price we saw before start; ROI uses Kalshi settlements.
 
 | Group | Bets | Mean edge | CLV graded | Mean CLV | CLV t | Settled | ROI | ROI t |
 |---|---|---|---|---|---|---|---|---|
-| **Primary: DraftKings + BetRivers** | 7 | +3.1% | 2 | -4.5% | -5.8 | 7 | +2.4% | 0.1 |
-| All venues | 8 | +3.0% | 2 | -4.5% | -5.8 | 8 | +13.5% | 0.4 |
-| betrivers | 1 | +3.2% | 0 | - | - | 1 | -100.0% | - |
-| draftkings | 6 | +3.0% | 2 | -4.5% | -5.8 | 6 | +19.5% | 0.5 |
+| **Primary: DraftKings + BetRivers** | 10 | +3.2% | 2 | -4.5% | -5.8 | 7 | +2.4% | 0.1 |
+| All venues | 11 | +3.1% | 2 | -4.5% | -5.8 | 8 | +13.5% | 0.4 |
+| betrivers | 2 | +3.7% | 0 | - | - | 1 | -100.0% | - |
+| draftkings | 8 | +3.0% | 2 | -4.5% | -5.8 | 6 | +19.5% | 0.5 |
 | espnbet | 1 | +2.7% | 0 | - | - | 1 | +91.0% | - |
-| first trigger at 6 h | 1 | +2.5% | 1 | -3.7% | - | 1 | +46.0% | - |
+| first trigger at 6 h | 4 | +3.2% | 1 | -3.7% | - | 1 | +46.0% | - |
 | first trigger at 2 h | 1 | +2.5% | 1 | -5.2% | - | 1 | +120.0% | - |
 | first trigger at 0.5 h | 6 | +3.2% | 0 | - | - | 6 | -9.7% | -0.2 |
 
@@ -21,6 +21,9 @@ Recent bets:
 
 | Placed | Game | Venue | Team | Price | Edge | Check |
 |---|---|---|---|---|---|---|
+| 2026-12-12T09:01 | HPK v JYP | draftkings | HPK | 2.2 | +3.1% | 6 h |
+| 2026-12-12T09:01 | KooKoo v Ilves | betrivers | KooKoo | 3.9 | +4.2% | 6 h |
+| 2026-12-12T09:01 | Kiekko-Espoo v Lukko | draftkings | Kiekko-Espoo | 2.14 | +3.1% | 6 h |
 | 2026-12-11T16:01 | Sport v Jukurit | espnbet | Jukurit | 1.91 | +2.7% | 0.5 h |
 | 2026-12-11T16:01 | SaiPa v KalPa | draftkings | SaiPa | 1.49 | +2.5% | 0.5 h |
 | 2026-12-09T10:30 | Ässät v KooKoo | draftkings | Ässät | 1.46 | +2.5% | 6 h |
