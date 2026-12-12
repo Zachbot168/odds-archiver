@@ -466,10 +466,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917748,ncaaw,2026-12-12T02:00Z,Pacific Tigers,San Diego State Aztecs,49,60,STATUS_FINAL,False,2026-12-12T04:01:03Z
 401927519,ncaaw,2026-12-12T02:30Z,Fresno State Bulldogs,Southern Miss Lady Eagles,66,63,STATUS_FINAL,False,2026-12-12T05:00:41Z
 401918900,ncaaw,2026-12-12T03:00Z,UCLA Bruins,Cal State Bakersfield Roadrunners,85,40,STATUS_FINAL,False,2026-12-12T05:00:41Z
-401907096,ncaaw,2026-12-12T17:00Z,Oklahoma Sooners,Oklahoma State Cowgirls,27,33,STATUS_IN_PROGRESS,True,2026-12-12T17:30:46Z
-401916103,ncaaw,2026-12-12T17:00Z,Boston University Terriers,Marist Red Foxes,14,26,STATUS_IN_PROGRESS,False,2026-12-12T17:30:46Z
-401918853,ncaaw,2026-12-12T17:00Z,South Carolina Gamecocks,Wofford Terriers,38,14,STATUS_IN_PROGRESS,False,2026-12-12T17:30:46Z
-401921438,ncaaw,2026-12-12T17:00Z,Nebraska Cornhuskers,Texas A&M Aggies,29,12,STATUS_IN_PROGRESS,False,2026-12-12T17:30:46Z
+401907096,ncaaw,2026-12-12T17:00Z,Oklahoma Sooners,Oklahoma State Cowgirls,40,47,STATUS_HALFTIME,True,2026-12-12T18:00:42Z
+401916103,ncaaw,2026-12-12T17:00Z,Boston University Terriers,Marist Red Foxes,27,42,STATUS_IN_PROGRESS,False,2026-12-12T18:00:42Z
+401918853,ncaaw,2026-12-12T17:00Z,South Carolina Gamecocks,Wofford Terriers,61,22,STATUS_HALFTIME,False,2026-12-12T18:00:42Z
+401921438,ncaaw,2026-12-12T17:00Z,Nebraska Cornhuskers,Texas A&M Aggies,50,21,STATUS_HALFTIME,False,2026-12-12T18:00:42Z
 401913043,ncaaw,2026-12-12T18:00Z,Providence Friars,UMass Lowell River Hawks,0,0,STATUS_SCHEDULED,False,2026-12-11T00:00:43Z
 401917192,ncaaw,2026-12-12T18:00Z,Northeastern Huskies,Yale Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-11T00:00:43Z
 401918692,ncaaw,2026-12-12T18:00Z,Georgia Southern Eagles,Florida International Panthers,0,0,STATUS_SCHEDULED,False,2026-12-11T00:00:43Z
