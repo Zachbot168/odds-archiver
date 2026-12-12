@@ -456,12 +456,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918559,ncaaw,2026-12-11T18:00Z,Northwestern State Lady Demons,Jackson State Lady Tigers,69,50,STATUS_FINAL,False,2026-12-11T20:30:38Z
 401923420,ncaaw,2026-12-11T18:00Z,Mississippi Valley State Devilettes,South Carolina State Lady Bulldogs,65,69,STATUS_FINAL,False,2026-12-11T20:30:38Z
 401911773,ncaaw,2026-12-11T23:00Z,St. Bonaventure Bonnies,Howard Bison,55,50,STATUS_FINAL,False,2026-12-12T01:00:47Z
-401919429,ncaaw,2026-12-11T23:00Z,Coppin State Eagles,Monmouth Hawks,63,63,STATUS_END_PERIOD,False,2026-12-12T01:00:47Z
+401919429,ncaaw,2026-12-11T23:00Z,Coppin State Eagles,Monmouth Hawks,70,75,STATUS_FINAL,False,2026-12-12T01:30:37Z
 401919955,ncaaw,2026-12-11T23:00Z,Stonehill Skyhawks,Framingham State Rams,87,49,STATUS_FINAL,False,2026-12-12T01:00:47Z
-401918589,ncaaw,2026-12-12T00:00Z,Bethune-Cookman Wildcats,LSU New Orleans Privateers,31,20,STATUS_HALFTIME,False,2026-12-12T01:00:47Z
-401919945,ncaaw,2026-12-12T00:00Z,Cleveland State Vikings,Mercyhurst Lakers,21,44,STATUS_IN_PROGRESS,False,2026-12-12T01:00:47Z
-401921855,ncaaw,2026-12-12T00:00Z,Maryland Terrapins,Michigan Wolverines,28,46,STATUS_HALFTIME,False,2026-12-12T01:00:47Z
-401929112,ncaaw,2026-12-12T00:00Z,Robert Morris Colonials,Shippensburg Raiders,30,6,STATUS_IN_PROGRESS,False,2026-12-12T01:00:47Z
+401918589,ncaaw,2026-12-12T00:00Z,Bethune-Cookman Wildcats,LSU New Orleans Privateers,54,35,STATUS_IN_PROGRESS,False,2026-12-12T01:30:37Z
+401919945,ncaaw,2026-12-12T00:00Z,Cleveland State Vikings,Mercyhurst Lakers,38,54,STATUS_IN_PROGRESS,False,2026-12-12T01:30:37Z
+401921855,ncaaw,2026-12-12T00:00Z,Maryland Terrapins,Michigan Wolverines,39,69,STATUS_IN_PROGRESS,False,2026-12-12T01:30:37Z
+401929112,ncaaw,2026-12-12T00:00Z,Robert Morris Colonials,Shippensburg Raiders,52,11,STATUS_IN_PROGRESS,False,2026-12-12T01:30:37Z
 401921601,ncaaw,2026-12-12T01:30Z,Boise State Broncos,Sacramento State Hornets,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401917748,ncaaw,2026-12-12T02:00Z,Pacific Tigers,San Diego State Aztecs,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
 401927519,ncaaw,2026-12-12T02:30Z,Fresno State Bulldogs,Southern Miss Lady Eagles,0,0,STATUS_SCHEDULED,False,2026-12-10T00:00:50Z
