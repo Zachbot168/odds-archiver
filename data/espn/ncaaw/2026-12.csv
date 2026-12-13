@@ -516,11 +516,11 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401907171,ncaaw,2026-12-12T23:05Z,Villanova Wildcats,West Virginia Mountaineers,61,81,STATUS_FINAL,False,2026-12-13T01:00:37Z
 401903563,ncaaw,2026-12-12T23:30Z,Washington State Cougars,Arizona State Sun Devils,57,73,STATUS_FINAL,True,2026-12-13T02:00:50Z
 401916159,ncaaw,2026-12-13T00:00Z,BYU Cougars,California Baptist Lancers,96,53,STATUS_FINAL,False,2026-12-13T02:00:50Z
-401916170,ncaaw,2026-12-13T17:00Z,Maryland Terrapins,Mount St. Mary's Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
-401919918,ncaaw,2026-12-13T17:00Z,Le Moyne Dolphins,Kentucky Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
-401921457,ncaaw,2026-12-13T17:00Z,Purdue Boilermakers,Eastern Illinois Panthers,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
-401923186,ncaaw,2026-12-13T17:00Z,Notre Dame Fighting Irish,Bowling Green Falcons,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
-401926004,ncaaw,2026-12-13T17:00Z,Vermont Catamounts,Drexel Dragons,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
+401916170,ncaaw,2026-12-13T17:00Z,Maryland Terrapins,Mount St. Mary's Mountaineers,38,0,STATUS_IN_PROGRESS,False,2026-12-13T17:30:48Z
+401919918,ncaaw,2026-12-13T17:00Z,Le Moyne Dolphins,Kentucky Wildcats,9,28,STATUS_IN_PROGRESS,False,2026-12-13T17:30:48Z
+401921457,ncaaw,2026-12-13T17:00Z,Purdue Boilermakers,Eastern Illinois Panthers,21,19,STATUS_IN_PROGRESS,False,2026-12-13T17:30:48Z
+401923186,ncaaw,2026-12-13T17:00Z,Notre Dame Fighting Irish,Bowling Green Falcons,34,23,STATUS_IN_PROGRESS,False,2026-12-13T17:30:48Z
+401926004,ncaaw,2026-12-13T17:00Z,Vermont Catamounts,Drexel Dragons,18,15,STATUS_IN_PROGRESS,False,2026-12-13T17:30:48Z
 401911513,ncaaw,2026-12-13T18:00Z,Davidson Wildcats,Radford Highlanders,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401912974,ncaaw,2026-12-13T18:00Z,Houston Cougars,LSU Tigers,0,0,STATUS_SCHEDULED,True,2026-12-12T00:00:46Z
 401913032,ncaaw,2026-12-13T18:00Z,Columbia Lions,Seton Hall Pirates,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
