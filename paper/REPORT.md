@@ -1,20 +1,20 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-13 17:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-13 19:00 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
 | Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R24-K@v1 | 108 | 95 | $9,278 | $53 | +0.6% | -2.99% | -2.94 | 38% | -2.99% | 28% of 94 | interim |
-| GAP24-K@v1 | 58 | 50 | $5,000 | $-200 | -4.0% | -4.48% | -3.54 | 32% | -4.48% | 22% of 49 | interim |
+| R24-K@v1 | 108 | 96 | $9,378 | $132 | +1.4% | -2.99% | -2.94 | 38% | -2.99% | 28% of 94 | interim |
+| GAP24-K@v1 | 58 | 51 | $5,100 | $-121 | -2.4% | -4.48% | -3.54 | 32% | -4.48% | 22% of 49 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 93 | 85 | $7,976 | $349 | +4.4% | -3.22% | -2.94 | 38% | -3.22% | 26% of 81 | interim |
-| LG24-K@v2 | 40 | 35 | $3,500 | $300 | +8.6% | -2.27% | -1.42 | 49% | -2.27% | 21% of 34 | interim |
+| R24-K@v2 | 93 | 86 | $8,076 | $428 | +5.3% | -3.22% | -2.94 | 38% | -3.22% | 26% of 81 | interim |
+| LG24-K@v2 | 40 | 36 | $3,600 | $380 | +10.5% | -2.27% | -1.42 | 49% | -2.27% | 21% of 34 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
-| LG12-K@v2 | 43 | 40 | $4,000 | $-28 | -0.7% | -2.05% | -1.55 | 50% | -2.05% | 22% of 37 | interim |
+| LG12-K@v2 | 43 | 41 | $4,100 | $51 | +1.2% | -2.05% | -1.55 | 50% | -2.05% | 22% of 37 | interim |
 
 ## Kalshi rules with the stake capped at the size shown at the ask (live decisions only)
 
