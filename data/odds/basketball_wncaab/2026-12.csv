@@ -1771,3 +1771,33 @@ basketball_wncaab,fa0b8266ac723ae485431a28d3ca5e44,2026-12-13T20:00:00Z,TCU Horn
 basketball_wncaab,fa0b8266ac723ae485431a28d3ca5e44,2026-12-13T20:00:00Z,TCU Horned Frogs,Penn State Nittany Lions,kalshi,h2h,TCU Horned Frogs,,1.0,2026-12-13T19:31:00Z,2026-12-13T19:31:03Z,close
 basketball_wncaab,0b843d3b088e78d80ce710cb7c09ac43,2026-12-13T20:00:00Z,Texas Longhorns,UT Rio Grande Valley Vaqueros,kalshi,h2h,Texas Longhorns,,1.0,2026-12-13T19:31:00Z,2026-12-13T19:31:03Z,close
 basketball_wncaab,0b843d3b088e78d80ce710cb7c09ac43,2026-12-13T20:00:00Z,Texas Longhorns,UT Rio Grande Valley Vaqueros,kalshi,h2h,UT Rio Grande Valley Vaqueros,,100.0,2026-12-13T19:31:00Z,2026-12-13T19:31:03Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,draftkings,h2h,California Golden Bears,,1.07,2026-12-13T20:30:45Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,draftkings,h2h,Stanford Cardinal,,9.0,2026-12-13T20:30:45Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,kalshi,h2h,California Golden Bears,,1.1,2026-12-13T20:30:44Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,kalshi,h2h,Stanford Cardinal,,11.11,2026-12-13T20:30:44Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,novig,h2h,California Golden Bears,,1.09,2026-12-13T20:30:54Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,novig,h2h,Stanford Cardinal,,10.0,2026-12-13T20:30:54Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,betmgm,h2h,California Golden Bears,,1.07,2026-12-13T20:30:45Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,betmgm,h2h,Stanford Cardinal,,9.0,2026-12-13T20:30:45Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,betrivers,h2h,California Golden Bears,,1.04,2026-12-13T20:30:22Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,betrivers,h2h,Stanford Cardinal,,8.5,2026-12-13T20:30:22Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,fanduel,h2h,California Golden Bears,,1.08,2026-12-13T20:30:21Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,fanduel,h2h,Stanford Cardinal,,7.8,2026-12-13T20:30:21Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,espnbet,h2h,California Golden Bears,,1.07,2026-12-13T20:30:21Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,espnbet,h2h,Stanford Cardinal,,8.0,2026-12-13T20:30:21Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,hardrockbet,h2h,California Golden Bears,,1.06,2026-12-13T20:30:04Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,hardrockbet,h2h,Stanford Cardinal,,8.5,2026-12-13T20:30:04Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,draftkings,h2h,Oregon Ducks,,1.22,2026-12-13T20:30:45Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,draftkings,h2h,Oregon St Beavers,,4.5,2026-12-13T20:30:45Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,kalshi,h2h,Oregon Ducks,,1.22,2026-12-13T20:30:44Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,kalshi,h2h,Oregon St Beavers,,5.26,2026-12-13T20:30:44Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,novig,h2h,Oregon Ducks,,1.2,2026-12-13T20:30:54Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,novig,h2h,Oregon St Beavers,,5.13,2026-12-13T20:30:54Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,betmgm,h2h,Oregon Ducks,,1.21,2026-12-13T20:30:45Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,betmgm,h2h,Oregon St Beavers,,4.6,2026-12-13T20:30:45Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,betrivers,h2h,Oregon Ducks,,1.16,2026-12-13T20:30:22Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,betrivers,h2h,Oregon St Beavers,,4.75,2026-12-13T20:30:22Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,espnbet,h2h,Oregon Ducks,,1.18,2026-12-13T20:30:21Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,espnbet,h2h,Oregon St Beavers,,4.6,2026-12-13T20:30:21Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,hardrockbet,h2h,Oregon Ducks,,1.18,2026-12-13T20:30:04Z,2026-12-13T20:30:55Z,close
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,hardrockbet,h2h,Oregon St Beavers,,4.75,2026-12-13T20:30:04Z,2026-12-13T20:30:55Z,close
