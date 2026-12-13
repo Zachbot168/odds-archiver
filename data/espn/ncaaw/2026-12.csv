@@ -514,8 +514,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917751,ncaaw,2026-12-12T23:00Z,Colorado Buffaloes,San Francisco Dons,79,73,STATUS_FINAL,False,2026-12-13T01:30:34Z
 401927100,ncaaw,2026-12-12T23:00Z,South Carolina Upstate Spartans,Western Carolina Catamounts,73,74,STATUS_FINAL,False,2026-12-13T01:00:37Z
 401907171,ncaaw,2026-12-12T23:05Z,Villanova Wildcats,West Virginia Mountaineers,61,81,STATUS_FINAL,False,2026-12-13T01:00:37Z
-401903563,ncaaw,2026-12-12T23:30Z,Washington State Cougars,Arizona State Sun Devils,50,68,STATUS_IN_PROGRESS,True,2026-12-13T01:30:34Z
-401916159,ncaaw,2026-12-13T00:00Z,BYU Cougars,California Baptist Lancers,74,50,STATUS_END_PERIOD,False,2026-12-13T01:30:34Z
+401903563,ncaaw,2026-12-12T23:30Z,Washington State Cougars,Arizona State Sun Devils,57,73,STATUS_FINAL,True,2026-12-13T02:00:50Z
+401916159,ncaaw,2026-12-13T00:00Z,BYU Cougars,California Baptist Lancers,96,53,STATUS_FINAL,False,2026-12-13T02:00:50Z
 401916170,ncaaw,2026-12-13T17:00Z,Maryland Terrapins,Mount St. Mary's Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401919918,ncaaw,2026-12-13T17:00Z,Le Moyne Dolphins,Kentucky Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
 401921457,ncaaw,2026-12-13T17:00Z,Purdue Boilermakers,Eastern Illinois Panthers,0,0,STATUS_SCHEDULED,False,2026-12-12T00:00:46Z
