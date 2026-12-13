@@ -1649,3 +1649,71 @@ basketball_wncaab,5953b521aba6c07826767607a8794fd7,2026-12-12T23:30:00Z,Arizona 
 basketball_wncaab,5953b521aba6c07826767607a8794fd7,2026-12-12T23:30:00Z,Arizona St Sun Devils,Washington St Cougars,novig,h2h,Washington St Cougars,,18.18,2026-12-12T23:00:26Z,2026-12-12T23:00:54Z,close
 basketball_wncaab,5953b521aba6c07826767607a8794fd7,2026-12-12T23:30:00Z,Arizona St Sun Devils,Washington St Cougars,fanduel,h2h,Arizona St Sun Devils,,1.05,2026-12-12T23:00:51Z,2026-12-12T23:00:54Z,close
 basketball_wncaab,5953b521aba6c07826767607a8794fd7,2026-12-12T23:30:00Z,Arizona St Sun Devils,Washington St Cougars,fanduel,h2h,Washington St Cougars,,10.2,2026-12-12T23:00:51Z,2026-12-12T23:00:54Z,close
+basketball_wncaab,67c083d25486bd78e105c51a682563f6,2026-12-13T17:00:00Z,Notre Dame Fighting Irish,Bowling Green Falcons,kalshi,h2h,Bowling Green Falcons,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,67c083d25486bd78e105c51a682563f6,2026-12-13T17:00:00Z,Notre Dame Fighting Irish,Bowling Green Falcons,kalshi,h2h,Notre Dame Fighting Irish,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,77fb4d9a0884ecba111b776b2d4001dc,2026-12-13T17:00:00Z,Le Moyne Dolphins,Kentucky Wildcats,kalshi,h2h,Kentucky Wildcats,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,77fb4d9a0884ecba111b776b2d4001dc,2026-12-13T17:00:00Z,Le Moyne Dolphins,Kentucky Wildcats,kalshi,h2h,Le Moyne Dolphins,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,77fb4d9a0884ecba111b776b2d4001dc,2026-12-13T17:00:00Z,Le Moyne Dolphins,Kentucky Wildcats,novig,h2h,Kentucky Wildcats,,1.0,2026-12-13T14:01:01Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,77fb4d9a0884ecba111b776b2d4001dc,2026-12-13T17:00:00Z,Le Moyne Dolphins,Kentucky Wildcats,novig,h2h,Le Moyne Dolphins,,58.82,2026-12-13T14:01:01Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,d14d12b3ae6087efd17e96e44cc26f1b,2026-12-13T17:00:00Z,Maryland Terrapins,Mt. St. Mary's Mountaineers,kalshi,h2h,Maryland Terrapins,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,d14d12b3ae6087efd17e96e44cc26f1b,2026-12-13T17:00:00Z,Maryland Terrapins,Mt. St. Mary's Mountaineers,kalshi,h2h,Mt. St. Mary's Mountaineers,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,eda84130368c7d4b08151e0007035d09,2026-12-13T18:00:00Z,Ohio State Buckeyes,Canisius Golden Griffins,kalshi,h2h,Canisius Golden Griffins,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,eda84130368c7d4b08151e0007035d09,2026-12-13T18:00:00Z,Ohio State Buckeyes,Canisius Golden Griffins,kalshi,h2h,Ohio State Buckeyes,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,f16282558f9fdc1e588ef53e55b6676c,2026-12-13T18:00:00Z,Houston Cougars,LSU Tigers,kalshi,h2h,Houston Cougars,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,f16282558f9fdc1e588ef53e55b6676c,2026-12-13T18:00:00Z,Houston Cougars,LSU Tigers,kalshi,h2h,LSU Tigers,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,f16282558f9fdc1e588ef53e55b6676c,2026-12-13T18:00:00Z,Houston Cougars,LSU Tigers,novig,h2h,Houston Cougars,,76.92,2026-12-13T14:01:01Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,f16282558f9fdc1e588ef53e55b6676c,2026-12-13T18:00:00Z,Houston Cougars,LSU Tigers,novig,h2h,LSU Tigers,,1.0,2026-12-13T14:01:01Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,10213b3621334fde3aec7bc993ff79a6,2026-12-13T18:00:00Z,Iowa Hawkeyes,Southern Jaguars,kalshi,h2h,Iowa Hawkeyes,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,10213b3621334fde3aec7bc993ff79a6,2026-12-13T18:00:00Z,Iowa Hawkeyes,Southern Jaguars,kalshi,h2h,Southern Jaguars,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2553fbdc23536ab9bd301d15c2a95b82,2026-12-13T19:00:00Z,Wake Forest Demon Deacons,Clemson Tigers,draftkings,h2h,Clemson Tigers,,1.25,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2553fbdc23536ab9bd301d15c2a95b82,2026-12-13T19:00:00Z,Wake Forest Demon Deacons,Clemson Tigers,draftkings,h2h,Wake Forest Demon Deacons,,4.1,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2553fbdc23536ab9bd301d15c2a95b82,2026-12-13T19:00:00Z,Wake Forest Demon Deacons,Clemson Tigers,novig,h2h,Clemson Tigers,,1.23,2026-12-13T14:01:01Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2553fbdc23536ab9bd301d15c2a95b82,2026-12-13T19:00:00Z,Wake Forest Demon Deacons,Clemson Tigers,novig,h2h,Wake Forest Demon Deacons,,4.65,2026-12-13T14:01:01Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2553fbdc23536ab9bd301d15c2a95b82,2026-12-13T19:00:00Z,Wake Forest Demon Deacons,Clemson Tigers,kalshi,h2h,Clemson Tigers,,1.25,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2553fbdc23536ab9bd301d15c2a95b82,2026-12-13T19:00:00Z,Wake Forest Demon Deacons,Clemson Tigers,kalshi,h2h,Wake Forest Demon Deacons,,4.76,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,draftkings,h2h,Louisville Cardinals,,1.09,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,draftkings,h2h,Miami Hurricanes,,8.0,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,kalshi,h2h,Louisville Cardinals,,1.11,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,kalshi,h2h,Miami Hurricanes,,9.09,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,novig,h2h,Louisville Cardinals,,1.1,2026-12-13T14:01:01Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,novig,h2h,Miami Hurricanes,,8.33,2026-12-13T14:01:01Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,betrivers,h2h,Louisville Cardinals,,1.05,2026-12-13T14:00:08Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,betrivers,h2h,Miami Hurricanes,,8.0,2026-12-13T14:00:08Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,hardrockbet,h2h,Louisville Cardinals,,1.07,2026-12-13T13:59:50Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,hardrockbet,h2h,Miami Hurricanes,,8.0,2026-12-13T13:59:50Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,betmgm,h2h,Louisville Cardinals,,1.09,2026-12-13T13:59:51Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,38689b43e4822f2c29b3a1617506d684,2026-12-13T19:00:00Z,Louisville Cardinals,Miami Hurricanes,betmgm,h2h,Miami Hurricanes,,7.75,2026-12-13T13:59:51Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,f6a7d7999f21a1a6b2ed226babd0c240,2026-12-13T20:00:00Z,Illinois Fighting Illini,Evansville Purple Aces,kalshi,h2h,Evansville Purple Aces,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,f6a7d7999f21a1a6b2ed226babd0c240,2026-12-13T20:00:00Z,Illinois Fighting Illini,Evansville Purple Aces,kalshi,h2h,Illinois Fighting Illini,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,fa0b8266ac723ae485431a28d3ca5e44,2026-12-13T20:00:00Z,TCU Horned Frogs,Penn State Nittany Lions,kalshi,h2h,Penn State Nittany Lions,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,fa0b8266ac723ae485431a28d3ca5e44,2026-12-13T20:00:00Z,TCU Horned Frogs,Penn State Nittany Lions,kalshi,h2h,TCU Horned Frogs,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,0b843d3b088e78d80ce710cb7c09ac43,2026-12-13T20:00:00Z,Texas Longhorns,UT Rio Grande Valley Vaqueros,kalshi,h2h,Texas Longhorns,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,0b843d3b088e78d80ce710cb7c09ac43,2026-12-13T20:00:00Z,Texas Longhorns,UT Rio Grande Valley Vaqueros,kalshi,h2h,UT Rio Grande Valley Vaqueros,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,draftkings,h2h,California Golden Bears,,1.11,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,draftkings,h2h,Stanford Cardinal,,7.25,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,kalshi,h2h,California Golden Bears,,1.09,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,kalshi,h2h,Stanford Cardinal,,10.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,novig,h2h,California Golden Bears,,1.08,2026-12-13T14:01:02Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,a3c237371c0abed91763510c996102b5,2026-12-13T21:00:00Z,California Golden Bears,Stanford Cardinal,novig,h2h,Stanford Cardinal,,9.09,2026-12-13T14:01:02Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,draftkings,h2h,Oregon Ducks,,1.22,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,draftkings,h2h,Oregon St Beavers,,4.5,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,kalshi,h2h,Oregon Ducks,,1.22,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,kalshi,h2h,Oregon St Beavers,,5.26,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,novig,h2h,Oregon Ducks,,1.22,2026-12-13T14:01:02Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,75fbf4aa215de1159ee0e2fe5aa5d0b7,2026-12-13T21:00:00Z,Oregon St Beavers,Oregon Ducks,novig,h2h,Oregon St Beavers,,4.88,2026-12-13T14:01:02Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,6529d151fb1b8a129d7e7d3767a9ccaf,2026-12-13T22:00:00Z,Virginia Tech Hokies,Campbell Fighting Camels,kalshi,h2h,Campbell Fighting Camels,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,6529d151fb1b8a129d7e7d3767a9ccaf,2026-12-13T22:00:00Z,Virginia Tech Hokies,Campbell Fighting Camels,kalshi,h2h,Virginia Tech Hokies,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,8ec9562ba183bc192fc566f2956adc7e,2026-12-13T22:00:00Z,USC Trojans,Youngstown St Penguins,kalshi,h2h,USC Trojans,,1.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,8ec9562ba183bc192fc566f2956adc7e,2026-12-13T22:00:00Z,USC Trojans,Youngstown St Penguins,kalshi,h2h,Youngstown St Penguins,,100.0,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2add5c973fd3552d1a81e3886d3a8985,2026-12-13T23:00:00Z,North Carolina Tar Heels,NC State Wolfpack,draftkings,h2h,NC State Wolfpack,,2.1,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2add5c973fd3552d1a81e3886d3a8985,2026-12-13T23:00:00Z,North Carolina Tar Heels,NC State Wolfpack,draftkings,h2h,North Carolina Tar Heels,,1.77,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2add5c973fd3552d1a81e3886d3a8985,2026-12-13T23:00:00Z,North Carolina Tar Heels,NC State Wolfpack,kalshi,h2h,NC State Wolfpack,,2.13,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2add5c973fd3552d1a81e3886d3a8985,2026-12-13T23:00:00Z,North Carolina Tar Heels,NC State Wolfpack,kalshi,h2h,North Carolina Tar Heels,,1.85,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2add5c973fd3552d1a81e3886d3a8985,2026-12-13T23:00:00Z,North Carolina Tar Heels,NC State Wolfpack,novig,h2h,NC State Wolfpack,,2.04,2026-12-13T14:01:02Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,2add5c973fd3552d1a81e3886d3a8985,2026-12-13T23:00:00Z,North Carolina Tar Heels,NC State Wolfpack,novig,h2h,North Carolina Tar Heels,,1.77,2026-12-13T14:01:02Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,940ecd3e1f3d104300bbabbea83c5610,2026-12-13T23:00:00Z,Virginia Cavaliers,Navy Midshipmen,draftkings,h2h,Navy Midshipmen,,19.0,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,940ecd3e1f3d104300bbabbea83c5610,2026-12-13T23:00:00Z,Virginia Cavaliers,Navy Midshipmen,draftkings,h2h,Virginia Cavaliers,,1.02,2026-12-13T14:00:36Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,940ecd3e1f3d104300bbabbea83c5610,2026-12-13T23:00:00Z,Virginia Cavaliers,Navy Midshipmen,kalshi,h2h,Navy Midshipmen,,16.67,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,940ecd3e1f3d104300bbabbea83c5610,2026-12-13T23:00:00Z,Virginia Cavaliers,Navy Midshipmen,kalshi,h2h,Virginia Cavaliers,,1.04,2026-12-13T14:00:55Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,940ecd3e1f3d104300bbabbea83c5610,2026-12-13T23:00:00Z,Virginia Cavaliers,Navy Midshipmen,novig,h2h,Navy Midshipmen,,14.29,2026-12-13T14:01:02Z,2026-12-13T14:01:04Z,early
+basketball_wncaab,940ecd3e1f3d104300bbabbea83c5610,2026-12-13T23:00:00Z,Virginia Cavaliers,Navy Midshipmen,novig,h2h,Virginia Cavaliers,,1.04,2026-12-13T14:01:02Z,2026-12-13T14:01:04Z,early
