@@ -1109,3 +1109,11 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-12T15:30:49Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,0.5,draftkings,A,2.05,2.05,2026-12-12T15:28:40Z,archiver
 2026-12-12T15:30:49Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,0.5,betrivers,H,1.74,1.74,2026-12-12T15:30:06Z,archiver
 2026-12-12T15:30:49Z,icehockey_liiga,6ac3024a5314c92f52a8ff0871e3f161,2026-12-12T16:00:00Z,Kärpät,HIFK,0.5,betrivers,A,2.1,2.1,2026-12-12T15:30:06Z,archiver
+2026-12-14T10:30:57Z,icehockey_liiga,1ba93c0497ed5ebd4300fb0438b05214,2026-12-14T16:30:00Z,Kiekko-Espoo,Jukurit,6,pinnacle,H,1.72,1.72,2026-12-14T10:30:54Z,own
+2026-12-14T10:30:57Z,icehockey_liiga,1ba93c0497ed5ebd4300fb0438b05214,2026-12-14T16:30:00Z,Kiekko-Espoo,Jukurit,6,pinnacle,A,2.12,2.12,2026-12-14T10:30:54Z,own
+2026-12-14T10:30:57Z,icehockey_liiga,1ba93c0497ed5ebd4300fb0438b05214,2026-12-14T16:30:00Z,Kiekko-Espoo,Jukurit,6,espnbet,H,1.71,1.71,2026-12-14T10:30:28Z,own
+2026-12-14T10:30:57Z,icehockey_liiga,1ba93c0497ed5ebd4300fb0438b05214,2026-12-14T16:30:00Z,Kiekko-Espoo,Jukurit,6,espnbet,A,2.15,2.15,2026-12-14T10:30:28Z,own
+2026-12-14T10:30:57Z,icehockey_liiga,1ba93c0497ed5ebd4300fb0438b05214,2026-12-14T16:30:00Z,Kiekko-Espoo,Jukurit,6,betrivers,H,1.7,1.7,2026-12-14T10:30:26Z,own
+2026-12-14T10:30:57Z,icehockey_liiga,1ba93c0497ed5ebd4300fb0438b05214,2026-12-14T16:30:00Z,Kiekko-Espoo,Jukurit,6,betrivers,A,2.16,2.16,2026-12-14T10:30:26Z,own
+2026-12-14T10:30:57Z,icehockey_liiga,1ba93c0497ed5ebd4300fb0438b05214,2026-12-14T16:30:00Z,Kiekko-Espoo,Jukurit,6,draftkings,H,1.74,1.74,2026-12-14T10:30:24Z,own
+2026-12-14T10:30:57Z,icehockey_liiga,1ba93c0497ed5ebd4300fb0438b05214,2026-12-14T16:30:00Z,Kiekko-Espoo,Jukurit,6,draftkings,A,2.14,2.14,2026-12-14T10:30:24Z,own
