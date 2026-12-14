@@ -596,8 +596,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401916011,ncaaw,2026-12-13T23:00Z,Virginia Cavaliers,Navy Midshipmen,74,64,STATUS_FINAL,False,2026-12-14T01:00:52Z
 401918261,ncaaw,2026-12-13T23:00Z,North Carolina Tar Heels,NC State Wolfpack,68,49,STATUS_FINAL,False,2026-12-14T01:00:52Z
 401919707,ncaaw,2026-12-13T23:00Z,Butler Bulldogs,Indiana State Sycamores,78,61,STATUS_FINAL,False,2026-12-14T01:30:39Z
-401916090,ncaaw,2026-12-13T23:30Z,Colorado State Rams,Arizona State Sun Devils,53,67,STATUS_IN_PROGRESS,True,2026-12-14T01:30:39Z
-401928068,ncaaw,2026-12-14T00:00Z,Hawai'i Rainbow Wahine,Chaminade Silverswords,84,34,STATUS_IN_PROGRESS,False,2026-12-14T01:30:39Z
+401916090,ncaaw,2026-12-13T23:30Z,Colorado State Rams,Arizona State Sun Devils,57,69,STATUS_FINAL,True,2026-12-14T02:00:42Z
+401928068,ncaaw,2026-12-14T00:00Z,Hawai'i Rainbow Wahine,Chaminade Silverswords,101,50,STATUS_FINAL,False,2026-12-14T02:00:42Z
 401912984,ncaaw,2026-12-14T16:00Z,Georgia Lady Bulldogs,South Carolina State Lady Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-13T00:00:39Z
 401912999,ncaaw,2026-12-14T17:00Z,Alabama Crimson Tide,West Georgia Wolves,0,0,STATUS_SCHEDULED,False,2026-12-13T00:00:39Z
 401920012,ncaaw,2026-12-14T17:00Z,Southern Illinois Salukis,Ohio Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-13T00:00:39Z
