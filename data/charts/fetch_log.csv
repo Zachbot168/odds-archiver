@@ -181,3 +181,9 @@ fetched_at,source,saved
 2026-12-15T16:01:11Z,global_daily,
 2026-12-15T16:01:11Z,us_weekly,
 2026-12-15T16:01:11Z,global_weekly,
+2026-12-15T22:31:01Z,all-weeks-global,global_2026-12-13.tsv.gz
+2026-12-15T22:31:01Z,all-weeks-countries,countries_2026-12-13.tsv.gz
+2026-12-15T22:31:01Z,us_daily,
+2026-12-15T22:31:01Z,global_daily,
+2026-12-15T22:31:01Z,us_weekly,
+2026-12-15T22:31:01Z,global_weekly,
