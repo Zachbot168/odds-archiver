@@ -610,10 +610,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918615,ncaaw,2026-12-15T00:00Z,SE Louisiana Lady Lions,Alabama State Lady Hornets,60,64,STATUS_FINAL,False,2026-12-15T02:00:39Z
 401927940,ncaaw,2026-12-15T00:00Z,Hampton Lady Pirates,Saint Francis Red Wolves,112,16,STATUS_FINAL,False,2026-12-15T02:00:39Z
 401927953,ncaaw,2026-12-15T00:00Z,Lindenwood Lions,Missouri Baptist Spartans,72,45,STATUS_FINAL,False,2026-12-15T02:00:39Z
-401907097,ncaaw,2026-12-15T00:30Z,Oklahoma State Cowgirls,North Texas Mean Green,71,51,STATUS_IN_PROGRESS,False,2026-12-15T02:00:39Z
-401929799,ncaaw,2026-12-15T00:30Z,East Texas A&M Lions,UNT Dallas Trailblazers,63,37,STATUS_IN_PROGRESS,False,2026-12-15T02:00:39Z
-401918710,ncaaw,2026-12-15T01:00Z,Arkansas State Red Wolves,Mississippi Valley State Devilettes,63,28,STATUS_HALFTIME,False,2026-12-15T02:00:39Z
-401917738,ncaaw,2026-12-15T02:00Z,UC San Diego Tritons,Pacific Tigers,0,0,STATUS_SCHEDULED,False,2026-12-13T00:00:39Z
+401907097,ncaaw,2026-12-15T00:30Z,Oklahoma State Cowgirls,North Texas Mean Green,87,60,STATUS_FINAL,False,2026-12-15T02:30:50Z
+401929799,ncaaw,2026-12-15T00:30Z,East Texas A&M Lions,UNT Dallas Trailblazers,72,44,STATUS_FINAL,False,2026-12-15T02:30:50Z
+401918710,ncaaw,2026-12-15T01:00Z,Arkansas State Red Wolves,Mississippi Valley State Devilettes,100,45,STATUS_END_PERIOD,False,2026-12-15T02:30:50Z
+401917738,ncaaw,2026-12-15T02:00Z,UC San Diego Tritons,Pacific Tigers,25,23,STATUS_IN_PROGRESS,False,2026-12-15T02:30:50Z
 401921499,ncaaw,2026-12-15T02:30Z,Cal State Bakersfield Roadrunners,UTEP Miners,0,0,STATUS_SCHEDULED,False,2026-12-13T00:00:39Z
 401921622,ncaaw,2026-12-15T02:30Z,UC Irvine Anteaters,New Mexico State Aggies,0,0,STATUS_SCHEDULED,False,2026-12-13T00:00:39Z
 401915601,ncaaw,2026-12-15T16:00Z,Wright State Raiders,Canisius Golden Griffins,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
