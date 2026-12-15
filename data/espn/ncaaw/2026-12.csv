@@ -619,7 +619,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401915601,ncaaw,2026-12-15T16:00Z,Wright State Raiders,Canisius Golden Griffins,62,72,STATUS_FINAL,False,2026-12-15T18:30:39Z
 401915892,ncaaw,2026-12-15T16:00Z,Clemson Tigers,Western Carolina Catamounts,72,43,STATUS_FINAL,False,2026-12-15T18:00:44Z
 401927944,ncaaw,2026-12-15T16:30Z,Monmouth Hawks,Georgian Court Lions,82,39,STATUS_FINAL,False,2026-12-15T18:30:39Z
-401912975,ncaaw,2026-12-15T17:00Z,LSU Tigers,Stonehill Skyhawks,67,26,STATUS_IN_PROGRESS,False,2026-12-15T18:30:39Z
+401912975,ncaaw,2026-12-15T17:00Z,LSU Tigers,Stonehill Skyhawks,79,30,STATUS_FINAL,False,2026-12-15T19:00:43Z
 401916160,ncaaw,2026-12-15T21:00Z,BYU Cougars,Weber State Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
 401918693,ncaaw,2026-12-15T23:00Z,Georgia Southern Eagles,Charleston Cougars,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
 401923477,ncaaw,2026-12-15T23:00Z,Colorado Buffaloes,Utah Tech Trailblazers,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
