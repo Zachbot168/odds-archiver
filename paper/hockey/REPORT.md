@@ -1,18 +1,18 @@
 # Hockey value paper trading (SHL, Liiga)
 
-Updated 2026-12-15T14:01:08Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
+Updated 2026-12-15T14:30:53Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
 
 Bet when a venue beats Pinnacle's no-vig price by 2% or more at the 6 h, 2 h or 30 min check. CLV is against the latest Pinnacle price we saw before start; ROI uses Kalshi settlements.
 
 | Group | Bets | Mean edge | CLV graded | Mean CLV | CLV t | Settled | ROI | ROI t |
 |---|---|---|---|---|---|---|---|---|
-| **Primary: DraftKings + BetRivers** | 11 | +3.1% | 5 | +1.9% | 0.7 | 11 | -14.8% | -0.5 |
-| All venues | 13 | +3.0% | 6 | +2.0% | 0.9 | 13 | -13.2% | -0.5 |
-| betrivers | 2 | +3.7% | 1 | +4.8% | - | 2 | -100.0% | - |
+| **Primary: DraftKings + BetRivers** | 12 | +3.0% | 5 | +1.9% | 0.7 | 11 | -14.8% | -0.5 |
+| All venues | 14 | +3.0% | 6 | +2.0% | 0.9 | 13 | -13.2% | -0.5 |
+| betrivers | 3 | +3.3% | 1 | +4.8% | - | 2 | -100.0% | - |
 | draftkings | 9 | +2.9% | 4 | +1.1% | 0.3 | 9 | +4.1% | 0.1 |
 | espnbet | 2 | +2.8% | 1 | +2.9% | - | 2 | -4.5% | -0.0 |
 | first trigger at 6 h | 4 | +3.2% | 4 | +3.6% | 1.3 | 4 | -8.5% | -0.2 |
-| first trigger at 2 h | 2 | +2.7% | 2 | -1.2% | -0.3 | 2 | +10.0% | 0.1 |
+| first trigger at 2 h | 3 | +2.6% | 2 | -1.2% | -0.3 | 2 | +10.0% | 0.1 |
 | first trigger at 0.5 h | 7 | +3.0% | 0 | - | - | 7 | -22.6% | -0.6 |
 
 Verdict at 150 settled primary bets (now 11): pass needs mean CLV > 0 with t > 2 and ROI > 0, same as the backtest.
@@ -21,6 +21,7 @@ Recent bets:
 
 | Placed | Game | Venue | Team | Price | Edge | Check |
 |---|---|---|---|---|---|---|
+| 2026-12-15T14:30 | KooKoo v KalPa | betrivers | KooKoo | 2.3 | +2.5% | 2 h |
 | 2026-12-12T14:30 | KooKoo v Ilves | draftkings | KooKoo | 3.8 | +2.1% | 0.5 h |
 | 2026-12-12T13:01 | Kiekko-Espoo v Lukko | espnbet | Kiekko-Espoo | 2.0 | +2.9% | 2 h |
 | 2026-12-12T09:01 | HPK v JYP | draftkings | HPK | 2.2 | +3.1% | 6 h |
