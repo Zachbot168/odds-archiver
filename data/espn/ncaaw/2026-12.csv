@@ -613,9 +613,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401907097,ncaaw,2026-12-15T00:30Z,Oklahoma State Cowgirls,North Texas Mean Green,87,60,STATUS_FINAL,False,2026-12-15T02:30:50Z
 401929799,ncaaw,2026-12-15T00:30Z,East Texas A&M Lions,UNT Dallas Trailblazers,72,44,STATUS_FINAL,False,2026-12-15T02:30:50Z
 401918710,ncaaw,2026-12-15T01:00Z,Arkansas State Red Wolves,Mississippi Valley State Devilettes,121,63,STATUS_FINAL,False,2026-12-15T03:00:46Z
-401917738,ncaaw,2026-12-15T02:00Z,UC San Diego Tritons,Pacific Tigers,68,55,STATUS_IN_PROGRESS,False,2026-12-15T03:30:37Z
-401921499,ncaaw,2026-12-15T02:30Z,Cal State Bakersfield Roadrunners,UTEP Miners,27,31,STATUS_HALFTIME,False,2026-12-15T03:30:37Z
-401921622,ncaaw,2026-12-15T02:30Z,UC Irvine Anteaters,New Mexico State Aggies,25,30,STATUS_IN_PROGRESS,False,2026-12-15T03:30:37Z
+401917738,ncaaw,2026-12-15T02:00Z,UC San Diego Tritons,Pacific Tigers,83,67,STATUS_FINAL,False,2026-12-15T04:00:40Z
+401921499,ncaaw,2026-12-15T02:30Z,Cal State Bakersfield Roadrunners,UTEP Miners,43,44,STATUS_IN_PROGRESS,False,2026-12-15T04:00:40Z
+401921622,ncaaw,2026-12-15T02:30Z,UC Irvine Anteaters,New Mexico State Aggies,31,48,STATUS_IN_PROGRESS,False,2026-12-15T04:00:40Z
 401915601,ncaaw,2026-12-15T16:00Z,Wright State Raiders,Canisius Golden Griffins,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
 401915892,ncaaw,2026-12-15T16:00Z,Clemson Tigers,Western Carolina Catamounts,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
 401927944,ncaaw,2026-12-15T16:30Z,Monmouth Hawks,Georgian Court Lions,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
