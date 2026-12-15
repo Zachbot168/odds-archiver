@@ -616,10 +616,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917738,ncaaw,2026-12-15T02:00Z,UC San Diego Tritons,Pacific Tigers,83,67,STATUS_FINAL,False,2026-12-15T04:00:40Z
 401921499,ncaaw,2026-12-15T02:30Z,Cal State Bakersfield Roadrunners,UTEP Miners,55,58,STATUS_FINAL,False,2026-12-15T05:01:11Z
 401921622,ncaaw,2026-12-15T02:30Z,UC Irvine Anteaters,New Mexico State Aggies,53,60,STATUS_FINAL,False,2026-12-15T04:30:40Z
-401915601,ncaaw,2026-12-15T16:00Z,Wright State Raiders,Canisius Golden Griffins,25,26,STATUS_HALFTIME,False,2026-12-15T17:00:40Z
-401915892,ncaaw,2026-12-15T16:00Z,Clemson Tigers,Western Carolina Catamounts,29,26,STATUS_HALFTIME,False,2026-12-15T17:00:40Z
-401927944,ncaaw,2026-12-15T16:30Z,Monmouth Hawks,Georgian Court Lions,31,5,STATUS_END_PERIOD,False,2026-12-15T17:00:40Z
-401912975,ncaaw,2026-12-15T17:00Z,LSU Tigers,Stonehill Skyhawks,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
+401915601,ncaaw,2026-12-15T16:00Z,Wright State Raiders,Canisius Golden Griffins,41,47,STATUS_IN_PROGRESS,False,2026-12-15T17:30:41Z
+401915892,ncaaw,2026-12-15T16:00Z,Clemson Tigers,Western Carolina Catamounts,53,34,STATUS_END_PERIOD,False,2026-12-15T17:30:41Z
+401927944,ncaaw,2026-12-15T16:30Z,Monmouth Hawks,Georgian Court Lions,46,15,STATUS_HALFTIME,False,2026-12-15T17:30:41Z
+401912975,ncaaw,2026-12-15T17:00Z,LSU Tigers,Stonehill Skyhawks,29,10,STATUS_IN_PROGRESS,False,2026-12-15T17:30:41Z
 401916160,ncaaw,2026-12-15T21:00Z,BYU Cougars,Weber State Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
 401918693,ncaaw,2026-12-15T23:00Z,Georgia Southern Eagles,Charleston Cougars,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
 401923477,ncaaw,2026-12-15T23:00Z,Colorado Buffaloes,Utah Tech Trailblazers,0,0,STATUS_SCHEDULED,False,2026-12-14T00:00:49Z
