@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-15 11:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-15 12:54 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -14,7 +14,7 @@ Updated 2026-12-15 11:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 | LG24-K@v2 | 42 | 40 | $4,000 | $742 | +18.5% | -1.88% | -1.29 | 48% | -1.88% | 19% of 36 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
-| LG12-K@v2 | 46 | 44 | $4,400 | $49 | +1.1% | -1.93% | -1.58 | 48% | -1.93% | 22% of 40 | interim |
+| LG12-K@v2 | 47 | 44 | $4,400 | $49 | +1.1% | -1.93% | -1.58 | 48% | -1.93% | 24% of 41 | interim |
 
 ## Kalshi rules with the stake capped at the size shown at the ask (live decisions only)
 
@@ -41,7 +41,7 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 ## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)
 
 - v1 at 24h: 297 games, slope 0.08 (t 2.4), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 24h: 297 games, slope 0.25 (t 4.8), price moved toward the model in 55%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 24h: 297 games, slope 0.25 (t 4.9), price moved toward the model in 55%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 - v2 at 12h: 297 games, slope 0.14 (t 2.9), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
@@ -53,8 +53,8 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | v1 | 24h | live | ok | 256 |
 | v1 | 24h | live | stale_ratings | 2 |
 | v2 | 12h | history | ok | 27 |
-| v2 | 12h | live | no_valid_quote | 46 |
-| v2 | 12h | live | ok | 245 |
+| v2 | 12h | live | no_valid_quote | 47 |
+| v2 | 12h | live | ok | 246 |
 | v2 | 24h | history | ok | 38 |
 | v2 | 24h | live | no_valid_quote | 24 |
 | v2 | 24h | live | ok | 256 |
