@@ -648,14 +648,14 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918939,ncaaw,2026-12-16T02:00Z,Utah Utes,Montana Lady Griz,86,46,STATUS_FINAL,False,2026-12-16T04:00:47Z
 401917755,ncaaw,2026-12-16T03:00Z,Saint Mary's Gaels,San Francisco State Gators,82,43,STATUS_FINAL,False,2026-12-16T05:00:55Z
 401927004,ncaaw,2026-12-16T03:00Z,Portland State Vikings,Willamette Bearcats,83,44,STATUS_FINAL,False,2026-12-16T05:00:55Z
-401909678,ncaaw,2026-12-16T16:00Z,Charlotte 49ers,Winthrop Eagles,55,25,STATUS_IN_PROGRESS,False,2026-12-16T17:30:40Z
-401911499,ncaaw,2026-12-16T16:00Z,Gardner-Webb Runnin' Bulldogs,Tennessee Tech Golden Eagles,31,63,STATUS_IN_PROGRESS,False,2026-12-16T17:30:40Z
-401912071,ncaaw,2026-12-16T16:00Z,Marshall Thundering Herd,App State Mountaineers,50,41,STATUS_END_PERIOD,False,2026-12-16T17:30:40Z
-401927101,ncaaw,2026-12-16T16:00Z,South Carolina Upstate Spartans,Kennesaw State Owls,52,49,STATUS_IN_PROGRESS,False,2026-12-16T17:30:40Z
-401911763,ncaaw,2026-12-16T17:00Z,Loyola Chicago Ramblers,Northwestern Wildcats,15,24,STATUS_IN_PROGRESS,False,2026-12-16T17:30:40Z
-401918848,ncaaw,2026-12-16T17:00Z,Texas Longhorns,Little Rock Trojans,26,11,STATUS_IN_PROGRESS,False,2026-12-16T17:30:40Z
-401932956,ncaaw,2026-12-16T17:00Z,Grambling Lady Tigers,Arkansas Baptist Buffaloes,17,15,STATUS_IN_PROGRESS,False,2026-12-16T17:30:40Z
-401918946,ncaaw,2026-12-16T17:30Z,Texas Tech Lady Raiders,North Florida Ospreys,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
+401909678,ncaaw,2026-12-16T16:00Z,Charlotte 49ers,Winthrop Eagles,63,34,STATUS_FINAL,False,2026-12-16T18:00:44Z
+401911499,ncaaw,2026-12-16T16:00Z,Gardner-Webb Runnin' Bulldogs,Tennessee Tech Golden Eagles,34,69,STATUS_FINAL,False,2026-12-16T18:00:44Z
+401912071,ncaaw,2026-12-16T16:00Z,Marshall Thundering Herd,App State Mountaineers,56,50,STATUS_IN_PROGRESS,False,2026-12-16T18:00:44Z
+401927101,ncaaw,2026-12-16T16:00Z,South Carolina Upstate Spartans,Kennesaw State Owls,67,56,STATUS_FINAL,False,2026-12-16T18:00:44Z
+401911763,ncaaw,2026-12-16T17:00Z,Loyola Chicago Ramblers,Northwestern Wildcats,31,36,STATUS_IN_PROGRESS,False,2026-12-16T18:00:44Z
+401918848,ncaaw,2026-12-16T17:00Z,Texas Longhorns,Little Rock Trojans,45,18,STATUS_HALFTIME,False,2026-12-16T18:00:44Z
+401932956,ncaaw,2026-12-16T17:00Z,Grambling Lady Tigers,Arkansas Baptist Buffaloes,39,30,STATUS_HALFTIME,False,2026-12-16T18:00:44Z
+401918946,ncaaw,2026-12-16T17:30Z,Texas Tech Lady Raiders,North Florida Ospreys,30,12,STATUS_IN_PROGRESS,False,2026-12-16T18:00:44Z
 401938019,ncaaw,2026-12-16T19:00Z,West Georgia Wolves,LaGrange Panthers,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
 401911514,ncaaw,2026-12-16T22:00Z,Chattanooga Mocs,Radford Highlanders,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
 401906113,ncaaw,2026-12-16T23:00Z,Wake Forest Demon Deacons,UNC Asheville Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
