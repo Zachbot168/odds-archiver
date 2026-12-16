@@ -646,8 +646,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918913,ncaaw,2026-12-16T01:00Z,Minnesota Golden Gophers,Mercyhurst Lakers,92,62,STATUS_FINAL,False,2026-12-16T03:00:42Z
 401920092,ncaaw,2026-12-16T01:00Z,Texas A&M-Corpus Christi Islanders,Lamar Cardinals,30,64,STATUS_FINAL,False,2026-12-16T03:00:42Z
 401918939,ncaaw,2026-12-16T02:00Z,Utah Utes,Montana Lady Griz,86,46,STATUS_FINAL,False,2026-12-16T04:00:47Z
-401917755,ncaaw,2026-12-16T03:00Z,Saint Mary's Gaels,San Francisco State Gators,48,31,STATUS_IN_PROGRESS,False,2026-12-16T04:00:47Z
-401927004,ncaaw,2026-12-16T03:00Z,Portland State Vikings,Willamette Bearcats,49,22,STATUS_HALFTIME,False,2026-12-16T04:00:47Z
+401917755,ncaaw,2026-12-16T03:00Z,Saint Mary's Gaels,San Francisco State Gators,74,40,STATUS_IN_PROGRESS,False,2026-12-16T04:30:45Z
+401927004,ncaaw,2026-12-16T03:00Z,Portland State Vikings,Willamette Bearcats,76,39,STATUS_IN_PROGRESS,False,2026-12-16T04:30:45Z
 401909678,ncaaw,2026-12-16T16:00Z,Charlotte 49ers,Winthrop Eagles,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
 401911499,ncaaw,2026-12-16T16:00Z,Gardner-Webb Runnin' Bulldogs,Tennessee Tech Golden Eagles,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
 401912071,ncaaw,2026-12-16T16:00Z,Marshall Thundering Herd,App State Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
