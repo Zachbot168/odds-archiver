@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-16 11:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-16 13:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -14,7 +14,7 @@ Updated 2026-12-16 11:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 | LG24-K@v2 | 44 | 42 | $4,200 | $542 | +12.9% | -2.23% | -1.57 | 45% | -2.23% | 21% of 38 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
-| LG12-K@v2 | 48 | 47 | $4,700 | $-251 | -5.3% | -2.08% | -1.80 | 47% | -2.08% | 24% of 42 | interim |
+| LG12-K@v2 | 49 | 47 | $4,700 | $-251 | -5.3% | -2.08% | -1.80 | 47% | -2.08% | 23% of 43 | interim |
 
 ## Kalshi rules with the stake capped at the size shown at the ask (live decisions only)
 
@@ -41,8 +41,8 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 ## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)
 
 - v1 at 24h: 308 games, slope 0.08 (t 2.6), price moved toward the model in 54%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 24h: 308 games, slope 0.25 (t 5.2), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 12h: 308 games, slope 0.15 (t 3.3), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 24h: 308 games, slope 0.25 (t 5.2), price moved toward the model in 55%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 12h: 308 games, slope 0.14 (t 3.3), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
 
@@ -53,8 +53,8 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | v1 | 24h | live | ok | 274 |
 | v1 | 24h | live | stale_ratings | 2 |
 | v2 | 12h | history | ok | 27 |
-| v2 | 12h | live | no_valid_quote | 51 |
-| v2 | 12h | live | ok | 259 |
+| v2 | 12h | live | no_valid_quote | 52 |
+| v2 | 12h | live | ok | 263 |
 | v2 | 24h | history | ok | 38 |
 | v2 | 24h | live | no_valid_quote | 28 |
 | v2 | 24h | live | ok | 274 |
