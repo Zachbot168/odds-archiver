@@ -657,7 +657,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401932956,ncaaw,2026-12-16T17:00Z,Grambling Lady Tigers,Arkansas Baptist Buffaloes,83,48,STATUS_FINAL,False,2026-12-16T19:30:43Z
 401918946,ncaaw,2026-12-16T17:30Z,Texas Tech Lady Raiders,North Florida Ospreys,87,62,STATUS_FINAL,False,2026-12-16T19:30:43Z
 401938019,ncaaw,2026-12-16T19:00Z,West Georgia Wolves,LaGrange Panthers,102,44,STATUS_FINAL,False,2026-12-16T21:00:48Z
-401911514,ncaaw,2026-12-16T22:00Z,Chattanooga Mocs,Radford Highlanders,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
+401911514,ncaaw,2026-12-16T22:00Z,Chattanooga Mocs,Radford Highlanders,17,13,STATUS_IN_PROGRESS,False,2026-12-16T22:30:40Z
 401906113,ncaaw,2026-12-16T23:00Z,Wake Forest Demon Deacons,UNC Asheville Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
 401912073,ncaaw,2026-12-16T23:00Z,Coastal Carolina Chanticleers,Georgia State Panthers,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
 401913820,ncaaw,2026-12-16T23:00Z,Massachusetts Minutewomen,UMass Lowell River Hawks,0,0,STATUS_SCHEDULED,False,2026-12-15T00:00:45Z
