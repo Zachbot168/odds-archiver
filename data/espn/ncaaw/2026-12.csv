@@ -696,11 +696,11 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401903565,ncaaw,2026-12-17T02:00Z,Washington State Cougars,UNLV Lady Rebels,70,72,STATUS_FINAL,False,2026-12-17T04:00:48Z
 401926982,ncaaw,2026-12-17T02:00Z,Idaho Vandals,Utah State Aggies,78,64,STATUS_FINAL,False,2026-12-17T04:00:48Z
 401913732,ncaaw,2026-12-17T02:45Z,USC Trojans,Miami Hurricanes,68,50,STATUS_FINAL,True,2026-12-17T05:00:43Z
-401913829,ncaaw,2026-12-17T16:00Z,East Carolina Pirates,Campbell Fighting Camels,32,23,STATUS_HALFTIME,False,2026-12-17T17:00:56Z
-401927963,ncaaw,2026-12-17T16:00Z,Morehead State Eagles,Alice Lloyd Eagles,48,27,STATUS_IN_PROGRESS,False,2026-12-17T17:00:56Z
-401927974,ncaaw,2026-12-17T16:00Z,Stony Brook Seawolves,Delaware Blue Hens,39,23,STATUS_HALFTIME,False,2026-12-17T16:52:37Z
-401913053,ncaaw,2026-12-17T17:00Z,DePaul Blue Demons,Eastern Illinois Panthers,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
-401918895,ncaaw,2026-12-17T17:00Z,Wisconsin Badgers,Delaware State Hornets,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
+401913829,ncaaw,2026-12-17T16:00Z,East Carolina Pirates,Campbell Fighting Camels,51,34,STATUS_IN_PROGRESS,False,2026-12-17T17:30:45Z
+401927963,ncaaw,2026-12-17T16:00Z,Morehead State Eagles,Alice Lloyd Eagles,72,46,STATUS_IN_PROGRESS,False,2026-12-17T17:30:45Z
+401927974,ncaaw,2026-12-17T16:00Z,Stony Brook Seawolves,Delaware Blue Hens,48,35,STATUS_END_PERIOD,False,2026-12-17T17:30:45Z
+401913053,ncaaw,2026-12-17T17:00Z,DePaul Blue Demons,Eastern Illinois Panthers,21,22,STATUS_IN_PROGRESS,False,2026-12-17T17:30:45Z
+401918895,ncaaw,2026-12-17T17:00Z,Wisconsin Badgers,Delaware State Hornets,24,18,STATUS_IN_PROGRESS,False,2026-12-17T17:30:45Z
 401923488,ncaaw,2026-12-17T20:00Z,Texas A&M Aggies,Sam Houston Bearkats,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401912985,ncaaw,2026-12-17T21:00Z,Georgia Lady Bulldogs,Jacksonville Dolphins,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401918560,ncaaw,2026-12-17T22:00Z,Auburn Tigers,Jackson State Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
