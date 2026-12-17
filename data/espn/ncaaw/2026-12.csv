@@ -701,7 +701,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401927974,ncaaw,2026-12-17T16:00Z,Stony Brook Seawolves,Delaware Blue Hens,65,51,STATUS_FINAL,False,2026-12-17T18:30:41Z
 401913053,ncaaw,2026-12-17T17:00Z,DePaul Blue Demons,Eastern Illinois Panthers,65,51,STATUS_FINAL,False,2026-12-17T19:00:48Z
 401918895,ncaaw,2026-12-17T17:00Z,Wisconsin Badgers,Delaware State Hornets,102,40,STATUS_FINAL,False,2026-12-17T19:00:48Z
-401923488,ncaaw,2026-12-17T20:00Z,Texas A&M Aggies,Sam Houston Bearkats,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
+401923488,ncaaw,2026-12-17T20:00Z,Texas A&M Aggies,Sam Houston Bearkats,23,17,STATUS_IN_PROGRESS,False,2026-12-17T20:31:16Z
 401912985,ncaaw,2026-12-17T21:00Z,Georgia Lady Bulldogs,Jacksonville Dolphins,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401918560,ncaaw,2026-12-17T22:00Z,Auburn Tigers,Jackson State Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401906899,ncaaw,2026-12-17T23:00Z,Florida Gators,Norfolk State Spartans,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
