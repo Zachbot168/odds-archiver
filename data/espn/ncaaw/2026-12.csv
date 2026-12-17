@@ -695,7 +695,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401930342,ncaaw,2026-12-17T01:00Z,Northern Arizona Lumberjacks,Park University Gilbert Buccaneers,92,46,STATUS_FINAL,False,2026-12-17T03:28:51Z
 401903565,ncaaw,2026-12-17T02:00Z,Washington State Cougars,UNLV Lady Rebels,70,72,STATUS_FINAL,False,2026-12-17T04:00:48Z
 401926982,ncaaw,2026-12-17T02:00Z,Idaho Vandals,Utah State Aggies,78,64,STATUS_FINAL,False,2026-12-17T04:00:48Z
-401913732,ncaaw,2026-12-17T02:45Z,USC Trojans,Miami Hurricanes,61,46,STATUS_IN_PROGRESS,True,2026-12-17T04:30:49Z
+401913732,ncaaw,2026-12-17T02:45Z,USC Trojans,Miami Hurricanes,68,50,STATUS_FINAL,True,2026-12-17T05:00:43Z
 401913829,ncaaw,2026-12-17T16:00Z,East Carolina Pirates,Campbell Fighting Camels,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401927963,ncaaw,2026-12-17T16:00Z,Morehead State Eagles,Alice Lloyd Eagles,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401927974,ncaaw,2026-12-17T16:00Z,Stony Brook Seawolves,Delaware Blue Hens,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
