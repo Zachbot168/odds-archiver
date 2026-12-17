@@ -702,8 +702,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401913053,ncaaw,2026-12-17T17:00Z,DePaul Blue Demons,Eastern Illinois Panthers,65,51,STATUS_FINAL,False,2026-12-17T19:00:48Z
 401918895,ncaaw,2026-12-17T17:00Z,Wisconsin Badgers,Delaware State Hornets,102,40,STATUS_FINAL,False,2026-12-17T19:00:48Z
 401923488,ncaaw,2026-12-17T20:00Z,Texas A&M Aggies,Sam Houston Bearkats,62,67,STATUS_FINAL,False,2026-12-17T22:30:37Z
-401912985,ncaaw,2026-12-17T21:00Z,Georgia Lady Bulldogs,Jacksonville Dolphins,46,42,STATUS_IN_PROGRESS,False,2026-12-17T22:30:37Z
-401918560,ncaaw,2026-12-17T22:00Z,Auburn Tigers,Jackson State Lady Tigers,20,16,STATUS_IN_PROGRESS,False,2026-12-17T22:30:37Z
+401912985,ncaaw,2026-12-17T21:00Z,Georgia Lady Bulldogs,Jacksonville Dolphins,70,57,STATUS_IN_PROGRESS,False,2026-12-17T23:00:46Z
+401918560,ncaaw,2026-12-17T22:00Z,Auburn Tigers,Jackson State Lady Tigers,33,21,STATUS_IN_PROGRESS,False,2026-12-17T23:00:46Z
 401906899,ncaaw,2026-12-17T23:00Z,Florida Gators,Norfolk State Spartans,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401915773,ncaaw,2026-12-17T23:00Z,Akron Zips,Duquesne Dukes,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401918264,ncaaw,2026-12-17T23:00Z,North Carolina Tar Heels,Georgia Tech Yellow Jackets,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
