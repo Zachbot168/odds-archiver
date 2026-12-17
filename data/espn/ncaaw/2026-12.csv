@@ -678,7 +678,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401915912,ncaaw,2026-12-17T00:00Z,UCLA Bruins,Duke Blue Devils,56,65,STATUS_FINAL,True,2026-12-17T02:30:35Z
 401916076,ncaaw,2026-12-17T00:00Z,Lipscomb Bisons,Austin Peay Governors,58,68,STATUS_FINAL,False,2026-12-17T02:30:35Z
 401918548,ncaaw,2026-12-17T00:00Z,Abilene Christian Wildcats,Southwest Mustangs,129,33,STATUS_FINAL,False,2026-12-17T02:00:44Z
-401919329,ncaaw,2026-12-17T00:00Z,Fairfield Stags,Columbia Lions,84,82,STATUS_IN_PROGRESS,False,2026-12-17T02:30:35Z
+401919329,ncaaw,2026-12-17T00:00Z,Fairfield Stags,Columbia Lions,84,85,STATUS_FINAL,False,2026-12-17T03:00:40Z
 401920342,ncaaw,2026-12-17T00:00Z,High Point Panthers,Mercer Bears,74,45,STATUS_FINAL,False,2026-12-17T02:00:44Z
 401921083,ncaaw,2026-12-17T00:00Z,Florida Gulf Coast Eagles,George Mason Patriots,76,87,STATUS_FINAL,False,2026-12-17T02:00:44Z
 401923017,ncaaw,2026-12-17T00:00Z,UConn Huskies,Creighton Bluejays,85,52,STATUS_FINAL,False,2026-12-17T02:00:44Z
@@ -686,16 +686,16 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401927033,ncaaw,2026-12-17T00:00Z,East Tennessee State Buccaneers,Charleston Southern Buccaneers,53,35,STATUS_FINAL,False,2026-12-17T02:00:44Z
 401929118,ncaaw,2026-12-17T00:00Z,UNC Greensboro Spartans,Carolina University Bruins,94,39,STATUS_FINAL,False,2026-12-17T02:00:44Z
 401906972,ncaaw,2026-12-17T00:30Z,Kansas Jayhawks,Lindenwood Lions,79,49,STATUS_FINAL,False,2026-12-17T02:30:35Z
-401912070,ncaaw,2026-12-17T00:30Z,Louisiana Tech Lady Techsters,Louisiana Ragin' Cajuns,80,51,STATUS_END_PERIOD,False,2026-12-17T02:30:35Z
+401912070,ncaaw,2026-12-17T00:30Z,Louisiana Tech Lady Techsters,Louisiana Ragin' Cajuns,80,51,STATUS_FINAL,False,2026-12-17T03:00:40Z
 401918862,ncaaw,2026-12-17T00:30Z,Mississippi State Bulldogs,Samford Bulldogs,86,54,STATUS_FINAL,False,2026-12-17T02:30:35Z
-401923336,ncaaw,2026-12-17T00:30Z,Missouri State Lady Bears,UT Arlington Mavericks,71,49,STATUS_IN_PROGRESS,False,2026-12-17T02:30:35Z
+401923336,ncaaw,2026-12-17T00:30Z,Missouri State Lady Bears,UT Arlington Mavericks,79,57,STATUS_FINAL,False,2026-12-17T03:00:40Z
 401929025,ncaaw,2026-12-17T00:30Z,Green Bay Phoenix,Wisconsin Lutheran Warriors,109,38,STATUS_FINAL,False,2026-12-17T02:30:35Z
-401913065,ncaaw,2026-12-17T01:00Z,Arizona Wildcats,Oakland Golden Grizzlies,47,31,STATUS_IN_PROGRESS,False,2026-12-17T02:30:35Z
-401921239,ncaaw,2026-12-17T01:00Z,Saint Louis Billikens,Ohio Bobcats,66,63,STATUS_IN_PROGRESS,False,2026-12-17T02:30:35Z
-401930342,ncaaw,2026-12-17T01:00Z,Northern Arizona Lumberjacks,Park University Gilbert Buccaneers,68,40,STATUS_IN_PROGRESS,False,2026-12-17T02:30:35Z
-401903565,ncaaw,2026-12-17T02:00Z,Washington State Cougars,UNLV Lady Rebels,27,30,STATUS_IN_PROGRESS,False,2026-12-17T02:30:35Z
-401926982,ncaaw,2026-12-17T02:00Z,Idaho Vandals,Utah State Aggies,27,19,STATUS_IN_PROGRESS,False,2026-12-17T02:30:35Z
-401913732,ncaaw,2026-12-17T02:45Z,USC Trojans,Miami Hurricanes,0,0,STATUS_SCHEDULED,True,2026-12-17T02:30:35Z
+401913065,ncaaw,2026-12-17T01:00Z,Arizona Wildcats,Oakland Golden Grizzlies,73,47,STATUS_IN_PROGRESS,False,2026-12-17T03:00:40Z
+401921239,ncaaw,2026-12-17T01:00Z,Saint Louis Billikens,Ohio Bobcats,74,83,STATUS_FINAL,False,2026-12-17T03:00:40Z
+401930342,ncaaw,2026-12-17T01:00Z,Northern Arizona Lumberjacks,Park University Gilbert Buccaneers,92,46,STATUS_END_PERIOD,False,2026-12-17T03:00:40Z
+401903565,ncaaw,2026-12-17T02:00Z,Washington State Cougars,UNLV Lady Rebels,39,36,STATUS_IN_PROGRESS,False,2026-12-17T03:00:40Z
+401926982,ncaaw,2026-12-17T02:00Z,Idaho Vandals,Utah State Aggies,39,34,STATUS_IN_PROGRESS,False,2026-12-17T03:00:40Z
+401913732,ncaaw,2026-12-17T02:45Z,USC Trojans,Miami Hurricanes,13,12,STATUS_IN_PROGRESS,True,2026-12-17T03:00:40Z
 401913829,ncaaw,2026-12-17T16:00Z,East Carolina Pirates,Campbell Fighting Camels,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401927963,ncaaw,2026-12-17T16:00Z,Morehead State Eagles,Alice Lloyd Eagles,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401927974,ncaaw,2026-12-17T16:00Z,Stony Brook Seawolves,Delaware Blue Hens,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
