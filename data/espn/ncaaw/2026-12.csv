@@ -740,10 +740,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918441,ncaaw,2026-12-18T18:00Z,Dallas Christian Crusaders,Tarleton State Texans,38,107,STATUS_FINAL,False,2026-12-18T20:01:17Z
 401925628,ncaaw,2026-12-18T18:30Z,North Carolina Central Eagles,Hampton Lady Pirates,72,67,STATUS_FINAL,True,2026-12-18T21:01:05Z
 401921584,ncaaw,2026-12-18T21:00Z,California Baptist Lancers,Howard Bison,78,60,STATUS_FINAL,False,2026-12-18T23:00:48Z
-401912962,ncaaw,2026-12-18T23:00Z,Tennessee Lady Volunteers,Baylor Bears,0,0,STATUS_SCHEDULED,True,2026-12-17T00:00:50Z
-401915780,ncaaw,2026-12-18T23:00Z,Rhode Island Rams,Dartmouth Big Green,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
-401922352,ncaaw,2026-12-18T23:00Z,Indiana State Sycamores,Murray State Racers,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
-401928196,ncaaw,2026-12-18T23:00Z,Chattanooga Mocs,Tennessee State Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
+401912962,ncaaw,2026-12-18T23:00Z,Tennessee Lady Volunteers,Baylor Bears,17,23,STATUS_IN_PROGRESS,True,2026-12-18T23:30:44Z
+401915780,ncaaw,2026-12-18T23:00Z,Rhode Island Rams,Dartmouth Big Green,32,12,STATUS_IN_PROGRESS,False,2026-12-18T23:30:44Z
+401922352,ncaaw,2026-12-18T23:00Z,Indiana State Sycamores,Murray State Racers,36,39,STATUS_IN_PROGRESS,False,2026-12-18T23:30:44Z
+401928196,ncaaw,2026-12-18T23:00Z,Chattanooga Mocs,Tennessee State Lady Tigers,16,16,STATUS_IN_PROGRESS,False,2026-12-18T23:30:44Z
 401916104,ncaaw,2026-12-19T00:00Z,Sacred Heart Pioneers,Marist Red Foxes,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
 401918791,ncaaw,2026-12-19T00:00Z,Northern Illinois Huskies,Omaha Mavericks,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
 401922351,ncaaw,2026-12-19T00:00Z,Drake Bulldogs,Evansville Purple Aces,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
