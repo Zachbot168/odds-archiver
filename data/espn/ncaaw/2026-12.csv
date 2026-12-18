@@ -713,21 +713,21 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401923122,ncaaw,2026-12-17T23:00Z,Lafayette Leopards,Penn State Brandywine Nittany Lions,103,34,STATUS_FINAL,False,2026-12-18T01:00:38Z
 401929063,ncaaw,2026-12-17T23:00Z,Oklahoma Sooners,Southern Jaguars,81,38,STATUS_FINAL,False,2026-12-18T01:00:38Z
 401940406,ncaaw,2026-12-17T23:00Z,Central Arkansas Sugar Bears,Lyon Scots,116,26,STATUS_FINAL,False,2026-12-18T01:00:38Z
-401926056,ncaaw,2026-12-17T23:30Z,Temple Owls,Cheyney (PA) Wolves,120,57,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
+401926056,ncaaw,2026-12-17T23:30Z,Temple Owls,Cheyney (PA) Wolves,122,57,STATUS_FINAL,False,2026-12-18T02:00:43Z
 401929013,ncaaw,2026-12-17T23:30Z,Furman Paladins,Bob Jones Bruins,98,26,STATUS_FINAL,False,2026-12-18T01:30:45Z
-401931636,ncaaw,2026-12-17T23:30Z,Florida A&M Rattlers,Thomas Night Hawks,77,49,STATUS_END_PERIOD,False,2026-12-18T01:30:45Z
-401906087,ncaaw,2026-12-18T00:00Z,Louisville Cardinals,Northern Kentucky Norse,81,30,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401913752,ncaaw,2026-12-18T00:00Z,Pittsburgh Panthers,Mercyhurst Lakers,67,48,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401913840,ncaaw,2026-12-18T00:00Z,Middle Tennessee Blue Raiders,Rice Owls,50,40,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401919073,ncaaw,2026-12-18T00:00Z,Georgetown Hoyas,Davidson Wildcats,34,51,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401920215,ncaaw,2026-12-18T00:00Z,Incarnate Word Cardinals,LSU New Orleans Privateers,72,42,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401920319,ncaaw,2026-12-18T00:00Z,SE Louisiana Lady Lions,Northwestern State Lady Demons,37,31,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401920093,ncaaw,2026-12-18T00:30Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,29,25,STATUS_HALFTIME,False,2026-12-18T01:30:45Z
-401920173,ncaaw,2026-12-18T00:30Z,East Texas A&M Lions,McNeese Cowgirls,29,34,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401927993,ncaaw,2026-12-18T00:30Z,Missouri Tigers,Jacksonville State Gamecocks,45,28,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401918825,ncaaw,2026-12-18T01:00Z,Kansas City Roos,Denver Pioneers,21,12,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401920444,ncaaw,2026-12-18T01:00Z,Texas A&M-Corpus Christi Islanders,Stephen F. Austin Ladyjacks,8,17,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
-401920472,ncaaw,2026-12-18T01:00Z,Utah Valley Wolverines,UC Davis Aggies,37,17,STATUS_IN_PROGRESS,False,2026-12-18T01:30:45Z
+401931636,ncaaw,2026-12-17T23:30Z,Florida A&M Rattlers,Thomas Night Hawks,77,49,STATUS_FINAL,False,2026-12-18T02:00:43Z
+401906087,ncaaw,2026-12-18T00:00Z,Louisville Cardinals,Northern Kentucky Norse,89,32,STATUS_FINAL,False,2026-12-18T02:00:43Z
+401913752,ncaaw,2026-12-18T00:00Z,Pittsburgh Panthers,Mercyhurst Lakers,73,61,STATUS_FINAL,False,2026-12-18T02:00:43Z
+401913840,ncaaw,2026-12-18T00:00Z,Middle Tennessee Blue Raiders,Rice Owls,62,51,STATUS_FINAL,False,2026-12-18T02:00:43Z
+401919073,ncaaw,2026-12-18T00:00Z,Georgetown Hoyas,Davidson Wildcats,48,61,STATUS_FINAL,False,2026-12-18T02:00:43Z
+401920215,ncaaw,2026-12-18T00:00Z,Incarnate Word Cardinals,LSU New Orleans Privateers,98,68,STATUS_FINAL,False,2026-12-18T02:00:43Z
+401920319,ncaaw,2026-12-18T00:00Z,SE Louisiana Lady Lions,Northwestern State Lady Demons,56,49,STATUS_IN_PROGRESS,False,2026-12-18T02:00:43Z
+401920093,ncaaw,2026-12-18T00:30Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,55,49,STATUS_IN_PROGRESS,False,2026-12-18T02:00:43Z
+401920173,ncaaw,2026-12-18T00:30Z,East Texas A&M Lions,McNeese Cowgirls,39,50,STATUS_IN_PROGRESS,False,2026-12-18T02:00:43Z
+401927993,ncaaw,2026-12-18T00:30Z,Missouri Tigers,Jacksonville State Gamecocks,70,60,STATUS_IN_PROGRESS,False,2026-12-18T02:00:43Z
+401918825,ncaaw,2026-12-18T01:00Z,Kansas City Roos,Denver Pioneers,35,30,STATUS_HALFTIME,False,2026-12-18T02:00:43Z
+401920444,ncaaw,2026-12-18T01:00Z,Texas A&M-Corpus Christi Islanders,Stephen F. Austin Ladyjacks,24,27,STATUS_HALFTIME,False,2026-12-18T02:00:43Z
+401920472,ncaaw,2026-12-18T01:00Z,Utah Valley Wolverines,UC Davis Aggies,48,24,STATUS_IN_PROGRESS,False,2026-12-18T02:00:43Z
 401928024,ncaaw,2026-12-18T02:00Z,UC Riverside Highlanders,New Mexico State Aggies,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401915988,ncaaw,2026-12-18T03:00Z,Stanford Cardinal,Arizona State Sun Devils,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401917757,ncaaw,2026-12-18T03:00Z,Washington Huskies,Santa Clara Broncos,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
