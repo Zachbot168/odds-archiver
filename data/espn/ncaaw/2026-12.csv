@@ -725,10 +725,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401920093,ncaaw,2026-12-18T00:30Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,60,58,STATUS_FINAL,False,2026-12-18T02:30:45Z
 401920173,ncaaw,2026-12-18T00:30Z,East Texas A&M Lions,McNeese Cowgirls,46,57,STATUS_FINAL,False,2026-12-18T02:30:45Z
 401927993,ncaaw,2026-12-18T00:30Z,Missouri Tigers,Jacksonville State Gamecocks,79,63,STATUS_FINAL,False,2026-12-18T02:30:45Z
-401918825,ncaaw,2026-12-18T01:00Z,Kansas City Roos,Denver Pioneers,52,44,STATUS_IN_PROGRESS,False,2026-12-18T02:30:45Z
-401920444,ncaaw,2026-12-18T01:00Z,Texas A&M-Corpus Christi Islanders,Stephen F. Austin Ladyjacks,36,46,STATUS_IN_PROGRESS,False,2026-12-18T02:30:45Z
-401920472,ncaaw,2026-12-18T01:00Z,Utah Valley Wolverines,UC Davis Aggies,61,42,STATUS_IN_PROGRESS,False,2026-12-18T02:30:45Z
-401928024,ncaaw,2026-12-18T02:00Z,UC Riverside Highlanders,New Mexico State Aggies,13,27,STATUS_IN_PROGRESS,False,2026-12-18T02:30:45Z
+401918825,ncaaw,2026-12-18T01:00Z,Kansas City Roos,Denver Pioneers,80,56,STATUS_FINAL,False,2026-12-18T03:00:58Z
+401920444,ncaaw,2026-12-18T01:00Z,Texas A&M-Corpus Christi Islanders,Stephen F. Austin Ladyjacks,47,61,STATUS_FINAL,False,2026-12-18T03:00:58Z
+401920472,ncaaw,2026-12-18T01:00Z,Utah Valley Wolverines,UC Davis Aggies,65,45,STATUS_FINAL,False,2026-12-18T03:00:58Z
+401928024,ncaaw,2026-12-18T02:00Z,UC Riverside Highlanders,New Mexico State Aggies,17,32,STATUS_IN_PROGRESS,False,2026-12-18T03:00:58Z
 401915988,ncaaw,2026-12-18T03:00Z,Stanford Cardinal,Arizona State Sun Devils,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401917757,ncaaw,2026-12-18T03:00Z,Washington Huskies,Santa Clara Broncos,0,0,STATUS_SCHEDULED,False,2026-12-16T00:00:44Z
 401919538,ncaaw,2026-12-18T15:00Z,Syracuse Orange,Bucknell Bison,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
