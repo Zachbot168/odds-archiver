@@ -737,8 +737,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401927984,ncaaw,2026-12-18T16:00Z,Pennsylvania Quakers,William & Mary Tribe,73,57,STATUS_FINAL,False,2026-12-18T18:01:11Z
 401927988,ncaaw,2026-12-18T16:00Z,Florida International Panthers,Morgan State Lady Bears,77,51,STATUS_FINAL,False,2026-12-18T18:30:41Z
 401913673,ncaaw,2026-12-18T17:00Z,Northwestern Wildcats,George Washington Revolutionaries,76,65,STATUS_FINAL,False,2026-12-18T19:01:09Z
-401918441,ncaaw,2026-12-18T18:00Z,Dallas Christian Crusaders,Tarleton State Texans,34,102,STATUS_IN_PROGRESS,False,2026-12-18T19:30:53Z
-401925628,ncaaw,2026-12-18T18:30Z,North Carolina Central Eagles,Hampton Lady Pirates,33,23,STATUS_HALFTIME,True,2026-12-18T19:30:53Z
+401918441,ncaaw,2026-12-18T18:00Z,Dallas Christian Crusaders,Tarleton State Texans,38,107,STATUS_FINAL,False,2026-12-18T20:01:17Z
+401925628,ncaaw,2026-12-18T18:30Z,North Carolina Central Eagles,Hampton Lady Pirates,45,31,STATUS_IN_PROGRESS,True,2026-12-18T20:01:17Z
 401921584,ncaaw,2026-12-18T21:00Z,California Baptist Lancers,Howard Bison,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
 401912962,ncaaw,2026-12-18T23:00Z,Tennessee Lady Volunteers,Baylor Bears,0,0,STATUS_SCHEDULED,True,2026-12-17T00:00:50Z
 401915780,ncaaw,2026-12-18T23:00Z,Rhode Island Rams,Dartmouth Big Green,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
