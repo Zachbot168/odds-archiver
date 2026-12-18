@@ -728,9 +728,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918825,ncaaw,2026-12-18T01:00Z,Kansas City Roos,Denver Pioneers,80,56,STATUS_FINAL,False,2026-12-18T03:00:58Z
 401920444,ncaaw,2026-12-18T01:00Z,Texas A&M-Corpus Christi Islanders,Stephen F. Austin Ladyjacks,47,61,STATUS_FINAL,False,2026-12-18T03:00:58Z
 401920472,ncaaw,2026-12-18T01:00Z,Utah Valley Wolverines,UC Davis Aggies,65,45,STATUS_FINAL,False,2026-12-18T03:00:58Z
-401928024,ncaaw,2026-12-18T02:00Z,UC Riverside Highlanders,New Mexico State Aggies,23,55,STATUS_IN_PROGRESS,False,2026-12-18T03:30:46Z
-401915988,ncaaw,2026-12-18T03:00Z,Stanford Cardinal,Arizona State Sun Devils,22,27,STATUS_IN_PROGRESS,False,2026-12-18T03:30:46Z
-401917757,ncaaw,2026-12-18T03:00Z,Washington Huskies,Santa Clara Broncos,41,15,STATUS_IN_PROGRESS,False,2026-12-18T03:30:46Z
+401928024,ncaaw,2026-12-18T02:00Z,UC Riverside Highlanders,New Mexico State Aggies,33,61,STATUS_FINAL,False,2026-12-18T04:00:45Z
+401915988,ncaaw,2026-12-18T03:00Z,Stanford Cardinal,Arizona State Sun Devils,33,39,STATUS_IN_PROGRESS,False,2026-12-18T04:00:45Z
+401917757,ncaaw,2026-12-18T03:00Z,Washington Huskies,Santa Clara Broncos,69,29,STATUS_IN_PROGRESS,False,2026-12-18T04:00:45Z
 401919538,ncaaw,2026-12-18T15:00Z,Syracuse Orange,Bucknell Bison,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
 401919880,ncaaw,2026-12-18T15:00Z,Chicago State Cougars,Eastern Washington Eagles,0,0,STATUS_SCHEDULED,True,2026-12-17T00:00:50Z
 401916042,ncaaw,2026-12-18T16:00Z,Maryland Terrapins,UMBC Retrievers,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
