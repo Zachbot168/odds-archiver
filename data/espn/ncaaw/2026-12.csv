@@ -777,7 +777,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921076,ncaaw,2026-12-19T18:00Z,Dayton Flyers,Purdue Boilermakers,73,61,STATUS_FINAL,False,2026-12-19T20:01:08Z
 401927964,ncaaw,2026-12-19T18:00Z,Morehead State Eagles,Davis & Elkins Senators,68,42,STATUS_FINAL,False,2026-12-19T20:01:08Z
 401928538,ncaaw,2026-12-19T18:00Z,New Haven Chargers,Albertus Magnus Falcons,100,26,STATUS_FINAL,False,2026-12-19T20:01:08Z
-401929098,ncaaw,2026-12-19T18:00Z,Western Michigan Broncos,Oakland Golden Grizzlies,70,53,STATUS_FINAL,False,2026-12-19T20:01:08Z
+401929098,ncaaw,2026-12-19T18:00Z,Western Michigan Broncos,Oakland Golden Grizzlies,69,53,STATUS_FINAL,False,2026-12-19T22:30:47Z
 401927941,ncaaw,2026-12-19T18:40Z,Hampton Lady Pirates,Morgan State Lady Bears,56,47,STATUS_FINAL,True,2026-12-19T21:00:41Z
 401909679,ncaaw,2026-12-19T19:00Z,Mercer Bears,Winthrop Eagles,48,68,STATUS_FINAL,False,2026-12-19T21:00:41Z
 401911515,ncaaw,2026-12-19T19:00Z,Radford Highlanders,Concord Mountain Lions,115,51,STATUS_FINAL,False,2026-12-19T21:00:41Z
@@ -811,24 +811,24 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401912077,ncaaw,2026-12-19T20:00Z,UL Monroe Warhawks,James Madison Dukes,55,71,STATUS_FINAL,False,2026-12-19T22:01:06Z
 401912079,ncaaw,2026-12-19T20:00Z,South Alabama Jaguars,Marshall Thundering Herd,45,64,STATUS_FINAL,False,2026-12-19T22:01:06Z
 401918561,ncaaw,2026-12-19T20:00Z,UAB Blazers,Jackson State Lady Tigers,72,49,STATUS_FINAL,False,2026-12-19T22:01:06Z
-401921469,ncaaw,2026-12-19T20:00Z,Utah Tech Trailblazers,Cal Poly Mustangs,59,64,STATUS_IN_PROGRESS,False,2026-12-19T22:01:06Z
+401921469,ncaaw,2026-12-19T20:00Z,Utah Tech Trailblazers,Cal Poly Mustangs,61,66,STATUS_FINAL,False,2026-12-19T22:30:47Z
 401922846,ncaaw,2026-12-19T20:00Z,UT Rio Grande Valley Vaqueros,Stephen F. Austin Ladyjacks,72,77,STATUS_FINAL,False,2026-12-19T22:01:06Z
-401923337,ncaaw,2026-12-19T20:00Z,UT Arlington Mavericks,Florida Gulf Coast Eagles,55,68,STATUS_IN_PROGRESS,False,2026-12-19T22:01:06Z
+401923337,ncaaw,2026-12-19T20:00Z,UT Arlington Mavericks,Florida Gulf Coast Eagles,59,73,STATUS_FINAL,False,2026-12-19T22:30:47Z
 401926998,ncaaw,2026-12-19T20:00Z,Colorado State Rams,Northern Colorado Bears,80,62,STATUS_FINAL,False,2026-12-19T22:01:06Z
-401928021,ncaaw,2026-12-19T20:00Z,Arkansas Razorbacks,Missouri State Lady Bears,71,71,STATUS_END_PERIOD,False,2026-12-19T22:01:06Z
-401920320,ncaaw,2026-12-19T20:30Z,East Texas A&M Lions,SE Louisiana Lady Lions,60,37,STATUS_IN_PROGRESS,False,2026-12-19T22:01:06Z
-401928570,ncaaw,2026-12-19T20:30Z,Texas State Bobcats,Arkansas-Pine Bluff Golden Lions,57,46,STATUS_IN_PROGRESS,True,2026-12-19T22:01:06Z
-401918768,ncaaw,2026-12-19T21:00Z,Montana Lady Griz,South Dakota Coyotes,43,41,STATUS_IN_PROGRESS,False,2026-12-19T22:01:06Z
-401920264,ncaaw,2026-12-19T21:00Z,Northern Arizona Lumberjacks,Grand Canyon Lopes,40,45,STATUS_HALFTIME,False,2026-12-19T22:01:06Z
-401921551,ncaaw,2026-12-19T21:00Z,Cal State Northridge Matadors,New Mexico State Aggies,20,32,STATUS_IN_PROGRESS,False,2026-12-19T22:01:06Z
-401922856,ncaaw,2026-12-19T21:00Z,Arizona Wildcats,BYU Cougars,30,46,STATUS_HALFTIME,False,2026-12-19T22:01:06Z
-401925985,ncaaw,2026-12-19T21:00Z,Florida A&M Rattlers,South Carolina State Lady Bulldogs,21,45,STATUS_HALFTIME,False,2026-12-19T22:01:06Z
-401925998,ncaaw,2026-12-19T21:00Z,Pennsylvania Quakers,Binghamton Bearcats,34,23,STATUS_HALFTIME,False,2026-12-19T22:01:06Z
-401919902,ncaaw,2026-12-19T21:30Z,Fairleigh Dickinson Knights,Youngstown State Penguins,32,23,STATUS_IN_PROGRESS,False,2026-12-19T22:01:06Z
-401917762,ncaaw,2026-12-19T22:00Z,Portland Pilots,Wyoming Cowgirls,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
-401918908,ncaaw,2026-12-19T22:00Z,Oregon Ducks,Montana State Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
-401921500,ncaaw,2026-12-19T22:00Z,Cal State Bakersfield Roadrunners,San José State Spartans,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
-401922857,ncaaw,2026-12-19T22:00Z,Kansas State Wildcats,Iowa State Cyclones,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
+401928021,ncaaw,2026-12-19T20:00Z,Arkansas Razorbacks,Missouri State Lady Bears,88,86,STATUS_FINAL,False,2026-12-19T22:30:47Z
+401920320,ncaaw,2026-12-19T20:30Z,East Texas A&M Lions,SE Louisiana Lady Lions,78,44,STATUS_FINAL,False,2026-12-19T22:30:47Z
+401928570,ncaaw,2026-12-19T20:30Z,Texas State Bobcats,Arkansas-Pine Bluff Golden Lions,70,60,STATUS_FINAL,True,2026-12-19T22:30:47Z
+401918768,ncaaw,2026-12-19T21:00Z,Montana Lady Griz,South Dakota Coyotes,62,67,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401920264,ncaaw,2026-12-19T21:00Z,Northern Arizona Lumberjacks,Grand Canyon Lopes,63,64,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401921551,ncaaw,2026-12-19T21:00Z,Cal State Northridge Matadors,New Mexico State Aggies,43,48,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401922856,ncaaw,2026-12-19T21:00Z,Arizona Wildcats,BYU Cougars,48,62,STATUS_END_PERIOD,False,2026-12-19T22:30:47Z
+401925985,ncaaw,2026-12-19T21:00Z,Florida A&M Rattlers,South Carolina State Lady Bulldogs,33,64,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401925998,ncaaw,2026-12-19T21:00Z,Pennsylvania Quakers,Binghamton Bearcats,45,39,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401919902,ncaaw,2026-12-19T21:30Z,Fairleigh Dickinson Knights,Youngstown State Penguins,43,31,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401917762,ncaaw,2026-12-19T22:00Z,Portland Pilots,Wyoming Cowgirls,28,9,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401918908,ncaaw,2026-12-19T22:00Z,Oregon Ducks,Montana State Bobcats,20,20,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401921500,ncaaw,2026-12-19T22:00Z,Cal State Bakersfield Roadrunners,San José State Spartans,14,12,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
+401922857,ncaaw,2026-12-19T22:00Z,Kansas State Wildcats,Iowa State Cyclones,16,14,STATUS_IN_PROGRESS,False,2026-12-19T22:30:47Z
 401915646,ncaaw,2026-12-19T23:00Z,Manhattan Jaspers,Fairfield Stags,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401915935,ncaaw,2026-12-19T23:00Z,Duke Blue Devils,Texas Longhorns,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
 401919459,ncaaw,2026-12-19T23:00Z,Merrimack Warriors,Siena Saints,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
@@ -904,7 +904,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921602,ncaaw,2026-12-20T21:00Z,Sacramento State Hornets,Simpson (CA) Red Hawks,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401923192,ncaaw,2026-12-20T21:00Z,Pepperdine Waves,Hawai'i Rainbow Wahine,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401928246,ncaaw,2026-12-20T21:00Z,Boise State Broncos,UC Riverside Highlanders,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
-401929634,ncaaw,2026-12-20T21:30Z,TBD,La Salle Explorers,0,0,STATUS_SCHEDULED,True,2026-12-19T22:01:06Z
+401929634,ncaaw,2026-12-20T21:30Z,La Salle Explorers,TBD,0,0,STATUS_SCHEDULED,True,2026-12-19T22:30:47Z
 401913014,ncaaw,2026-12-20T22:00Z,Rutgers Scarlet Knights,Lafayette Leopards,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401915938,ncaaw,2026-12-20T22:00Z,Texas Longhorns,UCLA Bruins,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401920445,ncaaw,2026-12-20T22:00Z,Fresno State Bulldogs,Texas A&M-Corpus Christi Islanders,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
