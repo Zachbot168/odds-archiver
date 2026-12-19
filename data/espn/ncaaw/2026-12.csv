@@ -759,7 +759,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401920249,ncaaw,2026-12-19T02:00Z,Pepperdine Waves,Air Force Falcons,68,55,STATUS_FINAL,False,2026-12-19T04:00:52Z
 401920278,ncaaw,2026-12-19T02:00Z,New Mexico Lobos,UC Irvine Anteaters,69,62,STATUS_FINAL,False,2026-12-19T04:30:39Z
 401928314,ncaaw,2026-12-19T03:00Z,Idaho State Bengals,Oregon State Beavers,47,75,STATUS_FINAL,True,2026-12-19T05:00:45Z
-401917760,ncaaw,2026-12-19T05:30Z,Ball State Cardinals,San Francisco Dons,80,69,STATUS_IN_PROGRESS,True,2026-12-19T07:30:43Z
+401917760,ncaaw,2026-12-19T05:30Z,Ball State Cardinals,San Francisco Dons,84,76,STATUS_FINAL,True,2026-12-19T08:01:12Z
 401919881,ncaaw,2026-12-19T14:00Z,Chicago State Cougars,Cleveland State Vikings,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
 401915894,ncaaw,2026-12-19T16:00Z,IU Indianapolis Jaguars,South Dakota State Jackrabbits,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
 401925629,ncaaw,2026-12-19T16:00Z,Florida International Panthers,North Carolina Central Eagles,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
