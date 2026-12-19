@@ -763,22 +763,22 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401919881,ncaaw,2026-12-19T14:00Z,Chicago State Cougars,Cleveland State Vikings,58,65,STATUS_FINAL,True,2026-12-19T16:00:48Z
 401915894,ncaaw,2026-12-19T16:00Z,South Dakota State Jackrabbits,IU Indianapolis Jaguars,68,60,STATUS_FINAL,True,2026-12-19T18:00:46Z
 401925629,ncaaw,2026-12-19T16:00Z,Florida International Panthers,North Carolina Central Eagles,64,44,STATUS_FINAL,False,2026-12-19T18:30:42Z
-401911500,ncaaw,2026-12-19T17:00Z,Wofford Terriers,Gardner-Webb Runnin' Bulldogs,46,32,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401920256,ncaaw,2026-12-19T17:00Z,Butler Bulldogs,Wright State Raiders,75,46,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401927102,ncaaw,2026-12-19T17:00Z,Campbell Fighting Camels,South Carolina Upstate Spartans,38,50,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401928018,ncaaw,2026-12-19T17:00Z,SIU Edwardsville Cougars,Kent State Golden Flashes,57,54,STATUS_IN_PROGRESS,True,2026-12-19T18:30:42Z
-401912076,ncaaw,2026-12-19T18:00Z,Louisiana Ragin' Cajuns,Coastal Carolina Chanticleers,21,16,STATUS_END_PERIOD,False,2026-12-19T18:30:42Z
-401913033,ncaaw,2026-12-19T18:00Z,Seton Hall Pirates,Wagner Seahawks,21,6,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401916064,ncaaw,2026-12-19T18:00Z,Tulane Green Wave,Stonehill Skyhawks,19,21,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401916171,ncaaw,2026-12-19T18:00Z,Mount St. Mary's Mountaineers,Niagara Purple Eagles,23,21,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401917193,ncaaw,2026-12-19T18:00Z,Yale Bulldogs,Western Kentucky Lady Toppers,21,18,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401919520,ncaaw,2026-12-19T18:00Z,Boston University Terriers,Vermont Catamounts,29,29,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401919557,ncaaw,2026-12-19T18:00Z,Le Moyne Dolphins,Colgate Raiders,25,23,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401921076,ncaaw,2026-12-19T18:00Z,Dayton Flyers,Purdue Boilermakers,30,17,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401927964,ncaaw,2026-12-19T18:00Z,Morehead State Eagles,Davis & Elkins Senators,32,14,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401928538,ncaaw,2026-12-19T18:00Z,New Haven Chargers,Albertus Magnus Falcons,44,14,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401929098,ncaaw,2026-12-19T18:00Z,Western Michigan Broncos,Oakland Golden Grizzlies,23,16,STATUS_IN_PROGRESS,False,2026-12-19T18:30:42Z
-401927941,ncaaw,2026-12-19T18:40Z,Hampton Lady Pirates,Morgan State Lady Bears,0,0,STATUS_SCHEDULED,True,2026-12-19T18:30:42Z
+401911500,ncaaw,2026-12-19T17:00Z,Wofford Terriers,Gardner-Webb Runnin' Bulldogs,62,47,STATUS_IN_PROGRESS,False,2026-12-19T19:00:49Z
+401920256,ncaaw,2026-12-19T17:00Z,Butler Bulldogs,Wright State Raiders,97,58,STATUS_FINAL,False,2026-12-19T19:00:49Z
+401927102,ncaaw,2026-12-19T17:00Z,Campbell Fighting Camels,South Carolina Upstate Spartans,44,62,STATUS_FINAL,False,2026-12-19T19:00:49Z
+401928018,ncaaw,2026-12-19T17:00Z,SIU Edwardsville Cougars,Kent State Golden Flashes,67,65,STATUS_FINAL,True,2026-12-19T19:00:49Z
+401912076,ncaaw,2026-12-19T18:00Z,Louisiana Ragin' Cajuns,Coastal Carolina Chanticleers,35,31,STATUS_HALFTIME,False,2026-12-19T19:00:49Z
+401913033,ncaaw,2026-12-19T18:00Z,Seton Hall Pirates,Wagner Seahawks,42,13,STATUS_HALFTIME,False,2026-12-19T19:00:49Z
+401916064,ncaaw,2026-12-19T18:00Z,Tulane Green Wave,Stonehill Skyhawks,36,28,STATUS_IN_PROGRESS,False,2026-12-19T19:00:49Z
+401916171,ncaaw,2026-12-19T18:00Z,Mount St. Mary's Mountaineers,Niagara Purple Eagles,35,31,STATUS_HALFTIME,False,2026-12-19T19:00:49Z
+401917193,ncaaw,2026-12-19T18:00Z,Yale Bulldogs,Western Kentucky Lady Toppers,32,30,STATUS_HALFTIME,False,2026-12-19T19:00:49Z
+401919520,ncaaw,2026-12-19T18:00Z,Boston University Terriers,Vermont Catamounts,37,45,STATUS_IN_PROGRESS,False,2026-12-19T19:00:49Z
+401919557,ncaaw,2026-12-19T18:00Z,Le Moyne Dolphins,Colgate Raiders,43,33,STATUS_IN_PROGRESS,False,2026-12-19T19:00:49Z
+401921076,ncaaw,2026-12-19T18:00Z,Dayton Flyers,Purdue Boilermakers,40,29,STATUS_HALFTIME,False,2026-12-19T19:00:49Z
+401927964,ncaaw,2026-12-19T18:00Z,Morehead State Eagles,Davis & Elkins Senators,44,20,STATUS_IN_PROGRESS,False,2026-12-19T19:00:49Z
+401928538,ncaaw,2026-12-19T18:00Z,New Haven Chargers,Albertus Magnus Falcons,62,19,STATUS_IN_PROGRESS,False,2026-12-19T19:00:49Z
+401929098,ncaaw,2026-12-19T18:00Z,Western Michigan Broncos,Oakland Golden Grizzlies,32,25,STATUS_HALFTIME,False,2026-12-19T19:00:49Z
+401927941,ncaaw,2026-12-19T18:40Z,Hampton Lady Pirates,Morgan State Lady Bears,14,5,STATUS_IN_PROGRESS,True,2026-12-19T19:00:49Z
 401909679,ncaaw,2026-12-19T19:00Z,Mercer Bears,Winthrop Eagles,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401911515,ncaaw,2026-12-19T19:00Z,Radford Highlanders,Concord Mountain Lions,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401911774,ncaaw,2026-12-19T19:00Z,UAlbany Great Danes,St. Bonaventure Bonnies,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
@@ -796,7 +796,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401919932,ncaaw,2026-12-19T19:00Z,Long Island University Sharks,Lehigh Mountain Hawks,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401920174,ncaaw,2026-12-19T19:00Z,Northwestern State Lady Demons,McNeese Cowgirls,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401920216,ncaaw,2026-12-19T19:00Z,Houston Christian Huskies,LSU New Orleans Privateers,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
-401921152,ncaaw,2026-12-19T19:00Z,La Salle Explorers,UC San Diego Tritons,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
+401921152,ncaaw,2026-12-19T19:00Z,UC San Diego Tritons,La Salle Explorers,0,0,STATUS_SCHEDULED,True,2026-12-19T19:00:49Z
 401922662,ncaaw,2026-12-19T19:00Z,Incarnate Word Cardinals,Nicholls Colonels,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401923137,ncaaw,2026-12-19T19:00Z,Utah Valley Wolverines,Western Colorado Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401926038,ncaaw,2026-12-19T19:00Z,Florida Atlantic Owls,North Florida Ospreys,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
