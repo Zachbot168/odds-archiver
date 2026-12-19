@@ -740,19 +740,19 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918441,ncaaw,2026-12-18T18:00Z,Dallas Christian Crusaders,Tarleton State Texans,38,107,STATUS_FINAL,False,2026-12-18T20:01:17Z
 401925628,ncaaw,2026-12-18T18:30Z,North Carolina Central Eagles,Hampton Lady Pirates,72,67,STATUS_FINAL,True,2026-12-18T21:01:05Z
 401921584,ncaaw,2026-12-18T21:00Z,California Baptist Lancers,Howard Bison,78,60,STATUS_FINAL,False,2026-12-18T23:00:48Z
-401912962,ncaaw,2026-12-18T23:00Z,Tennessee Lady Volunteers,Baylor Bears,84,84,STATUS_IN_PROGRESS,True,2026-12-19T01:00:46Z
+401912962,ncaaw,2026-12-18T23:00Z,Tennessee Lady Volunteers,Baylor Bears,88,86,STATUS_FINAL,True,2026-12-19T01:10:59Z
 401915780,ncaaw,2026-12-18T23:00Z,Rhode Island Rams,Dartmouth Big Green,76,42,STATUS_FINAL,False,2026-12-19T01:00:46Z
 401922352,ncaaw,2026-12-18T23:00Z,Indiana State Sycamores,Murray State Racers,84,110,STATUS_FINAL,False,2026-12-19T01:00:46Z
 401928196,ncaaw,2026-12-18T23:00Z,Chattanooga Mocs,Tennessee State Lady Tigers,61,51,STATUS_FINAL,False,2026-12-19T01:00:46Z
-401916104,ncaaw,2026-12-19T00:00Z,Sacred Heart Pioneers,Marist Red Foxes,26,25,STATUS_IN_PROGRESS,False,2026-12-19T01:00:46Z
-401918791,ncaaw,2026-12-19T00:00Z,Northern Illinois Huskies,Omaha Mavericks,30,28,STATUS_HALFTIME,False,2026-12-19T01:00:46Z
-401922351,ncaaw,2026-12-19T00:00Z,Drake Bulldogs,Evansville Purple Aces,35,34,STATUS_IN_PROGRESS,False,2026-12-19T01:00:46Z
-401927065,ncaaw,2026-12-19T00:00Z,Illinois Fighting Illini,Western Illinois Leathernecks,42,25,STATUS_IN_PROGRESS,False,2026-12-19T01:00:46Z
-401929105,ncaaw,2026-12-19T00:00Z,Purdue Fort Wayne Mastodons,Eastern Michigan Eagles,39,31,STATUS_IN_PROGRESS,False,2026-12-19T01:00:46Z
-401929304,ncaaw,2026-12-19T00:00Z,UT Martin Skyhawks,Southern Arkansas Muleriders,28,29,STATUS_HALFTIME,False,2026-12-19T01:00:46Z
-401915969,ncaaw,2026-12-19T00:30Z,SMU Mustangs,Coppin State Eagles,23,18,STATUS_IN_PROGRESS,False,2026-12-19T01:00:46Z
-401923439,ncaaw,2026-12-19T00:30Z,North Texas Mean Green,Alcorn State Lady Braves,24,9,STATUS_IN_PROGRESS,False,2026-12-19T01:00:46Z
-401917759,ncaaw,2026-12-19T01:00Z,Pacific Tigers,Nevada Wolf Pack,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
+401916104,ncaaw,2026-12-19T00:00Z,Sacred Heart Pioneers,Marist Red Foxes,31,29,STATUS_IN_PROGRESS,False,2026-12-19T01:10:59Z
+401918791,ncaaw,2026-12-19T00:00Z,Northern Illinois Huskies,Omaha Mavericks,37,30,STATUS_IN_PROGRESS,False,2026-12-19T01:10:59Z
+401922351,ncaaw,2026-12-19T00:00Z,Drake Bulldogs,Evansville Purple Aces,41,39,STATUS_END_PERIOD,False,2026-12-19T01:10:59Z
+401927065,ncaaw,2026-12-19T00:00Z,Illinois Fighting Illini,Western Illinois Leathernecks,52,30,STATUS_IN_PROGRESS,False,2026-12-19T01:10:59Z
+401929105,ncaaw,2026-12-19T00:00Z,Purdue Fort Wayne Mastodons,Eastern Michigan Eagles,44,39,STATUS_IN_PROGRESS,False,2026-12-19T01:10:59Z
+401929304,ncaaw,2026-12-19T00:00Z,UT Martin Skyhawks,Southern Arkansas Muleriders,40,33,STATUS_IN_PROGRESS,False,2026-12-19T01:10:59Z
+401915969,ncaaw,2026-12-19T00:30Z,SMU Mustangs,Coppin State Eagles,38,22,STATUS_IN_PROGRESS,False,2026-12-19T01:10:59Z
+401923439,ncaaw,2026-12-19T00:30Z,North Texas Mean Green,Alcorn State Lady Braves,32,9,STATUS_IN_PROGRESS,False,2026-12-19T01:10:59Z
+401917759,ncaaw,2026-12-19T01:00Z,Pacific Tigers,Nevada Wolf Pack,18,9,STATUS_IN_PROGRESS,False,2026-12-19T01:10:59Z
 401918837,ncaaw,2026-12-19T01:30Z,Vanderbilt Commodores,Belmont Bruins,0,0,STATUS_SCHEDULED,True,2026-12-17T00:00:50Z
 401921527,ncaaw,2026-12-19T01:30Z,Southern Utah Thunderbirds,Cal State Fullerton Titans,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
 401917758,ncaaw,2026-12-19T02:00Z,Seattle U Redhawks,Portland State Vikings,0,0,STATUS_SCHEDULED,False,2026-12-17T00:00:50Z
