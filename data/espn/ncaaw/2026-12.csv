@@ -761,12 +761,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401928314,ncaaw,2026-12-19T03:00Z,Idaho State Bengals,Oregon State Beavers,47,75,STATUS_FINAL,True,2026-12-19T05:00:45Z
 401917760,ncaaw,2026-12-19T05:30Z,Ball State Cardinals,San Francisco Dons,84,76,STATUS_FINAL,True,2026-12-19T08:01:12Z
 401919881,ncaaw,2026-12-19T14:00Z,Chicago State Cougars,Cleveland State Vikings,58,65,STATUS_FINAL,True,2026-12-19T16:00:48Z
-401915894,ncaaw,2026-12-19T16:00Z,South Dakota State Jackrabbits,IU Indianapolis Jaguars,53,45,STATUS_IN_PROGRESS,True,2026-12-19T17:30:43Z
-401925629,ncaaw,2026-12-19T16:00Z,Florida International Panthers,North Carolina Central Eagles,36,25,STATUS_IN_PROGRESS,False,2026-12-19T17:30:43Z
-401911500,ncaaw,2026-12-19T17:00Z,Wofford Terriers,Gardner-Webb Runnin' Bulldogs,21,7,STATUS_IN_PROGRESS,False,2026-12-19T17:30:43Z
-401920256,ncaaw,2026-12-19T17:00Z,Butler Bulldogs,Wright State Raiders,34,16,STATUS_IN_PROGRESS,False,2026-12-19T17:30:43Z
+401915894,ncaaw,2026-12-19T16:00Z,South Dakota State Jackrabbits,IU Indianapolis Jaguars,56,47,STATUS_IN_PROGRESS,True,2026-12-19T17:34:21Z
+401925629,ncaaw,2026-12-19T16:00Z,Florida International Panthers,North Carolina Central Eagles,42,25,STATUS_IN_PROGRESS,False,2026-12-19T17:34:21Z
+401911500,ncaaw,2026-12-19T17:00Z,Wofford Terriers,Gardner-Webb Runnin' Bulldogs,24,7,STATUS_IN_PROGRESS,False,2026-12-19T17:34:21Z
+401920256,ncaaw,2026-12-19T17:00Z,Butler Bulldogs,Wright State Raiders,38,19,STATUS_IN_PROGRESS,False,2026-12-19T17:34:21Z
 401927102,ncaaw,2026-12-19T17:00Z,Campbell Fighting Camels,South Carolina Upstate Spartans,16,23,STATUS_IN_PROGRESS,False,2026-12-19T17:30:43Z
-401928018,ncaaw,2026-12-19T17:00Z,SIU Edwardsville Cougars,Kent State Golden Flashes,20,29,STATUS_IN_PROGRESS,True,2026-12-19T17:30:43Z
+401928018,ncaaw,2026-12-19T17:00Z,SIU Edwardsville Cougars,Kent State Golden Flashes,21,31,STATUS_IN_PROGRESS,True,2026-12-19T17:34:21Z
 401912076,ncaaw,2026-12-19T18:00Z,Louisiana Ragin' Cajuns,Coastal Carolina Chanticleers,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401913033,ncaaw,2026-12-19T18:00Z,Seton Hall Pirates,Wagner Seahawks,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401916064,ncaaw,2026-12-19T18:00Z,Tulane Green Wave,Stonehill Skyhawks,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
