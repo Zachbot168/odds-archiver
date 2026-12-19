@@ -825,13 +825,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401925985,ncaaw,2026-12-19T21:00Z,Florida A&M Rattlers,South Carolina State Lady Bulldogs,57,77,STATUS_FINAL,False,2026-12-19T23:00:46Z
 401925998,ncaaw,2026-12-19T21:00Z,Pennsylvania Quakers,Binghamton Bearcats,63,53,STATUS_FINAL,False,2026-12-19T23:25:17Z
 401919902,ncaaw,2026-12-19T21:30Z,Fairleigh Dickinson Knights,Youngstown State Penguins,66,47,STATUS_FINAL,False,2026-12-19T23:25:17Z
-401917762,ncaaw,2026-12-19T22:00Z,Portland Pilots,Wyoming Cowgirls,69,47,STATUS_END_PERIOD,False,2026-12-19T23:25:17Z
-401918908,ncaaw,2026-12-19T22:00Z,Oregon Ducks,Montana State Bobcats,41,44,STATUS_END_PERIOD,False,2026-12-19T23:25:17Z
-401921500,ncaaw,2026-12-19T22:00Z,Cal State Bakersfield Roadrunners,San José State Spartans,34,33,STATUS_IN_PROGRESS,False,2026-12-19T23:25:17Z
-401922857,ncaaw,2026-12-19T22:00Z,Kansas State Wildcats,Iowa State Cyclones,45,45,STATUS_IN_PROGRESS,False,2026-12-19T23:25:17Z
-401915646,ncaaw,2026-12-19T23:00Z,Manhattan Jaspers,Fairfield Stags,11,23,STATUS_IN_PROGRESS,False,2026-12-19T23:25:17Z
-401915935,ncaaw,2026-12-19T23:00Z,Duke Blue Devils,Texas Longhorns,17,20,STATUS_IN_PROGRESS,True,2026-12-19T23:25:17Z
-401919459,ncaaw,2026-12-19T23:00Z,Merrimack Warriors,Siena Saints,10,14,STATUS_IN_PROGRESS,False,2026-12-19T23:25:17Z
+401917762,ncaaw,2026-12-19T22:00Z,Portland Pilots,Wyoming Cowgirls,71,47,STATUS_IN_PROGRESS,False,2026-12-19T23:30:43Z
+401918908,ncaaw,2026-12-19T22:00Z,Oregon Ducks,Montana State Bobcats,41,46,STATUS_IN_PROGRESS,False,2026-12-19T23:30:43Z
+401921500,ncaaw,2026-12-19T22:00Z,Cal State Bakersfield Roadrunners,San José State Spartans,37,37,STATUS_IN_PROGRESS,False,2026-12-19T23:30:43Z
+401922857,ncaaw,2026-12-19T22:00Z,Kansas State Wildcats,Iowa State Cyclones,45,52,STATUS_IN_PROGRESS,False,2026-12-19T23:30:43Z
+401915646,ncaaw,2026-12-19T23:00Z,Manhattan Jaspers,Fairfield Stags,14,27,STATUS_IN_PROGRESS,False,2026-12-19T23:30:43Z
+401915935,ncaaw,2026-12-19T23:00Z,Duke Blue Devils,Texas Longhorns,19,20,STATUS_IN_PROGRESS,True,2026-12-19T23:30:43Z
+401919459,ncaaw,2026-12-19T23:00Z,Merrimack Warriors,Siena Saints,12,16,STATUS_IN_PROGRESS,False,2026-12-19T23:30:43Z
 401917763,ncaaw,2026-12-20T00:30Z,Idaho State Bengals,San Francisco Dons,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
 401927021,ncaaw,2026-12-20T01:00Z,Weber State Wildcats,La Sierra Golden Eagles,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401915936,ncaaw,2026-12-20T01:30Z,UCLA Bruins,South Carolina Gamecocks,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
