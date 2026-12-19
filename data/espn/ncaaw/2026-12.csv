@@ -760,7 +760,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401920278,ncaaw,2026-12-19T02:00Z,New Mexico Lobos,UC Irvine Anteaters,69,62,STATUS_FINAL,False,2026-12-19T04:30:39Z
 401928314,ncaaw,2026-12-19T03:00Z,Idaho State Bengals,Oregon State Beavers,47,75,STATUS_FINAL,True,2026-12-19T05:00:45Z
 401917760,ncaaw,2026-12-19T05:30Z,Ball State Cardinals,San Francisco Dons,84,76,STATUS_FINAL,True,2026-12-19T08:01:12Z
-401919881,ncaaw,2026-12-19T14:00Z,Chicago State Cougars,Cleveland State Vikings,25,10,STATUS_IN_PROGRESS,True,2026-12-19T14:30:38Z
+401919881,ncaaw,2026-12-19T14:00Z,Chicago State Cougars,Cleveland State Vikings,36,32,STATUS_HALFTIME,True,2026-12-19T15:00:47Z
 401915894,ncaaw,2026-12-19T16:00Z,IU Indianapolis Jaguars,South Dakota State Jackrabbits,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
 401925629,ncaaw,2026-12-19T16:00Z,Florida International Panthers,North Carolina Central Eagles,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401911500,ncaaw,2026-12-19T17:00Z,Wofford Terriers,Gardner-Webb Runnin' Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
@@ -837,8 +837,6 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401915936,ncaaw,2026-12-20T01:30Z,UCLA Bruins,South Carolina Gamecocks,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
 401928315,ncaaw,2026-12-20T03:00Z,Ball State Cardinals,Oregon State Beavers,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
 401915937,ncaaw,2026-12-20T04:00Z,Notre Dame Fighting Irish,USC Trojans,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
-401929633,ncaaw,2026-12-20T05:00Z,TBD,TBD,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
-401929634,ncaaw,2026-12-20T05:00Z,TBD,TBD,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401929639,ncaaw,2026-12-20T05:00Z,TBD,TBD,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401929640,ncaaw,2026-12-20T05:00Z,TBD,TBD,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401926956,ncaaw,2026-12-20T14:00Z,Eastern Washington Eagles,Cleveland State Vikings,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
@@ -883,6 +881,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401926039,ncaaw,2026-12-20T19:00Z,Florida Atlantic Owls,Kent State Golden Flashes,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401927044,ncaaw,2026-12-20T19:00Z,Jacksonville State Gamecocks,Presbyterian Blue Hose,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401929169,ncaaw,2026-12-20T19:00Z,Eastern Michigan Eagles,Defiance Yellow Jackets,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
+401929633,ncaaw,2026-12-20T19:00Z,TBD,TBD,0,0,STATUS_SCHEDULED,True,2026-12-19T15:00:47Z
 401913841,ncaaw,2026-12-20T20:00Z,Rice Owls,Prairie View A&M Lady Panthers,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401922353,ncaaw,2026-12-20T20:00Z,Murray State Racers,Bradley Braves,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401922354,ncaaw,2026-12-20T20:00Z,Northern Iowa Panthers,Evansville Purple Aces,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
@@ -905,6 +904,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921602,ncaaw,2026-12-20T21:00Z,Sacramento State Hornets,Simpson (CA) Red Hawks,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401923192,ncaaw,2026-12-20T21:00Z,Pepperdine Waves,Hawai'i Rainbow Wahine,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401928246,ncaaw,2026-12-20T21:00Z,Boise State Broncos,UC Riverside Highlanders,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
+401929634,ncaaw,2026-12-20T21:30Z,TBD,TBD,0,0,STATUS_SCHEDULED,True,2026-12-19T15:00:47Z
 401913014,ncaaw,2026-12-20T22:00Z,Rutgers Scarlet Knights,Lafayette Leopards,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401915938,ncaaw,2026-12-20T22:00Z,Texas Longhorns,UCLA Bruins,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401920445,ncaaw,2026-12-20T22:00Z,Fresno State Bulldogs,Texas A&M-Corpus Christi Islanders,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
