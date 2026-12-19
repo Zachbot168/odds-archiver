@@ -761,8 +761,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401928314,ncaaw,2026-12-19T03:00Z,Idaho State Bengals,Oregon State Beavers,47,75,STATUS_FINAL,True,2026-12-19T05:00:45Z
 401917760,ncaaw,2026-12-19T05:30Z,Ball State Cardinals,San Francisco Dons,84,76,STATUS_FINAL,True,2026-12-19T08:01:12Z
 401919881,ncaaw,2026-12-19T14:00Z,Chicago State Cougars,Cleveland State Vikings,58,65,STATUS_FINAL,True,2026-12-19T16:00:48Z
-401915894,ncaaw,2026-12-19T16:00Z,South Dakota State Jackrabbits,IU Indianapolis Jaguars,0,0,STATUS_SCHEDULED,True,2026-12-19T16:00:48Z
-401925629,ncaaw,2026-12-19T16:00Z,Florida International Panthers,North Carolina Central Eagles,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
+401915894,ncaaw,2026-12-19T16:00Z,South Dakota State Jackrabbits,IU Indianapolis Jaguars,28,19,STATUS_IN_PROGRESS,True,2026-12-19T16:30:42Z
+401925629,ncaaw,2026-12-19T16:00Z,Florida International Panthers,North Carolina Central Eagles,20,4,STATUS_IN_PROGRESS,False,2026-12-19T16:30:42Z
 401911500,ncaaw,2026-12-19T17:00Z,Wofford Terriers,Gardner-Webb Runnin' Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401920256,ncaaw,2026-12-19T17:00Z,Butler Bulldogs,Wright State Raiders,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
 401927102,ncaaw,2026-12-19T17:00Z,Campbell Fighting Camels,South Carolina Upstate Spartans,0,0,STATUS_SCHEDULED,False,2026-12-18T00:00:56Z
