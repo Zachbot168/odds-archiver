@@ -1,20 +1,20 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-19 07:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-19 08:15 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
 | Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R24-K@v1 | 150 | 133 | $13,008 | $853 | +6.6% | -3.18% | -3.90 | 35% | -3.18% | 29% of 136 | interim |
-| GAP24-K@v1 | 84 | 71 | $7,100 | $474 | +6.7% | -4.43% | -4.31 | 29% | -4.43% | 21% of 75 | interim |
+| R24-K@v1 | 150 | 134 | $13,108 | $753 | +5.7% | -3.18% | -3.90 | 35% | -3.18% | 29% of 136 | interim |
+| GAP24-K@v1 | 84 | 72 | $7,200 | $374 | +5.2% | -4.43% | -4.31 | 29% | -4.43% | 21% of 75 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 128 | 112 | $10,462 | $848 | +8.1% | -3.22% | -3.55 | 35% | -3.22% | 25% of 116 | interim |
-| LG24-K@v2 | 55 | 46 | $4,600 | $825 | +17.9% | -2.32% | -1.73 | 43% | -2.32% | 22% of 49 | interim |
+| R24-K@v2 | 128 | 113 | $10,562 | $748 | +7.1% | -3.22% | -3.55 | 35% | -3.22% | 25% of 116 | interim |
+| LG24-K@v2 | 55 | 47 | $4,700 | $725 | +15.4% | -2.32% | -1.73 | 43% | -2.32% | 22% of 49 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
-| LG12-K@v2 | 60 | 50 | $5,000 | $-82 | -1.6% | -2.04% | -1.85 | 46% | -2.04% | 28% of 54 | interim |
+| LG12-K@v2 | 61 | 51 | $5,100 | $-182 | -3.6% | -2.04% | -1.85 | 46% | -2.04% | 27% of 55 | interim |
 
 ## Kalshi rules with the stake capped at the size shown at the ask (live decisions only)
 
@@ -54,7 +54,7 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | v1 | 24h | live | stale_ratings | 7 |
 | v2 | 12h | history | ok | 27 |
 | v2 | 12h | live | no_valid_quote | 65 |
-| v2 | 12h | live | ok | 318 |
+| v2 | 12h | live | ok | 324 |
 | v2 | 24h | history | ok | 38 |
 | v2 | 24h | live | no_valid_quote | 37 |
 | v2 | 24h | live | ok | 341 |
