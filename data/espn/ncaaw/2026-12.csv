@@ -753,12 +753,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401915969,ncaaw,2026-12-19T00:30Z,SMU Mustangs,Coppin State Eagles,78,48,STATUS_FINAL,False,2026-12-19T02:30:39Z
 401923439,ncaaw,2026-12-19T00:30Z,North Texas Mean Green,Alcorn State Lady Braves,78,48,STATUS_FINAL,False,2026-12-19T03:00:56Z
 401917759,ncaaw,2026-12-19T01:00Z,Pacific Tigers,Nevada Wolf Pack,64,55,STATUS_FINAL,False,2026-12-19T03:00:56Z
-401918837,ncaaw,2026-12-19T01:30Z,Vanderbilt Commodores,Belmont Bruins,68,32,STATUS_IN_PROGRESS,True,2026-12-19T03:00:56Z
-401921527,ncaaw,2026-12-19T01:30Z,Southern Utah Thunderbirds,Cal State Fullerton Titans,59,47,STATUS_IN_PROGRESS,False,2026-12-19T03:00:56Z
-401917758,ncaaw,2026-12-19T02:00Z,Seattle U Redhawks,Portland State Vikings,47,29,STATUS_HALFTIME,False,2026-12-19T03:00:56Z
-401920249,ncaaw,2026-12-19T02:00Z,Pepperdine Waves,Air Force Falcons,36,23,STATUS_IN_PROGRESS,False,2026-12-19T03:00:56Z
-401920278,ncaaw,2026-12-19T02:00Z,New Mexico Lobos,UC Irvine Anteaters,30,31,STATUS_HALFTIME,False,2026-12-19T03:00:56Z
-401928314,ncaaw,2026-12-19T03:00Z,Idaho State Bengals,Oregon State Beavers,0,0,STATUS_SCHEDULED,True,2026-12-17T00:00:50Z
+401918837,ncaaw,2026-12-19T01:30Z,Vanderbilt Commodores,Belmont Bruins,85,52,STATUS_FINAL,True,2026-12-19T03:30:59Z
+401921527,ncaaw,2026-12-19T01:30Z,Southern Utah Thunderbirds,Cal State Fullerton Titans,73,67,STATUS_IN_PROGRESS,False,2026-12-19T03:30:59Z
+401917758,ncaaw,2026-12-19T02:00Z,Seattle U Redhawks,Portland State Vikings,72,56,STATUS_IN_PROGRESS,False,2026-12-19T03:30:59Z
+401920249,ncaaw,2026-12-19T02:00Z,Pepperdine Waves,Air Force Falcons,57,42,STATUS_IN_PROGRESS,False,2026-12-19T03:30:59Z
+401920278,ncaaw,2026-12-19T02:00Z,New Mexico Lobos,UC Irvine Anteaters,46,45,STATUS_IN_PROGRESS,False,2026-12-19T03:30:59Z
+401928314,ncaaw,2026-12-19T03:00Z,Idaho State Bengals,Oregon State Beavers,14,23,STATUS_IN_PROGRESS,True,2026-12-19T03:30:59Z
 401917760,ncaaw,2026-12-19T05:30Z,Ball State Cardinals,San Francisco Dons,0,0,STATUS_SCHEDULED,True,2026-12-17T00:00:50Z
 401919881,ncaaw,2026-12-19T14:00Z,Chicago State Cougars,Cleveland State Vikings,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
 401915894,ncaaw,2026-12-19T16:00Z,IU Indianapolis Jaguars,South Dakota State Jackrabbits,0,0,STATUS_SCHEDULED,True,2026-12-18T00:00:56Z
