@@ -1,17 +1,17 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-19 01:28 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-19 03:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
 | Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R24-K@v1 | 150 | 129 | $12,608 | $782 | +6.2% | -3.10% | -3.73 | 36% | -3.10% | 29% of 136 | interim |
-| GAP24-K@v1 | 84 | 69 | $6,900 | $328 | +4.8% | -4.34% | -4.18 | 29% | -4.34% | 21% of 75 | interim |
+| R24-K@v1 | 150 | 132 | $12,908 | $827 | +6.4% | -3.18% | -3.86 | 35% | -3.18% | 29% of 136 | interim |
+| GAP24-K@v1 | 84 | 71 | $7,100 | $474 | +6.7% | -4.43% | -4.31 | 29% | -4.43% | 21% of 75 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 128 | 108 | $10,128 | $710 | +7.0% | -3.13% | -3.37 | 36% | -3.13% | 25% of 116 | interim |
-| LG24-K@v2 | 55 | 45 | $4,500 | $720 | +16.0% | -2.13% | -1.57 | 44% | -2.13% | 22% of 49 | interim |
+| R24-K@v2 | 128 | 111 | $10,362 | $822 | +7.9% | -3.22% | -3.52 | 36% | -3.22% | 25% of 116 | interim |
+| LG24-K@v2 | 55 | 46 | $4,600 | $825 | +17.9% | -2.32% | -1.73 | 43% | -2.32% | 22% of 49 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG12-K@v2 | 51 | 50 | $5,000 | $-82 | -1.6% | -2.04% | -1.85 | 46% | -2.04% | 24% of 45 | interim |
@@ -22,27 +22,27 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 
 | Rule | Live bets settled | Full staked | Capped staked | Capped profit | Capped return | CLV, dollar-weighted (capped) |
 |---|---|---|---|---|---|---|
-| R24-K@v1 | 114 | $11,165 | $4,459.68 | $476.16 | +10.7% | -0.99% |
-| GAP24-K@v1 | 59 | $5,900 | $2,035.58 | $305.91 | +15.0% | -2.31% |
-| R24-K@v2 | 95 | $9,015 | $3,361.87 | $385.17 | +11.5% | -0.91% |
-| LG24-K@v2 | 39 | $3,900 | $1,398.61 | $239.84 | +17.1% | +0.91% |
+| R24-K@v1 | 116 | $11,365 | $4,504.63 | $433.21 | +9.6% | -1.03% |
+| GAP24-K@v1 | 60 | $6,000 | $2,036.55 | $306.94 | +15.1% | -2.32% |
+| R24-K@v2 | 97 | $9,149 | $3,396.35 | $352.68 | +10.4% | -0.96% |
+| LG24-K@v2 | 40 | $4,000 | $1,399.59 | $240.87 | +17.2% | +0.90% |
 | LG12-K@v2 | 44 | $4,400 | $1,982.67 | $-176.90 | -8.9% | -4.50% |
 
 ## Kalshi rules split by spread at the decision (tight = 2 cents or less)
 
 | Rule | Tight: bets, CLV, t | Wide: bets, CLV, t |
 |---|---|---|
-| R24-K@v1 | 34, -2.32%, t -1.12 | 94, -3.39%, t -3.95 |
-| GAP24-K@v1 | 20, -2.53%, t -1.24 | 48, -5.09%, t -4.25 |
-| R24-K@v2 | 31, -1.18%, t -0.59 | 76, -3.92%, t -3.84 |
-| LG24-K@v2 | 14, -2.85%, t -0.93 | 31, -1.80%, t -1.26 |
+| R24-K@v1 | 35, -2.56%, t -1.26 | 95, -3.40%, t -4.01 |
+| GAP24-K@v1 | 21, -2.93%, t -1.48 | 48, -5.09%, t -4.25 |
+| R24-K@v2 | 32, -1.48%, t -0.76 | 77, -3.94%, t -3.90 |
+| LG24-K@v2 | 15, -3.38%, t -1.16 | 31, -1.80%, t -1.26 |
 | LG12-K@v2 | 38, -3.15%, t -2.52 | 12, +1.46%, t 0.70 |
 
 ## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)
 
-- v1 at 24h: 343 games, slope 0.10 (t 2.9), price moved toward the model in 54%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 24h: 343 games, slope 0.27 (t 5.6), price moved toward the model in 56%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 12h: 343 games, slope 0.14 (t 3.5), price moved toward the model in 53%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v1 at 24h: 348 games, slope 0.09 (t 2.8), price moved toward the model in 54%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 24h: 348 games, slope 0.25 (t 5.3), price moved toward the model in 55%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 12h: 348 games, slope 0.13 (t 3.3), price moved toward the model in 52%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
 
@@ -51,13 +51,13 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | v1 | 24h | history | ok | 38 |
 | v1 | 24h | live | no_valid_quote | 37 |
 | v1 | 24h | live | ok | 341 |
-| v1 | 24h | live | stale_ratings | 6 |
+| v1 | 24h | live | stale_ratings | 7 |
 | v2 | 12h | history | ok | 27 |
 | v2 | 12h | live | no_valid_quote | 60 |
-| v2 | 12h | live | ok | 285 |
+| v2 | 12h | live | ok | 287 |
 | v2 | 24h | history | ok | 38 |
 | v2 | 24h | live | no_valid_quote | 37 |
 | v2 | 24h | live | ok | 341 |
-| v2 | 24h | live | stale_ratings | 6 |
+| v2 | 24h | live | stale_ratings | 7 |
 
 Columns and method: `paper/README.md`. Raw logs: `paper/log/`.
