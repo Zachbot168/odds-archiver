@@ -838,10 +838,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401928315,ncaaw,2026-12-20T03:00Z,Ball State Cardinals,Oregon State Beavers,46,60,STATUS_FINAL,True,2026-12-20T05:00:42Z
 401915937,ncaaw,2026-12-20T04:12Z,Notre Dame Fighting Irish,USC Trojans,75,86,STATUS_FINAL,True,2026-12-20T06:30:45Z
 401926956,ncaaw,2026-12-20T14:00Z,Eastern Washington Eagles,Cleveland State Vikings,54,39,STATUS_FINAL,True,2026-12-20T16:00:57Z
-401915895,ncaaw,2026-12-20T16:00Z,Saint Louis Billikens,North Dakota State Bison,0,0,STATUS_SCHEDULED,True,2026-12-20T16:00:57Z
-401918914,ncaaw,2026-12-20T16:00Z,Minnesota Golden Gophers,Grambling Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
-401919946,ncaaw,2026-12-20T16:00Z,Robert Morris Colonials,Mercyhurst Lakers,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
-401918590,ncaaw,2026-12-20T16:30Z,Bethune-Cookman Wildcats,Towson Tigers,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
+401915895,ncaaw,2026-12-20T16:00Z,Saint Louis Billikens,North Dakota State Bison,23,31,STATUS_IN_PROGRESS,True,2026-12-20T16:30:42Z
+401918914,ncaaw,2026-12-20T16:00Z,Minnesota Golden Gophers,Grambling Lady Tigers,49,14,STATUS_IN_PROGRESS,False,2026-12-20T16:30:42Z
+401919946,ncaaw,2026-12-20T16:00Z,Robert Morris Colonials,Mercyhurst Lakers,17,18,STATUS_IN_PROGRESS,False,2026-12-20T16:30:42Z
+401918590,ncaaw,2026-12-20T16:30Z,Bethune-Cookman Wildcats,Towson Tigers,2,2,STATUS_IN_PROGRESS,True,2026-12-20T16:30:42Z
 401906900,ncaaw,2026-12-20T17:00Z,Florida Gators,Charleston Southern Buccaneers,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401911752,ncaaw,2026-12-20T17:00Z,Penn State Lady Lions,Fordham Rams,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401913703,ncaaw,2026-12-20T17:00Z,Charleston Cougars,Richmond Spiders,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
@@ -850,9 +850,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401913925,ncaaw,2026-12-20T17:00Z,Harvard Crimson,UC Davis Aggies,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401918792,ncaaw,2026-12-20T17:00Z,Wisconsin Badgers,Omaha Mavericks,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401920146,ncaaw,2026-12-20T17:00Z,Saint Joseph's Hawks,Holy Cross Crusaders,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
-401927051,ncaaw,2026-12-20T17:00Z,SIU Edwardsville Cougars,North Florida Ospreys,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
+401927051,ncaaw,2026-12-20T17:00Z,North Florida Ospreys,SIU Edwardsville Cougars,0,0,STATUS_SCHEDULED,True,2026-12-20T16:30:42Z
 401929142,ncaaw,2026-12-20T17:00Z,Akron Zips,Lake Erie Storm,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
-401929639,ncaaw,2026-12-20T17:00Z,Arkansas-Pine Bluff Golden Lions,Stonehill Skyhawks,0,0,STATUS_SCHEDULED,True,2026-12-19T23:25:17Z
+401929639,ncaaw,2026-12-20T17:00Z,Stonehill Skyhawks,Arkansas-Pine Bluff Golden Lions,0,0,STATUS_SCHEDULED,True,2026-12-20T16:30:42Z
 401911786,ncaaw,2026-12-20T18:00Z,LSU Tigers,UConn Huskies,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401913001,ncaaw,2026-12-20T18:00Z,Alabama Crimson Tide,Chattanooga Mocs,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
 401913713,ncaaw,2026-12-20T18:00Z,Indiana Hoosiers,Florida State Seminoles,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
