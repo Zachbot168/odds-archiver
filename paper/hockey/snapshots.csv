@@ -1999,3 +1999,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-19T16:30:56Z,icehockey_sweden_hockey_league,0e7e13e53fc240803b95aa5d309c7a08,2026-12-19T17:00:00Z,Malmö Redhawks,Skellefteå AIK,0.5,pinnacle,A,1.75,1.75,2026-12-19T16:30:54Z,archiver
 2026-12-19T16:30:56Z,icehockey_sweden_hockey_league,0e7e13e53fc240803b95aa5d309c7a08,2026-12-19T17:00:00Z,Malmö Redhawks,Skellefteå AIK,0.5,draftkings,H,2.1,2.1,2026-12-19T16:30:41Z,archiver
 2026-12-19T16:30:56Z,icehockey_sweden_hockey_league,0e7e13e53fc240803b95aa5d309c7a08,2026-12-19T17:00:00Z,Malmö Redhawks,Skellefteå AIK,0.5,draftkings,A,1.77,1.77,2026-12-19T16:30:41Z,archiver
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,pinnacle,H,2.48,2.48,2026-12-20T07:00:42Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,pinnacle,A,1.53,1.53,2026-12-20T07:00:42Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,espnbet,H,2.35,2.35,2026-12-20T07:00:04Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,espnbet,A,1.59,1.59,2026-12-20T07:00:04Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,hardrockbet,H,2.35,2.35,2026-12-20T07:00:50Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,hardrockbet,A,1.57,1.57,2026-12-20T07:00:50Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,draftkings,H,2.45,2.45,2026-12-20T07:00:04Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,draftkings,A,1.57,1.57,2026-12-20T07:00:04Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,betrivers,H,2.43,2.43,2026-12-20T07:00:57Z,own
+2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,betrivers,A,1.56,1.56,2026-12-20T07:00:57Z,own
