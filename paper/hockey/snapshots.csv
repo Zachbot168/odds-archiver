@@ -2019,3 +2019,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,draftkings,A,1.46,1.46,2026-12-20T11:00:48Z,own
 2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,betrivers,H,2.5,2.5,2026-12-20T11:01:01Z,own
 2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,betrivers,A,1.53,1.53,2026-12-20T11:01:01Z,own
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,pinnacle,H,2.69,2.69,2026-12-20T12:30:46Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,pinnacle,A,1.47,1.47,2026-12-20T12:30:46Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,espnbet,H,2.5,2.5,2026-12-20T12:30:13Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,espnbet,A,1.53,1.53,2026-12-20T12:30:13Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,hardrockbet,H,2.5,2.5,2026-12-20T12:29:58Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,hardrockbet,A,1.51,1.51,2026-12-20T12:29:58Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,draftkings,H,2.6,2.6,2026-12-20T12:30:29Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,draftkings,A,1.52,1.52,2026-12-20T12:30:29Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,betrivers,H,2.5,2.5,2026-12-20T12:30:15Z,archiver
+2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,betrivers,A,1.53,1.53,2026-12-20T12:30:15Z,archiver
