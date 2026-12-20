@@ -836,7 +836,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401927021,ncaaw,2026-12-20T01:00Z,Weber State Wildcats,La Sierra Golden Eagles,86,31,STATUS_FINAL,False,2026-12-20T03:00:55Z
 401915936,ncaaw,2026-12-20T01:30Z,UCLA Bruins,South Carolina Gamecocks,65,80,STATUS_FINAL,True,2026-12-20T04:00:58Z
 401928315,ncaaw,2026-12-20T03:00Z,Ball State Cardinals,Oregon State Beavers,46,60,STATUS_FINAL,True,2026-12-20T05:00:42Z
-401915937,ncaaw,2026-12-20T04:12Z,Notre Dame Fighting Irish,USC Trojans,41,52,STATUS_IN_PROGRESS,True,2026-12-20T05:30:38Z
+401915937,ncaaw,2026-12-20T04:12Z,Notre Dame Fighting Irish,USC Trojans,63,69,STATUS_IN_PROGRESS,True,2026-12-20T06:00:43Z
 401926956,ncaaw,2026-12-20T14:00Z,Eastern Washington Eagles,Cleveland State Vikings,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401915895,ncaaw,2026-12-20T16:00Z,North Dakota State Bison,Saint Louis Billikens,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401918914,ncaaw,2026-12-20T16:00Z,Minnesota Golden Gophers,Grambling Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
