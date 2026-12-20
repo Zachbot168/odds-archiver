@@ -2009,3 +2009,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,draftkings,A,1.57,1.57,2026-12-20T07:00:04Z,own
 2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,betrivers,H,2.43,2.43,2026-12-20T07:00:57Z,own
 2026-12-20T07:01:02Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,6,betrivers,A,1.56,1.56,2026-12-20T07:00:57Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,pinnacle,H,2.73,2.73,2026-12-20T11:01:17Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,pinnacle,A,1.46,1.46,2026-12-20T11:01:17Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,espnbet,H,2.5,2.5,2026-12-20T11:01:10Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,espnbet,A,1.53,1.53,2026-12-20T11:01:10Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,hardrockbet,H,2.5,2.5,2026-12-20T11:00:56Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,hardrockbet,A,1.51,1.51,2026-12-20T11:00:56Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,draftkings,H,2.8,2.8,2026-12-20T11:00:48Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,draftkings,A,1.46,1.46,2026-12-20T11:00:48Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,betrivers,H,2.5,2.5,2026-12-20T11:01:01Z,own
+2026-12-20T11:01:17Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,2,betrivers,A,1.53,1.53,2026-12-20T11:01:01Z,own
