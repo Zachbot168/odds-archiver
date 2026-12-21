@@ -2039,3 +2039,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,draftkings,A,2.42,2.42,2026-12-21T10:00:59Z,own
 2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,betrivers,H,1.64,1.64,2026-12-21T10:00:36Z,own
 2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,betrivers,A,2.28,2.28,2026-12-21T10:00:36Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,pinnacle,H,2.54,2.54,2026-12-21T10:30:49Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,pinnacle,A,1.51,1.51,2026-12-21T10:30:49Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,espnbet,H,2.4,2.4,2026-12-21T10:30:58Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,espnbet,A,1.56,1.56,2026-12-21T10:30:58Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,hardrockbet,H,2.45,2.45,2026-12-21T10:30:05Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,hardrockbet,A,1.53,1.53,2026-12-21T10:30:05Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,draftkings,H,2.6,2.6,2026-12-21T10:30:48Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,draftkings,A,1.52,1.52,2026-12-21T10:30:48Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,betrivers,H,2.65,2.65,2026-12-21T10:30:58Z,own
+2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,betrivers,A,1.48,1.48,2026-12-21T10:30:58Z,own
