@@ -2029,3 +2029,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,draftkings,A,1.52,1.52,2026-12-20T12:30:29Z,archiver
 2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,betrivers,H,2.5,2.5,2026-12-20T12:30:15Z,archiver
 2026-12-20T12:30:54Z,icehockey_liiga,2478ce810c69ebc65d9d6bfaca0d8d1c,2026-12-20T13:00:00Z,Jokerit,SaiPa,0.5,betrivers,A,1.53,1.53,2026-12-20T12:30:15Z,archiver
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,pinnacle,H,1.62,1.62,2026-12-21T10:00:47Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,pinnacle,A,2.29,2.29,2026-12-21T10:00:47Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,espnbet,H,1.67,1.67,2026-12-21T10:00:36Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,espnbet,A,2.2,2.2,2026-12-21T10:00:36Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,hardrockbet,H,1.65,1.65,2026-12-21T10:00:39Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,hardrockbet,A,2.2,2.2,2026-12-21T10:00:39Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,draftkings,H,1.59,1.59,2026-12-21T10:00:59Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,draftkings,A,2.42,2.42,2026-12-21T10:00:59Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,betrivers,H,1.64,1.64,2026-12-21T10:00:36Z,own
+2026-12-21T10:01:14Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,6,betrivers,A,2.28,2.28,2026-12-21T10:00:36Z,own
