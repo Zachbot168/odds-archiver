@@ -948,15 +948,15 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918591,ncaaw,2026-12-21T19:00Z,Bethune-Cookman Wildcats,Longwood Lancers,65,59,STATUS_FINAL,True,2026-12-21T21:31:04Z
 401918653,ncaaw,2026-12-21T19:00Z,Oklahoma Sooners,UL Monroe Warhawks,96,49,STATUS_FINAL,False,2026-12-21T21:31:04Z
 401919539,ncaaw,2026-12-21T19:00Z,Bucknell Bison,Delaware Blue Hens,46,55,STATUS_FINAL,False,2026-12-21T21:00:51Z
-401913002,ncaaw,2026-12-21T20:00Z,Alabama Crimson Tide,Coastal Carolina Chanticleers,64,43,STATUS_IN_PROGRESS,False,2026-12-21T21:31:04Z
-401922863,ncaaw,2026-12-21T20:00Z,Arizona State Sun Devils,Utah Utes,50,49,STATUS_IN_PROGRESS,False,2026-12-21T21:31:04Z
-401927016,ncaaw,2026-12-21T20:00Z,Utah Tech Trailblazers,La Sierra Golden Eagles,93,36,STATUS_IN_PROGRESS,False,2026-12-21T21:31:04Z
-401915900,ncaaw,2026-12-21T20:30Z,Saint Louis Billikens,San Diego State Aztecs,34,32,STATUS_HALFTIME,True,2026-12-21T21:31:04Z
-401906100,ncaaw,2026-12-21T21:00Z,North Carolina Tar Heels,Norfolk State Spartans,34,18,STATUS_IN_PROGRESS,False,2026-12-21T21:31:04Z
-401916200,ncaaw,2026-12-21T21:00Z,Rider Broncs,Niagara Purple Eagles,19,14,STATUS_IN_PROGRESS,False,2026-12-21T21:31:04Z
-401917767,ncaaw,2026-12-21T21:00Z,Santa Clara Broncos,Montana State Bobcats,17,16,STATUS_IN_PROGRESS,False,2026-12-21T21:31:04Z
-401917768,ncaaw,2026-12-21T21:00Z,San Diego Toreros,San José State Spartans,13,21,STATUS_IN_PROGRESS,False,2026-12-21T21:31:04Z
-401923741,ncaaw,2026-12-21T21:00Z,Tulsa Golden Hurricane,Auburn Tigers,26,20,STATUS_IN_PROGRESS,True,2026-12-21T21:31:04Z
+401913002,ncaaw,2026-12-21T20:00Z,Alabama Crimson Tide,Coastal Carolina Chanticleers,89,52,STATUS_FINAL,False,2026-12-21T22:00:46Z
+401922863,ncaaw,2026-12-21T20:00Z,Arizona State Sun Devils,Utah Utes,63,56,STATUS_FINAL,False,2026-12-21T22:00:46Z
+401927016,ncaaw,2026-12-21T20:00Z,Utah Tech Trailblazers,La Sierra Golden Eagles,107,46,STATUS_FINAL,False,2026-12-21T22:00:46Z
+401915900,ncaaw,2026-12-21T20:30Z,Saint Louis Billikens,San Diego State Aztecs,46,53,STATUS_IN_PROGRESS,True,2026-12-21T22:00:46Z
+401906100,ncaaw,2026-12-21T21:00Z,North Carolina Tar Heels,Norfolk State Spartans,52,31,STATUS_IN_PROGRESS,False,2026-12-21T22:00:46Z
+401916200,ncaaw,2026-12-21T21:00Z,Rider Broncs,Niagara Purple Eagles,32,24,STATUS_HALFTIME,False,2026-12-21T22:00:46Z
+401917767,ncaaw,2026-12-21T21:00Z,Santa Clara Broncos,Montana State Bobcats,29,30,STATUS_HALFTIME,False,2026-12-21T22:00:46Z
+401917768,ncaaw,2026-12-21T21:00Z,San Diego Toreros,San José State Spartans,26,34,STATUS_HALFTIME,False,2026-12-21T22:00:46Z
+401923741,ncaaw,2026-12-21T21:00Z,Tulsa Golden Hurricane,Auburn Tigers,44,29,STATUS_HALFTIME,True,2026-12-21T22:00:46Z
 401917765,ncaaw,2026-12-21T22:00Z,Idaho Vandals,Seattle U Redhawks,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
 401927842,ncaaw,2026-12-21T22:00Z,Long Beach State Beach,Northern Arizona Lumberjacks,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
 401911667,ncaaw,2026-12-21T23:00Z,Bryant Bulldogs,Brown Bears,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
