@@ -2811,3 +2811,47 @@ basketball_wncaab,1ae6b51273bc569ef37cca1d58a038cc,2026-12-21T03:00:00Z,USC Troj
 basketball_wncaab,1ae6b51273bc569ef37cca1d58a038cc,2026-12-21T03:00:00Z,USC Trojans,Duke Blue Devils,espnbet,h2h,USC Trojans,,1.42,2026-12-21T02:30:31Z,2026-12-21T02:31:08Z,close
 basketball_wncaab,1ae6b51273bc569ef37cca1d58a038cc,2026-12-21T03:00:00Z,USC Trojans,Duke Blue Devils,hardrockbet,h2h,Duke Blue Devils,,3.0,2026-12-21T02:30:15Z,2026-12-21T02:31:08Z,close
 basketball_wncaab,1ae6b51273bc569ef37cca1d58a038cc,2026-12-21T03:00:00Z,USC Trojans,Duke Blue Devils,hardrockbet,h2h,USC Trojans,,1.38,2026-12-21T02:30:15Z,2026-12-21T02:31:08Z,close
+basketball_wncaab,67edc4a35c3e5b0916f5cca147e7cf40,2026-12-21T17:00:00Z,Michigan Wolverines,Detroit Mercy Titans,kalshi,h2h,Detroit Mercy Titans,,100.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,67edc4a35c3e5b0916f5cca147e7cf40,2026-12-21T17:00:00Z,Michigan Wolverines,Detroit Mercy Titans,kalshi,h2h,Michigan Wolverines,,1.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,0f90f088503349c1785264ed6b2a1091,2026-12-21T17:00:00Z,Virginia Tech Hokies,Radford Highlanders,kalshi,h2h,Radford Highlanders,,100.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,0f90f088503349c1785264ed6b2a1091,2026-12-21T17:00:00Z,Virginia Tech Hokies,Radford Highlanders,kalshi,h2h,Virginia Tech Hokies,,1.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,0f90f088503349c1785264ed6b2a1091,2026-12-21T17:00:00Z,Virginia Tech Hokies,Radford Highlanders,novig,h2h,Radford Highlanders,,52.63,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,0f90f088503349c1785264ed6b2a1091,2026-12-21T17:00:00Z,Virginia Tech Hokies,Radford Highlanders,novig,h2h,Virginia Tech Hokies,,1.0,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,06e2a806096dc2752dec18f4b9528e75,2026-12-21T18:00:00Z,Vanderbilt Commodores,Tennessee St Tigers,kalshi,h2h,Tennessee St Tigers,,100.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,06e2a806096dc2752dec18f4b9528e75,2026-12-21T18:00:00Z,Vanderbilt Commodores,Tennessee St Tigers,kalshi,h2h,Vanderbilt Commodores,,1.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,fanduel,h2h,Ole Miss Rebels,,1.2,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,fanduel,h2h,South Dakota St Jackrabbits,,4.6,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,kalshi,h2h,Ole Miss Rebels,,1.22,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,kalshi,h2h,South Dakota St Jackrabbits,,5.26,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,novig,h2h,Ole Miss Rebels,,1.2,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,novig,h2h,South Dakota St Jackrabbits,,5.0,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,draftkings,h2h,Ole Miss Rebels,,1.21,2026-12-21T14:00:07Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,draftkings,h2h,South Dakota St Jackrabbits,,4.6,2026-12-21T14:00:07Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,betrivers,h2h,Ole Miss Rebels,,1.19,2026-12-21T14:00:57Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,betrivers,h2h,South Dakota St Jackrabbits,,4.4,2026-12-21T14:00:57Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,hardrockbet,h2h,Ole Miss Rebels,,1.2,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,6e1ff6b53947dac7046d6f1518d24486,2026-12-21T18:15:00Z,Ole Miss Rebels,South Dakota St Jackrabbits,hardrockbet,h2h,South Dakota St Jackrabbits,,4.5,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,0bbf5be4cbf2b8a2c74a479a84d9012e,2026-12-21T19:00:00Z,Tennessee Volunteers,Morehead St Eagles,kalshi,h2h,Morehead St Eagles,,100.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,0bbf5be4cbf2b8a2c74a479a84d9012e,2026-12-21T19:00:00Z,Tennessee Volunteers,Morehead St Eagles,kalshi,h2h,Tennessee Volunteers,,1.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,771fe93e2bff73d7fe520b79dcd80417,2026-12-21T19:00:00Z,Oklahoma Sooners,UL Monroe Warhawks,kalshi,h2h,Oklahoma Sooners,,1.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,771fe93e2bff73d7fe520b79dcd80417,2026-12-21T19:00:00Z,Oklahoma Sooners,UL Monroe Warhawks,kalshi,h2h,UL Monroe Warhawks,,100.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,draftkings,h2h,Arizona St Sun Devils,,1.34,2026-12-21T14:00:07Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,draftkings,h2h,Utah Utes,,3.4,2026-12-21T14:00:07Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,kalshi,h2h,Arizona St Sun Devils,,1.35,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,kalshi,h2h,Utah Utes,,3.7,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,novig,h2h,Arizona St Sun Devils,,1.36,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,novig,h2h,Utah Utes,,3.57,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,fanduel,h2h,Arizona St Sun Devils,,1.38,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,fanduel,h2h,Utah Utes,,3.1,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,betmgm,h2h,Arizona St Sun Devils,,1.33,2026-12-21T14:00:34Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,2663efe14a947708ff7f5de4992d3b4c,2026-12-21T20:00:00Z,Arizona St Sun Devils,Utah Utes,betmgm,h2h,Utah Utes,,3.4,2026-12-21T14:00:34Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,28a086964372984431842440b1b80bfc,2026-12-21T21:00:00Z,North Carolina Tar Heels,Norfolk St Spartans,kalshi,h2h,Norfolk St Spartans,,100.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,28a086964372984431842440b1b80bfc,2026-12-21T21:00:00Z,North Carolina Tar Heels,Norfolk St Spartans,kalshi,h2h,North Carolina Tar Heels,,1.0,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,c63353dea51b746feb7e52ad7a201d33,2026-12-22T01:00:00Z,Houston Cougars,Baylor Bears,draftkings,h2h,Baylor Bears,,1.07,2026-12-21T14:00:07Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,c63353dea51b746feb7e52ad7a201d33,2026-12-22T01:00:00Z,Houston Cougars,Baylor Bears,draftkings,h2h,Houston Cougars,,9.5,2026-12-21T14:00:07Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,c63353dea51b746feb7e52ad7a201d33,2026-12-22T01:00:00Z,Houston Cougars,Baylor Bears,kalshi,h2h,Baylor Bears,,1.08,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,c63353dea51b746feb7e52ad7a201d33,2026-12-22T01:00:00Z,Houston Cougars,Baylor Bears,kalshi,h2h,Houston Cougars,,12.5,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,c63353dea51b746feb7e52ad7a201d33,2026-12-22T01:00:00Z,Houston Cougars,Baylor Bears,novig,h2h,Baylor Bears,,1.06,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,c63353dea51b746feb7e52ad7a201d33,2026-12-22T01:00:00Z,Houston Cougars,Baylor Bears,novig,h2h,Houston Cougars,,11.11,2026-12-21T14:00:39Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,c63353dea51b746feb7e52ad7a201d33,2026-12-22T01:00:00Z,Houston Cougars,Baylor Bears,fanduel,h2h,Baylor Bears,,1.04,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early
+basketball_wncaab,c63353dea51b746feb7e52ad7a201d33,2026-12-22T01:00:00Z,Houston Cougars,Baylor Bears,fanduel,h2h,Houston Cougars,,10.8,2026-12-21T14:00:58Z,2026-12-21T14:01:11Z,early

@@ -2049,3 +2049,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,draftkings,A,1.52,1.52,2026-12-21T10:30:48Z,own
 2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,betrivers,H,2.65,2.65,2026-12-21T10:30:58Z,own
 2026-12-21T10:30:59Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,6,betrivers,A,1.48,1.48,2026-12-21T10:30:58Z,own
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,pinnacle,H,1.68,1.68,2026-12-21T14:00:59Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,pinnacle,A,2.2,2.2,2026-12-21T14:00:59Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,espnbet,H,1.67,1.67,2026-12-21T14:00:28Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,espnbet,A,2.2,2.2,2026-12-21T14:00:28Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,hardrockbet,H,1.65,1.65,2026-12-21T14:00:30Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,hardrockbet,A,2.2,2.2,2026-12-21T14:00:30Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,draftkings,H,1.6,1.6,2026-12-21T14:00:10Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,draftkings,A,2.4,2.4,2026-12-21T14:00:10Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,betrivers,H,1.71,1.71,2026-12-21T14:00:28Z,archiver
+2026-12-21T14:01:12Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,2,betrivers,A,2.14,2.14,2026-12-21T14:00:28Z,archiver
