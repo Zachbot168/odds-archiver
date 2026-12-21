@@ -918,9 +918,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401919973,ncaaw,2026-12-21T01:30Z,Iowa Hawkeyes,Northern Illinois Huskies,83,46,STATUS_FINAL,False,2026-12-21T03:31:03Z
 401913871,ncaaw,2026-12-21T02:00Z,Auburn Tigers,South Florida Bulls,65,75,STATUS_FINAL,True,2026-12-21T04:30:40Z
 401915940,ncaaw,2026-12-21T03:00Z,USC Trojans,Duke Blue Devils,82,75,STATUS_FINAL,True,2026-12-21T05:30:46Z
-401915898,ncaaw,2026-12-21T16:00Z,Temple Owls,North Dakota State Bison,0,0,STATUS_SCHEDULED,True,2026-12-20T00:01:02Z
+401915898,ncaaw,2026-12-21T16:00Z,North Dakota State Bison,Temple Owls,0,0,STATUS_SCHEDULED,True,2026-12-21T16:00:50Z
 401916217,ncaaw,2026-12-21T16:00Z,Siena Saints,Quinnipiac Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
-401925999,ncaaw,2026-12-21T16:00Z,Saint Francis Red Wolves,Binghamton Bearcats,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
+401925999,ncaaw,2026-12-21T16:00Z,Saint Francis Red Wolves,Binghamton Bearcats,0,2,STATUS_IN_PROGRESS,False,2026-12-21T16:00:50Z
 401929630,ncaaw,2026-12-21T16:00Z,Hofstra Pride,Delaware State Hornets,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
 401930117,ncaaw,2026-12-21T16:00Z,Holy Cross Crusaders,Washington State Cougars,0,0,STATUS_SCHEDULED,True,2026-12-20T22:30:46Z
 401919443,ncaaw,2026-12-21T16:30Z,Sacred Heart Pioneers,Saint Peter's Peacocks,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z

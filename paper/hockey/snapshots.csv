@@ -2079,3 +2079,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-21T15:31:21Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,0.5,draftkings,A,2.4,2.4,2026-12-21T15:31:06Z,archiver
 2026-12-21T15:31:21Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,0.5,betrivers,H,1.71,1.71,2026-12-21T15:31:16Z,archiver
 2026-12-21T15:31:21Z,icehockey_liiga,eeb5f5766d662b1b74da8da009f80ca7,2026-12-21T16:00:00Z,TPS,Kärpät,0.5,betrivers,A,2.14,2.14,2026-12-21T15:31:16Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,pinnacle,H,2.51,2.51,2026-12-21T16:01:15Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,pinnacle,A,1.53,1.53,2026-12-21T16:01:15Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,espnbet,H,2.45,2.45,2026-12-21T16:00:37Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,espnbet,A,1.56,1.56,2026-12-21T16:00:37Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,hardrockbet,H,2.4,2.4,2026-12-21T16:00:30Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,hardrockbet,A,1.56,1.56,2026-12-21T16:00:30Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,draftkings,H,2.54,2.54,2026-12-21T16:00:38Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,draftkings,A,1.54,1.54,2026-12-21T16:00:38Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,betrivers,H,2.5,2.5,2026-12-21T16:00:52Z,archiver
+2026-12-21T16:01:15Z,icehockey_liiga,b7de268d19b5e5760e54f806be0340ce,2026-12-21T16:30:00Z,Sport,Tappara,0.5,betrivers,A,1.53,1.53,2026-12-21T16:00:52Z,archiver
