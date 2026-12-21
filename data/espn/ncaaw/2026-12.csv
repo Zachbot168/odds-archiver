@@ -952,13 +952,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922863,ncaaw,2026-12-21T20:00Z,Arizona State Sun Devils,Utah Utes,63,56,STATUS_FINAL,False,2026-12-21T22:00:46Z
 401927016,ncaaw,2026-12-21T20:00Z,Utah Tech Trailblazers,La Sierra Golden Eagles,107,46,STATUS_FINAL,False,2026-12-21T22:00:46Z
 401915900,ncaaw,2026-12-21T20:30Z,Saint Louis Billikens,San Diego State Aztecs,59,71,STATUS_FINAL,True,2026-12-21T22:30:42Z
-401906100,ncaaw,2026-12-21T21:00Z,North Carolina Tar Heels,Norfolk State Spartans,78,39,STATUS_IN_PROGRESS,False,2026-12-21T22:30:42Z
-401916200,ncaaw,2026-12-21T21:00Z,Rider Broncs,Niagara Purple Eagles,59,36,STATUS_IN_PROGRESS,False,2026-12-21T22:30:42Z
-401917767,ncaaw,2026-12-21T21:00Z,Santa Clara Broncos,Montana State Bobcats,37,49,STATUS_IN_PROGRESS,False,2026-12-21T22:30:42Z
-401917768,ncaaw,2026-12-21T21:00Z,San Diego Toreros,San José State Spartans,44,46,STATUS_END_PERIOD,False,2026-12-21T22:30:42Z
-401923741,ncaaw,2026-12-21T21:00Z,Tulsa Golden Hurricane,Auburn Tigers,70,49,STATUS_IN_PROGRESS,True,2026-12-21T22:30:42Z
-401917765,ncaaw,2026-12-21T22:00Z,Idaho Vandals,Seattle U Redhawks,26,18,STATUS_IN_PROGRESS,False,2026-12-21T22:30:42Z
-401927842,ncaaw,2026-12-21T22:00Z,Long Beach State Beach,Northern Arizona Lumberjacks,10,20,STATUS_IN_PROGRESS,False,2026-12-21T22:30:42Z
+401906100,ncaaw,2026-12-21T21:00Z,North Carolina Tar Heels,Norfolk State Spartans,91,39,STATUS_FINAL,False,2026-12-21T23:00:53Z
+401916200,ncaaw,2026-12-21T21:00Z,Rider Broncs,Niagara Purple Eagles,76,46,STATUS_FINAL,False,2026-12-21T23:00:53Z
+401917767,ncaaw,2026-12-21T21:00Z,Santa Clara Broncos,Montana State Bobcats,49,71,STATUS_FINAL,False,2026-12-21T23:00:53Z
+401917768,ncaaw,2026-12-21T21:00Z,San Diego Toreros,San José State Spartans,66,65,STATUS_IN_PROGRESS,False,2026-12-21T23:00:53Z
+401923741,ncaaw,2026-12-21T21:00Z,Tulsa Golden Hurricane,Auburn Tigers,87,63,STATUS_FINAL,True,2026-12-21T23:00:53Z
+401917765,ncaaw,2026-12-21T22:00Z,Idaho Vandals,Seattle U Redhawks,35,28,STATUS_HALFTIME,False,2026-12-21T23:00:53Z
+401927842,ncaaw,2026-12-21T22:00Z,Long Beach State Beach,Northern Arizona Lumberjacks,28,24,STATUS_HALFTIME,False,2026-12-21T23:00:53Z
 401911667,ncaaw,2026-12-21T23:00Z,Bryant Bulldogs,Brown Bears,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
 401913872,ncaaw,2026-12-21T23:30Z,South Florida Bulls,Middle Tennessee Blue Raiders,0,0,STATUS_SCHEDULED,True,2026-12-20T00:01:02Z
 401918516,ncaaw,2026-12-21T23:30Z,Bellarmine Knights,Eastern Kentucky Colonels,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
