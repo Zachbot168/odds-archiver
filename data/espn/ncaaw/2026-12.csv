@@ -910,13 +910,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401920445,ncaaw,2026-12-20T22:00Z,Fresno State Bulldogs,Texas A&M-Corpus Christi Islanders,78,53,STATUS_FINAL,False,2026-12-21T00:01:03Z
 401927005,ncaaw,2026-12-20T22:00Z,Washington Huskies,Portland State Vikings,91,36,STATUS_FINAL,False,2026-12-21T00:01:03Z
 401918267,ncaaw,2026-12-20T22:30Z,Louisville Cardinals,Clemson Tigers,69,46,STATUS_FINAL,False,2026-12-21T01:00:46Z
-401906071,ncaaw,2026-12-20T23:00Z,California Golden Bears,Nebraska Cornhuskers,46,75,STATUS_IN_PROGRESS,True,2026-12-21T01:00:46Z
-401918537,ncaaw,2026-12-20T23:00Z,Missouri Tigers,Austin Peay Governors,64,43,STATUS_IN_PROGRESS,False,2026-12-21T01:00:46Z
-401923740,ncaaw,2026-12-20T23:30Z,Tulsa Golden Hurricane,Middle Tennessee Blue Raiders,40,54,STATUS_IN_PROGRESS,True,2026-12-21T01:00:46Z
-401915939,ncaaw,2026-12-21T00:30Z,South Carolina Gamecocks,Notre Dame Fighting Irish,28,20,STATUS_IN_PROGRESS,True,2026-12-21T01:00:46Z
+401906071,ncaaw,2026-12-20T23:00Z,California Golden Bears,Nebraska Cornhuskers,49,77,STATUS_FINAL,True,2026-12-21T01:30:46Z
+401918537,ncaaw,2026-12-20T23:00Z,Missouri Tigers,Austin Peay Governors,64,43,STATUS_FINAL,False,2026-12-21T01:30:46Z
+401923740,ncaaw,2026-12-20T23:30Z,Tulsa Golden Hurricane,Middle Tennessee Blue Raiders,65,69,STATUS_IN_PROGRESS,True,2026-12-21T01:30:46Z
+401915939,ncaaw,2026-12-21T00:30Z,South Carolina Gamecocks,Notre Dame Fighting Irish,60,37,STATUS_HALFTIME,True,2026-12-21T01:30:46Z
 401915989,ncaaw,2026-12-21T01:30Z,Stanford Cardinal,Ohio State Buckeyes,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401919973,ncaaw,2026-12-21T01:30Z,Iowa Hawkeyes,Northern Illinois Huskies,0,0,STATUS_SCHEDULED,False,2026-12-19T00:00:48Z
-401913871,ncaaw,2026-12-21T02:00Z,South Florida Bulls,Auburn Tigers,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
+401913871,ncaaw,2026-12-21T02:00Z,Auburn Tigers,South Florida Bulls,0,0,STATUS_SCHEDULED,True,2026-12-21T01:30:46Z
 401915940,ncaaw,2026-12-21T03:00Z,USC Trojans,Duke Blue Devils,0,0,STATUS_SCHEDULED,True,2026-12-19T00:00:48Z
 401915898,ncaaw,2026-12-21T16:00Z,Temple Owls,North Dakota State Bison,0,0,STATUS_SCHEDULED,True,2026-12-20T00:01:02Z
 401916217,ncaaw,2026-12-21T16:00Z,Siena Saints,Quinnipiac Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
