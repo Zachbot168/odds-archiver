@@ -917,7 +917,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401915989,ncaaw,2026-12-21T01:30Z,Stanford Cardinal,Ohio State Buckeyes,63,77,STATUS_FINAL,True,2026-12-21T03:31:03Z
 401919973,ncaaw,2026-12-21T01:30Z,Iowa Hawkeyes,Northern Illinois Huskies,83,46,STATUS_FINAL,False,2026-12-21T03:31:03Z
 401913871,ncaaw,2026-12-21T02:00Z,Auburn Tigers,South Florida Bulls,65,75,STATUS_FINAL,True,2026-12-21T04:30:40Z
-401915940,ncaaw,2026-12-21T03:00Z,USC Trojans,Duke Blue Devils,58,59,STATUS_IN_PROGRESS,True,2026-12-21T04:30:40Z
+401915940,ncaaw,2026-12-21T03:00Z,USC Trojans,Duke Blue Devils,76,75,STATUS_IN_PROGRESS,True,2026-12-21T05:00:57Z
 401915898,ncaaw,2026-12-21T16:00Z,Temple Owls,North Dakota State Bison,0,0,STATUS_SCHEDULED,True,2026-12-20T00:01:02Z
 401916217,ncaaw,2026-12-21T16:00Z,Siena Saints,Quinnipiac Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
 401925999,ncaaw,2026-12-21T16:00Z,Saint Francis Red Wolves,Binghamton Bearcats,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
