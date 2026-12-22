@@ -970,7 +970,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401929106,ncaaw,2026-12-22T00:00Z,Purdue Fort Wayne Mastodons,Bowling Green Falcons,70,79,STATUS_FINAL,False,2026-12-22T02:30:42Z
 401920094,ncaaw,2026-12-22T00:30Z,Lamar Cardinals,Northwestern State Lady Demons,71,68,STATUS_FINAL,False,2026-12-22T03:00:43Z
 401928007,ncaaw,2026-12-22T00:30Z,Louisiana Tech Lady Techsters,Central Baptist Mustangs,93,37,STATUS_FINAL,False,2026-12-22T02:30:42Z
-401922862,ncaaw,2026-12-22T01:00Z,Houston Cougars,Baylor Bears,71,77,STATUS_IN_PROGRESS,False,2026-12-22T03:00:43Z
+401922862,ncaaw,2026-12-22T01:00Z,Houston Cougars,Baylor Bears,73,82,STATUS_FINAL,False,2026-12-22T03:30:41Z
 401927468,ncaaw,2026-12-22T01:00Z,Little Rock Trojans,Hendrix Warriors,95,37,STATUS_FINAL,False,2026-12-22T03:00:43Z
 401913704,ncaaw,2026-12-22T16:00Z,Richmond Spiders,Campbell Fighting Camels,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
 401913821,ncaaw,2026-12-22T16:00Z,Northeastern Huskies,UMass Lowell River Hawks,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
