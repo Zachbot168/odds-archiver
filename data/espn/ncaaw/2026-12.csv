@@ -958,16 +958,16 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917768,ncaaw,2026-12-21T21:00Z,San Diego Toreros,San José State Spartans,66,65,STATUS_FINAL,False,2026-12-21T23:30:47Z
 401923741,ncaaw,2026-12-21T21:00Z,Tulsa Golden Hurricane,Auburn Tigers,87,63,STATUS_FINAL,True,2026-12-21T23:00:53Z
 401917765,ncaaw,2026-12-21T22:00Z,Idaho Vandals,Seattle U Redhawks,74,64,STATUS_FINAL,False,2026-12-22T00:01:01Z
-401927842,ncaaw,2026-12-21T22:00Z,Long Beach State Beach,Northern Arizona Lumberjacks,58,54,STATUS_IN_PROGRESS,False,2026-12-22T00:01:01Z
-401911667,ncaaw,2026-12-21T23:00Z,Bryant Bulldogs,Brown Bears,18,28,STATUS_IN_PROGRESS,False,2026-12-22T00:01:01Z
-401913872,ncaaw,2026-12-21T23:30Z,South Florida Bulls,Middle Tennessee Blue Raiders,32,28,STATUS_IN_PROGRESS,True,2026-12-22T00:01:01Z
-401918516,ncaaw,2026-12-21T23:30Z,Bellarmine Knights,Eastern Kentucky Colonels,14,24,STATUS_IN_PROGRESS,False,2026-12-22T00:01:01Z
-401913909,ncaaw,2026-12-22T00:00Z,West Florida Argonauts,North Alabama Lions,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
-401915647,ncaaw,2026-12-22T00:00Z,Fairfield Stags,Merrimack Warriors,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
-401915675,ncaaw,2026-12-22T00:00Z,Marist Red Foxes,Iona Gaels,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
-401919933,ncaaw,2026-12-22T00:00Z,Long Island University Sharks,Berkeley Knights,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
-401921445,ncaaw,2026-12-22T00:00Z,Northwestern Wildcats,Eastern Illinois Panthers,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
-401929106,ncaaw,2026-12-22T00:00Z,Purdue Fort Wayne Mastodons,Bowling Green Falcons,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
+401927842,ncaaw,2026-12-21T22:00Z,Long Beach State Beach,Northern Arizona Lumberjacks,70,73,STATUS_IN_PROGRESS,False,2026-12-22T00:30:49Z
+401911667,ncaaw,2026-12-21T23:00Z,Bryant Bulldogs,Brown Bears,40,47,STATUS_IN_PROGRESS,False,2026-12-22T00:30:49Z
+401913872,ncaaw,2026-12-21T23:30Z,South Florida Bulls,Middle Tennessee Blue Raiders,36,41,STATUS_IN_PROGRESS,True,2026-12-22T00:30:49Z
+401918516,ncaaw,2026-12-21T23:30Z,Bellarmine Knights,Eastern Kentucky Colonels,25,43,STATUS_HALFTIME,False,2026-12-22T00:30:49Z
+401913909,ncaaw,2026-12-22T00:00Z,West Florida Argonauts,North Alabama Lions,14,21,STATUS_IN_PROGRESS,False,2026-12-22T00:30:49Z
+401915647,ncaaw,2026-12-22T00:00Z,Fairfield Stags,Merrimack Warriors,42,11,STATUS_IN_PROGRESS,False,2026-12-22T00:30:49Z
+401915675,ncaaw,2026-12-22T00:00Z,Marist Red Foxes,Iona Gaels,15,15,STATUS_IN_PROGRESS,False,2026-12-22T00:30:49Z
+401919933,ncaaw,2026-12-22T00:00Z,Long Island University Sharks,Berkeley Knights,32,11,STATUS_IN_PROGRESS,False,2026-12-22T00:30:49Z
+401921445,ncaaw,2026-12-22T00:00Z,Northwestern Wildcats,Eastern Illinois Panthers,35,24,STATUS_IN_PROGRESS,False,2026-12-22T00:30:49Z
+401929106,ncaaw,2026-12-22T00:00Z,Purdue Fort Wayne Mastodons,Bowling Green Falcons,25,31,STATUS_IN_PROGRESS,False,2026-12-22T00:30:49Z
 401920094,ncaaw,2026-12-22T00:30Z,Lamar Cardinals,Northwestern State Lady Demons,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
 401928007,ncaaw,2026-12-22T00:30Z,Louisiana Tech Lady Techsters,Central Baptist Mustangs,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
 401922862,ncaaw,2026-12-22T01:00Z,Houston Cougars,Baylor Bears,0,0,STATUS_SCHEDULED,False,2026-12-20T00:01:02Z
