@@ -996,12 +996,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918538,ncaaw,2026-12-22T19:00Z,Missouri State Lady Bears,Austin Peay Governors,79,52,STATUS_FINAL,False,2026-12-22T21:00:58Z
 401922358,ncaaw,2026-12-22T19:00Z,Belmont Bruins,Bradley Braves,55,58,STATUS_FINAL,False,2026-12-22T21:00:58Z
 401928019,ncaaw,2026-12-22T19:00Z,SIU Edwardsville Cougars,St. Francis (IL) Fighting Saints,90,44,STATUS_FINAL,False,2026-12-22T21:00:58Z
-401906072,ncaaw,2026-12-22T20:00Z,California Golden Bears,Southern Utah Thunderbirds,67,41,STATUS_IN_PROGRESS,False,2026-12-22T21:23:42Z
-401918826,ncaaw,2026-12-22T20:00Z,Kansas City Roos,Lindenwood Lions,42,46,STATUS_IN_PROGRESS,False,2026-12-22T21:23:42Z
-401920505,ncaaw,2026-12-22T20:00Z,Denver Pioneers,Wyoming Cowgirls,65,40,STATUS_IN_PROGRESS,False,2026-12-22T21:23:42Z
-401926053,ncaaw,2026-12-22T20:00Z,Northern Colorado Bears,North Texas Mean Green,46,38,STATUS_IN_PROGRESS,False,2026-12-22T21:23:42Z
-401917770,ncaaw,2026-12-22T21:00Z,Boise State Broncos,Saint Mary's Gaels,20,24,STATUS_IN_PROGRESS,False,2026-12-22T21:23:42Z
-401928069,ncaaw,2026-12-22T21:00Z,Fresno State Bulldogs,Hawai'i Rainbow Wahine,11,7,STATUS_END_PERIOD,False,2026-12-22T21:23:42Z
+401906072,ncaaw,2026-12-22T20:00Z,California Golden Bears,Southern Utah Thunderbirds,78,56,STATUS_IN_PROGRESS,False,2026-12-22T21:30:46Z
+401918826,ncaaw,2026-12-22T20:00Z,Kansas City Roos,Lindenwood Lions,54,48,STATUS_IN_PROGRESS,False,2026-12-22T21:30:46Z
+401920505,ncaaw,2026-12-22T20:00Z,Denver Pioneers,Wyoming Cowgirls,68,43,STATUS_IN_PROGRESS,False,2026-12-22T21:30:46Z
+401926053,ncaaw,2026-12-22T20:00Z,Northern Colorado Bears,North Texas Mean Green,49,42,STATUS_IN_PROGRESS,False,2026-12-22T21:30:46Z
+401917770,ncaaw,2026-12-22T21:00Z,Boise State Broncos,Saint Mary's Gaels,27,28,STATUS_IN_PROGRESS,False,2026-12-22T21:30:46Z
+401928069,ncaaw,2026-12-22T21:00Z,Fresno State Bulldogs,Hawai'i Rainbow Wahine,15,10,STATUS_IN_PROGRESS,False,2026-12-22T21:30:46Z
 401917769,ncaaw,2026-12-22T22:00Z,Pacific Tigers,Texas A&M-Corpus Christi Islanders,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
 401917771,ncaaw,2026-12-22T22:00Z,Nevada Wolf Pack,Loyola Marymount Lions,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
 401918711,ncaaw,2026-12-22T23:00Z,Arkansas State Red Wolves,Southern Indiana Screaming Eagles,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
