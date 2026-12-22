@@ -972,22 +972,22 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401928007,ncaaw,2026-12-22T00:30Z,Louisiana Tech Lady Techsters,Central Baptist Mustangs,93,37,STATUS_FINAL,False,2026-12-22T02:30:42Z
 401922862,ncaaw,2026-12-22T01:00Z,Houston Cougars,Baylor Bears,73,82,STATUS_FINAL,False,2026-12-22T03:30:41Z
 401927468,ncaaw,2026-12-22T01:00Z,Little Rock Trojans,Hendrix Warriors,95,37,STATUS_FINAL,False,2026-12-22T03:00:43Z
-401913704,ncaaw,2026-12-22T16:00Z,Richmond Spiders,Campbell Fighting Camels,66,53,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401913821,ncaaw,2026-12-22T16:00Z,Northeastern Huskies,UMass Lowell River Hawks,54,43,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401912081,ncaaw,2026-12-22T17:00Z,James Madison Dukes,Georgia Southern Eagles,25,24,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401918043,ncaaw,2026-12-22T17:00Z,Miami Hurricanes,Boston College Eagles,25,15,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401918665,ncaaw,2026-12-22T17:00Z,Northern Kentucky Norse,Marshall Thundering Herd,12,22,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401918769,ncaaw,2026-12-22T17:00Z,South Dakota Coyotes,Bellevue Bruins,44,22,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401919081,ncaaw,2026-12-22T17:00Z,Marquette Golden Eagles,Alabama A&M Bulldogs,15,16,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401921458,ncaaw,2026-12-22T17:00Z,Purdue Boilermakers,Western Michigan Broncos,24,34,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401926085,ncaaw,2026-12-22T17:00Z,UAB Blazers,UT Martin Skyhawks,26,23,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
-401927067,ncaaw,2026-12-22T17:00Z,Illinois Fighting Illini,Old Dominion Monarchs,41,21,STATUS_IN_PROGRESS,False,2026-12-22T17:30:41Z
+401913704,ncaaw,2026-12-22T16:00Z,Richmond Spiders,Campbell Fighting Camels,72,64,STATUS_FINAL,False,2026-12-22T18:01:12Z
+401913821,ncaaw,2026-12-22T16:00Z,Northeastern Huskies,UMass Lowell River Hawks,71,62,STATUS_FINAL,False,2026-12-22T18:01:12Z
+401912081,ncaaw,2026-12-22T17:00Z,James Madison Dukes,Georgia Southern Eagles,42,35,STATUS_HALFTIME,False,2026-12-22T18:01:12Z
+401918043,ncaaw,2026-12-22T17:00Z,Miami Hurricanes,Boston College Eagles,50,19,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
+401918665,ncaaw,2026-12-22T17:00Z,Northern Kentucky Norse,Marshall Thundering Herd,33,35,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
+401918769,ncaaw,2026-12-22T17:00Z,South Dakota Coyotes,Bellevue Bruins,68,33,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
+401919081,ncaaw,2026-12-22T17:00Z,Marquette Golden Eagles,Alabama A&M Bulldogs,29,21,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
+401921458,ncaaw,2026-12-22T17:00Z,Purdue Boilermakers,Western Michigan Broncos,36,46,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
+401926085,ncaaw,2026-12-22T17:00Z,UAB Blazers,UT Martin Skyhawks,45,34,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
+401927067,ncaaw,2026-12-22T17:00Z,Illinois Fighting Illini,Old Dominion Monarchs,59,28,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
 401906114,ncaaw,2026-12-22T18:00Z,Wake Forest Demon Deacons,Furman Paladins,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
 401906901,ncaaw,2026-12-22T18:00Z,Florida Gators,Florida A&M Rattlers,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
 401911501,ncaaw,2026-12-22T18:00Z,UNC Wilmington Seahawks,Gardner-Webb Runnin' Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
-401913894,ncaaw,2026-12-22T18:00Z,North Carolina Central Eagles,Queens University Royals,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
+401913894,ncaaw,2026-12-22T18:00Z,North Carolina Central Eagles,Queens University Royals,0,0,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
 401916013,ncaaw,2026-12-22T18:00Z,Virginia Cavaliers,Stony Brook Seawolves,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
-401918719,ncaaw,2026-12-22T18:00Z,App State Mountaineers,Carolina University Bruins,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
+401918719,ncaaw,2026-12-22T18:00Z,App State Mountaineers,Carolina University Bruins,0,0,STATUS_IN_PROGRESS,False,2026-12-22T18:01:12Z
 401921024,ncaaw,2026-12-22T18:00Z,Ohio Bobcats,Davidson Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
 401921309,ncaaw,2026-12-22T18:00Z,St. John's Red Storm,New Haven Chargers,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
 401922360,ncaaw,2026-12-22T18:00Z,UIC Flames,Valparaiso Beacons,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
