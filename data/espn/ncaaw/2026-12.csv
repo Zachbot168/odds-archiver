@@ -1003,12 +1003,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401917770,ncaaw,2026-12-22T21:00Z,Boise State Broncos,Saint Mary's Gaels,87,71,STATUS_FINAL,False,2026-12-22T23:00:47Z
 401928069,ncaaw,2026-12-22T21:00Z,Fresno State Bulldogs,Hawai'i Rainbow Wahine,56,54,STATUS_FINAL,False,2026-12-22T23:00:47Z
 401917769,ncaaw,2026-12-22T22:00Z,Pacific Tigers,Texas A&M-Corpus Christi Islanders,72,47,STATUS_FINAL,False,2026-12-23T00:00:48Z
-401917771,ncaaw,2026-12-22T22:00Z,Nevada Wolf Pack,Loyola Marymount Lions,76,71,STATUS_IN_PROGRESS,False,2026-12-23T00:00:48Z
-401918711,ncaaw,2026-12-22T23:00Z,Arkansas State Red Wolves,Southern Indiana Screaming Eagles,27,40,STATUS_HALFTIME,False,2026-12-23T00:00:48Z
-401923022,ncaaw,2026-12-22T23:00Z,Creighton Bluejays,Butler Bulldogs,43,28,STATUS_HALFTIME,False,2026-12-23T00:00:48Z
-401918734,ncaaw,2026-12-23T00:00Z,St. Thomas Tommies,Green Bay Phoenix,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
-401919430,ncaaw,2026-12-23T00:00Z,Dayton Flyers,Coppin State Eagles,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
-401922359,ncaaw,2026-12-23T00:00Z,Northern Iowa Panthers,Southern Illinois Salukis,0,0,STATUS_SCHEDULED,False,2026-12-21T00:01:03Z
+401917771,ncaaw,2026-12-22T22:00Z,Nevada Wolf Pack,Loyola Marymount Lions,76,71,STATUS_FINAL,False,2026-12-23T00:30:46Z
+401918711,ncaaw,2026-12-22T23:00Z,Arkansas State Red Wolves,Southern Indiana Screaming Eagles,44,53,STATUS_IN_PROGRESS,False,2026-12-23T00:30:46Z
+401923022,ncaaw,2026-12-22T23:00Z,Creighton Bluejays,Butler Bulldogs,60,52,STATUS_IN_PROGRESS,False,2026-12-23T00:30:46Z
+401918734,ncaaw,2026-12-23T00:00Z,St. Thomas Tommies,Green Bay Phoenix,16,30,STATUS_IN_PROGRESS,False,2026-12-23T00:30:46Z
+401919430,ncaaw,2026-12-23T00:00Z,Dayton Flyers,Coppin State Eagles,26,10,STATUS_IN_PROGRESS,False,2026-12-23T00:30:46Z
+401922359,ncaaw,2026-12-23T00:00Z,Northern Iowa Panthers,Southern Illinois Salukis,26,22,STATUS_IN_PROGRESS,False,2026-12-23T00:30:46Z
 401919653,ncaaw,2026-12-23T17:00Z,High Point Panthers,Norfolk State Spartans,0,0,STATUS_SCHEDULED,False,2026-12-22T00:01:01Z
 401923023,ncaaw,2026-12-23T17:00Z,Georgetown Hoyas,Providence Friars,0,0,STATUS_SCHEDULED,False,2026-12-22T00:01:01Z
 401923025,ncaaw,2026-12-23T17:00Z,Seton Hall Pirates,Xavier Musketeers,0,0,STATUS_SCHEDULED,False,2026-12-22T00:01:01Z
