@@ -1013,5 +1013,5 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401923023,ncaaw,2026-12-23T17:00Z,Georgetown Hoyas,Providence Friars,70,58,STATUS_FINAL,False,2026-12-23T19:00:58Z
 401923025,ncaaw,2026-12-23T17:00Z,Seton Hall Pirates,Xavier Musketeers,71,75,STATUS_FINAL,False,2026-12-23T19:31:01Z
 401911765,ncaaw,2026-12-23T18:00Z,Loyola Chicago Ramblers,Colorado State Rams,61,56,STATUS_FINAL,False,2026-12-23T20:00:44Z
-401915971,ncaaw,2026-12-23T18:00Z,SMU Mustangs,Incarnate Word Cardinals,77,67,STATUS_IN_PROGRESS,False,2026-12-23T20:00:44Z
+401915971,ncaaw,2026-12-23T18:00Z,SMU Mustangs,Incarnate Word Cardinals,79,69,STATUS_FINAL,False,2026-12-23T20:30:44Z
 401923024,ncaaw,2026-12-23T18:00Z,Villanova Wildcats,UConn Huskies,79,99,STATUS_FINAL,False,2026-12-23T20:00:44Z
