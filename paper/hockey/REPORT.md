@@ -1,19 +1,19 @@
 # Hockey value paper trading (SHL, Liiga)
 
-Updated 2026-12-26T12:31:12Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
+Updated 2026-12-26T13:01:24Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
 
 Bet when a venue beats Pinnacle's no-vig price by 2% or more at the 6 h, 2 h or 30 min check. CLV is against the latest Pinnacle price we saw before start; ROI uses Kalshi settlements.
 
 | Group | Bets | Mean edge | CLV graded | Mean CLV | CLV t | Settled | ROI | ROI t |
 |---|---|---|---|---|---|---|---|---|
-| **Primary: DraftKings + BetRivers** | 18 | +3.4% | 12 | +2.6% | 1.8 | 18 | +5.0% | 0.2 |
-| All venues | 22 | +3.2% | 15 | +2.3% | 2.1 | 22 | -5.4% | -0.2 |
+| **Primary: DraftKings + BetRivers** | 19 | +3.3% | 12 | +2.6% | 1.8 | 18 | +5.0% | 0.2 |
+| All venues | 23 | +3.2% | 15 | +2.3% | 2.1 | 22 | -5.4% | -0.2 |
 | betrivers | 5 | +3.1% | 4 | +1.0% | 0.5 | 5 | -6.4% | -0.1 |
-| draftkings | 13 | +3.5% | 8 | +3.3% | 1.8 | 13 | +9.4% | 0.3 |
+| draftkings | 14 | +3.4% | 8 | +3.3% | 1.8 | 13 | +9.4% | 0.3 |
 | espnbet | 3 | +2.6% | 2 | +1.8% | 1.6 | 3 | -36.3% | -0.6 |
 | hardrockbet | 1 | +2.4% | 1 | +0.6% | - | 1 | -100.0% | - |
 | first trigger at 6 h | 8 | +3.8% | 8 | +3.6% | 2.0 | 8 | +6.1% | 0.1 |
-| first trigger at 2 h | 7 | +2.7% | 7 | +0.9% | 0.8 | 7 | -1.4% | -0.0 |
+| first trigger at 2 h | 8 | +2.7% | 7 | +0.9% | 0.8 | 7 | -1.4% | -0.0 |
 | first trigger at 0.5 h | 7 | +3.0% | 0 | - | - | 7 | -22.6% | -0.6 |
 
 Verdict at 150 settled primary bets (now 18): pass needs mean CLV > 0 with t > 2 and ROI > 0, same as the backtest.
@@ -22,6 +22,7 @@ Recent bets:
 
 | Placed | Game | Venue | Team | Price | Edge | Check |
 |---|---|---|---|---|---|---|
+| 2026-12-26T13:01 | KalPa v HIFK | draftkings | HIFK | 2.05 | +2.5% | 2 h |
 | 2026-12-21T14:01 | TPS v Kärpät | draftkings | Kärpät | 2.4 | +3.9% | 2 h |
 | 2026-12-19T13:01 | HPK v HIFK | espnbet | HPK | 1.65 | +2.4% | 2 h |
 | 2026-12-19T13:01 | HPK v HIFK | hardrockbet | HPK | 1.65 | +2.4% | 2 h |
@@ -41,4 +42,3 @@ Recent bets:
 | 2026-12-09T10:30 | Ässät v KooKoo | draftkings | Ässät | 1.46 | +2.5% | 6 h |
 | 2026-12-08T16:01 | HIFK v Sport | draftkings | Sport | 2.8 | +3.4% | 0.5 h |
 | 2026-12-05T14:30 | KooKoo v Kiekko-Espoo | draftkings | KooKoo | 2.6 | +4.1% | 0.5 h |
-| 2026-12-05T14:01 | Örebro HK v Malmö Redhawks | draftkings | Malmö Redhawks | 2.02 | +3.1% | 0.5 h |
