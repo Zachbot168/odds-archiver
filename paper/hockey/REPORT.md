@@ -1,21 +1,21 @@
 # Hockey value paper trading (SHL, Liiga)
 
-Updated 2026-12-26T20:01:12Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
+Updated 2026-12-26T20:31:04Z. Rules: paper/RULES-HOCKEY-VALUE-2026-12-03.md. Paper only, no money.
 
 Bet when a venue beats Pinnacle's no-vig price by 2% or more at the 6 h, 2 h or 30 min check. CLV is against the latest Pinnacle price we saw before start; ROI uses Kalshi settlements.
 
 | Group | Bets | Mean edge | CLV graded | Mean CLV | CLV t | Settled | ROI | ROI t |
 |---|---|---|---|---|---|---|---|---|
 | **Primary: DraftKings + BetRivers** | 19 | +3.3% | 13 | +2.5% | 2.0 | 19 | +10.3% | 0.4 |
-| All venues | 24 | +3.2% | 16 | +2.3% | 2.2 | 23 | -0.6% | -0.0 |
+| All venues | 24 | +3.2% | 16 | +2.3% | 2.2 | 24 | -4.8% | -0.2 |
 | betrivers | 5 | +3.1% | 4 | +1.0% | 0.5 | 5 | -6.4% | -0.1 |
 | draftkings | 14 | +3.4% | 9 | +3.3% | 1.9 | 14 | +16.2% | 0.6 |
 | espnbet | 3 | +2.6% | 2 | +1.8% | 1.6 | 3 | -36.3% | -0.6 |
 | hardrockbet | 1 | +2.4% | 1 | +0.6% | - | 1 | -100.0% | - |
-| kalshi | 1 | +4.3% | 0 | - | - | 0 | - | - |
+| kalshi | 1 | +4.3% | 0 | - | - | 1 | -100.0% | - |
 | first trigger at 6 h | 8 | +3.8% | 8 | +3.6% | 2.0 | 8 | +6.1% | 0.1 |
 | first trigger at 2 h | 8 | +2.7% | 8 | +1.1% | 1.1 | 8 | +11.9% | 0.3 |
-| first trigger at 0.5 h | 8 | +3.2% | 0 | - | - | 7 | -22.6% | -0.6 |
+| first trigger at 0.5 h | 8 | +3.2% | 0 | - | - | 8 | -32.2% | -1.0 |
 
 Verdict at 150 settled primary bets (now 19): pass needs mean CLV > 0 with t > 2 and ROI > 0, same as the backtest.
 
