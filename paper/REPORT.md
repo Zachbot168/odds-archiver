@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-27 15:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-27 17:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -49,14 +49,14 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | Model | Hours | Source | Status | Games |
 |---|---|---|---|---|
 | v1 | 24h | history | ok | 38 |
-| v1 | 24h | live | no_valid_quote | 43 |
+| v1 | 24h | live | no_valid_quote | 44 |
 | v1 | 24h | live | ok | 407 |
 | v1 | 24h | live | stale_ratings | 14 |
 | v2 | 12h | history | ok | 27 |
 | v2 | 12h | live | no_valid_quote | 85 |
 | v2 | 12h | live | ok | 390 |
 | v2 | 24h | history | ok | 38 |
-| v2 | 24h | live | no_valid_quote | 43 |
+| v2 | 24h | live | no_valid_quote | 44 |
 | v2 | 24h | live | ok | 407 |
 | v2 | 24h | live | stale_ratings | 14 |
 
