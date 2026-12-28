@@ -1018,12 +1018,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401912976,ncaaw,2026-12-27T20:00Z,LSU Tigers,Alcorn State Lady Braves,125,37,STATUS_FINAL,False,2026-12-27T22:30:38Z
 401923422,ncaaw,2026-12-27T20:00Z,Ole Miss Rebels,Mississippi Valley State Devilettes,94,51,STATUS_FINAL,False,2026-12-27T22:00:41Z
 401918429,ncaaw,2026-12-28T17:00Z,West Georgia Wolves,Auburn Montgomery Senators,81,51,STATUS_FINAL,False,2026-12-28T19:00:47Z
-401928284,ncaaw,2026-12-28T18:00Z,Bowling Green Falcons,Fresno State Bulldogs,29,32,STATUS_HALFTIME,False,2026-12-28T19:00:47Z
-401916023,ncaaw,2026-12-28T19:00Z,Virginia Tech Hokies,Charleston Cougars,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401918550,ncaaw,2026-12-28T19:00Z,Abilene Christian Wildcats,Nelson (TX) Lions,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401918735,ncaaw,2026-12-28T19:00Z,St. Thomas Tommies,Wisconsin Superior Yellowjackets,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401929306,ncaaw,2026-12-28T19:00Z,IU Indianapolis Jaguars,Grace (IN) Lancers,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401929348,ncaaw,2026-12-28T19:00Z,Old Dominion Monarchs,Morgan State Lady Bears,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
+401928284,ncaaw,2026-12-28T18:00Z,Bowling Green Falcons,Fresno State Bulldogs,45,41,STATUS_IN_PROGRESS,False,2026-12-28T19:30:57Z
+401916023,ncaaw,2026-12-28T19:00Z,Virginia Tech Hokies,Charleston Cougars,29,15,STATUS_IN_PROGRESS,False,2026-12-28T19:30:57Z
+401918550,ncaaw,2026-12-28T19:00Z,Abilene Christian Wildcats,Nelson (TX) Lions,34,17,STATUS_IN_PROGRESS,False,2026-12-28T19:30:57Z
+401918735,ncaaw,2026-12-28T19:00Z,St. Thomas Tommies,Wisconsin Superior Yellowjackets,28,9,STATUS_IN_PROGRESS,False,2026-12-28T19:30:57Z
+401929306,ncaaw,2026-12-28T19:00Z,IU Indianapolis Jaguars,Grace (IN) Lancers,21,6,STATUS_IN_PROGRESS,False,2026-12-28T19:30:57Z
+401929348,ncaaw,2026-12-28T19:00Z,Old Dominion Monarchs,Morgan State Lady Bears,18,12,STATUS_IN_PROGRESS,False,2026-12-28T19:30:57Z
 401913796,ncaaw,2026-12-28T19:30Z,Drexel Dragons,NJIT Highlanders,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401912987,ncaaw,2026-12-28T20:00Z,Georgia Lady Bulldogs,Georgia Southern Eagles,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401929061,ncaaw,2026-12-28T20:00Z,Kentucky Wildcats,Kent State Golden Flashes,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
