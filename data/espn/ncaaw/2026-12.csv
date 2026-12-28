@@ -1019,14 +1019,14 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401923422,ncaaw,2026-12-27T20:00Z,Ole Miss Rebels,Mississippi Valley State Devilettes,94,51,STATUS_FINAL,False,2026-12-27T22:00:41Z
 401918429,ncaaw,2026-12-28T17:00Z,West Georgia Wolves,Auburn Montgomery Senators,81,51,STATUS_FINAL,False,2026-12-28T19:00:47Z
 401928284,ncaaw,2026-12-28T18:00Z,Bowling Green Falcons,Fresno State Bulldogs,59,64,STATUS_FINAL,False,2026-12-28T20:00:41Z
-401916023,ncaaw,2026-12-28T19:00Z,Virginia Tech Hokies,Charleston Cougars,77,43,STATUS_IN_PROGRESS,False,2026-12-28T20:30:50Z
-401918550,ncaaw,2026-12-28T19:00Z,Abilene Christian Wildcats,Nelson (TX) Lions,108,43,STATUS_IN_PROGRESS,False,2026-12-28T20:30:50Z
-401918735,ncaaw,2026-12-28T19:00Z,St. Thomas Tommies,Wisconsin Superior Yellowjackets,85,26,STATUS_IN_PROGRESS,False,2026-12-28T20:30:50Z
-401929306,ncaaw,2026-12-28T19:00Z,IU Indianapolis Jaguars,Grace (IN) Lancers,61,18,STATUS_IN_PROGRESS,False,2026-12-28T20:30:50Z
-401929348,ncaaw,2026-12-28T19:00Z,Old Dominion Monarchs,Morgan State Lady Bears,51,34,STATUS_END_PERIOD,False,2026-12-28T20:30:50Z
-401913796,ncaaw,2026-12-28T19:30Z,Drexel Dragons,NJIT Highlanders,35,20,STATUS_HALFTIME,False,2026-12-28T20:30:50Z
-401912987,ncaaw,2026-12-28T20:00Z,Georgia Lady Bulldogs,Georgia Southern Eagles,19,19,STATUS_IN_PROGRESS,False,2026-12-28T20:30:50Z
-401929061,ncaaw,2026-12-28T20:00Z,Kentucky Wildcats,Kent State Golden Flashes,28,13,STATUS_IN_PROGRESS,False,2026-12-28T20:30:50Z
+401916023,ncaaw,2026-12-28T19:00Z,Virginia Tech Hokies,Charleston Cougars,88,52,STATUS_FINAL,False,2026-12-28T21:00:46Z
+401918550,ncaaw,2026-12-28T19:00Z,Abilene Christian Wildcats,Nelson (TX) Lions,115,47,STATUS_FINAL,False,2026-12-28T21:00:46Z
+401918735,ncaaw,2026-12-28T19:00Z,St. Thomas Tommies,Wisconsin Superior Yellowjackets,98,33,STATUS_FINAL,False,2026-12-28T21:00:46Z
+401929306,ncaaw,2026-12-28T19:00Z,IU Indianapolis Jaguars,Grace (IN) Lancers,69,26,STATUS_FINAL,False,2026-12-28T21:00:46Z
+401929348,ncaaw,2026-12-28T19:00Z,Old Dominion Monarchs,Morgan State Lady Bears,69,53,STATUS_FINAL,False,2026-12-28T21:00:46Z
+401913796,ncaaw,2026-12-28T19:30Z,Drexel Dragons,NJIT Highlanders,52,36,STATUS_IN_PROGRESS,False,2026-12-28T21:00:46Z
+401912987,ncaaw,2026-12-28T20:00Z,Georgia Lady Bulldogs,Georgia Southern Eagles,38,29,STATUS_HALFTIME,False,2026-12-28T21:00:46Z
+401929061,ncaaw,2026-12-28T20:00Z,Kentucky Wildcats,Kent State Golden Flashes,44,19,STATUS_IN_PROGRESS,False,2026-12-28T21:00:46Z
 401913783,ncaaw,2026-12-28T21:00Z,New Hampshire Wildcats,Stonehill Skyhawks,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401918562,ncaaw,2026-12-28T21:00Z,Mississippi State Bulldogs,Jackson State Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401921398,ncaaw,2026-12-28T21:00Z,Dartmouth Big Green,Vermont Catamounts,0,0,STATUS_SCHEDULED,False,2026-12-28T03:00:42Z
@@ -1054,6 +1054,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921856,ncaaw,2026-12-29T18:00Z,Illinois Fighting Illini,Iowa Hawkeyes,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401929168,ncaaw,2026-12-29T18:00Z,Central Michigan Chippewas,IU Wesleyan Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401916105,ncaaw,2026-12-29T19:00Z,Marist Red Foxes,Mount St. Mary's Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
+401918526,ncaaw,2026-12-29T19:00Z,Stetson Hatters,Central Arkansas Sugar Bears,0,0,STATUS_SCHEDULED,False,2026-12-28T21:00:46Z
 401919882,ncaaw,2026-12-29T19:00Z,Chicago State Cougars,Howard Bison,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401927929,ncaaw,2026-12-29T19:00Z,Elon Phoenix,North Carolina Wesleyan Battling Bishops,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401927971,ncaaw,2026-12-29T19:00Z,North Carolina A&T Aggies,Lander Senators,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
@@ -1079,7 +1080,6 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401914117,ncaaw,2026-12-30T00:00Z,East Tennessee State Buccaneers,Tennessee Tech Golden Eagles,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401914118,ncaaw,2026-12-30T00:00Z,UNC Greensboro Spartans,Furman Paladins,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401918442,ncaaw,2026-12-30T00:00Z,North Florida Ospreys,Tarleton State Texans,0,0,STATUS_SCHEDULED,False,2026-12-28T16:00:49Z
-401918526,ncaaw,2026-12-30T00:00Z,Stetson Hatters,Central Arkansas Sugar Bears,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401918674,ncaaw,2026-12-30T00:00Z,Louisiana Ragin' Cajuns,Dillard Blue Devils,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401919330,ncaaw,2026-12-30T00:00Z,Columbia Lions,Oregon State Beavers,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401922061,ncaaw,2026-12-30T00:00Z,Indiana Hoosiers,Rutgers Scarlet Knights,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
