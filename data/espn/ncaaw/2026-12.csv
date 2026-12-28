@@ -1030,13 +1030,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401913783,ncaaw,2026-12-28T21:00Z,New Hampshire Wildcats,Stonehill Skyhawks,58,56,STATUS_FINAL,False,2026-12-28T23:01:28Z
 401918562,ncaaw,2026-12-28T21:00Z,Mississippi State Bulldogs,Jackson State Lady Tigers,85,44,STATUS_FINAL,False,2026-12-28T23:01:28Z
 401921398,ncaaw,2026-12-28T21:00Z,Dartmouth Big Green,Vermont Catamounts,48,81,STATUS_FINAL,False,2026-12-28T23:01:28Z
-401915990,ncaaw,2026-12-28T22:00Z,Stanford Cardinal,Cal Poly Mustangs,24,16,STATUS_HALFTIME,False,2026-12-28T23:01:28Z
-401927026,ncaaw,2026-12-28T22:00Z,Florida Gulf Coast Eagles,New College Mighty Banyans,51,13,STATUS_HALFTIME,False,2026-12-28T23:01:28Z
-401927945,ncaaw,2026-12-28T22:00Z,Monmouth Hawks,Cheyney (PA) Wolves,50,28,STATUS_HALFTIME,False,2026-12-28T23:01:28Z
-401911502,ncaaw,2026-12-28T23:00Z,South Carolina Gamecocks,Gardner-Webb Runnin' Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401916014,ncaaw,2026-12-28T23:00Z,Virginia Cavaliers,Norfolk State Spartans,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401918268,ncaaw,2026-12-28T23:00Z,Duke Blue Devils,Syracuse Orange,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401926105,ncaaw,2026-12-28T23:00Z,Jacksonville Dolphins,Fort Lauderdale Eagles,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
+401915990,ncaaw,2026-12-28T22:00Z,Stanford Cardinal,Cal Poly Mustangs,38,26,STATUS_IN_PROGRESS,False,2026-12-28T23:30:55Z
+401927026,ncaaw,2026-12-28T22:00Z,Florida Gulf Coast Eagles,New College Mighty Banyans,89,21,STATUS_IN_PROGRESS,False,2026-12-28T23:30:55Z
+401927945,ncaaw,2026-12-28T22:00Z,Monmouth Hawks,Cheyney (PA) Wolves,77,48,STATUS_END_PERIOD,False,2026-12-28T23:30:55Z
+401911502,ncaaw,2026-12-28T23:00Z,South Carolina Gamecocks,Gardner-Webb Runnin' Bulldogs,51,21,STATUS_IN_PROGRESS,False,2026-12-28T23:30:55Z
+401916014,ncaaw,2026-12-28T23:00Z,Virginia Cavaliers,Norfolk State Spartans,23,12,STATUS_IN_PROGRESS,False,2026-12-28T23:30:55Z
+401918268,ncaaw,2026-12-28T23:00Z,Duke Blue Devils,Syracuse Orange,23,14,STATUS_IN_PROGRESS,False,2026-12-28T23:30:55Z
+401926105,ncaaw,2026-12-28T23:00Z,Jacksonville Dolphins,Fort Lauderdale Eagles,41,13,STATUS_IN_PROGRESS,False,2026-12-28T23:30:55Z
 401913734,ncaaw,2026-12-29T00:00Z,Miami Hurricanes,Bethune-Cookman Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401913910,ncaaw,2026-12-29T00:00Z,West Florida Argonauts,UT Arlington Mavericks,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401915893,ncaaw,2026-12-29T00:00Z,Clemson Tigers,Kennesaw State Owls,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
