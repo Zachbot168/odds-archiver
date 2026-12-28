@@ -1054,7 +1054,6 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921856,ncaaw,2026-12-29T18:00Z,Illinois Fighting Illini,Iowa Hawkeyes,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401929168,ncaaw,2026-12-29T18:00Z,Central Michigan Chippewas,IU Wesleyan Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401916105,ncaaw,2026-12-29T19:00Z,Marist Red Foxes,Mount St. Mary's Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
-401918442,ncaaw,2026-12-29T19:00Z,North Florida Ospreys,Tarleton State Texans,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401919882,ncaaw,2026-12-29T19:00Z,Chicago State Cougars,Howard Bison,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401927929,ncaaw,2026-12-29T19:00Z,Elon Phoenix,North Carolina Wesleyan Battling Bishops,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401927971,ncaaw,2026-12-29T19:00Z,North Carolina A&T Aggies,Lander Senators,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
@@ -1079,6 +1078,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401929170,ncaaw,2026-12-29T23:30Z,Eastern Michigan Eagles,Davenport Panthers,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401914117,ncaaw,2026-12-30T00:00Z,East Tennessee State Buccaneers,Tennessee Tech Golden Eagles,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401914118,ncaaw,2026-12-30T00:00Z,UNC Greensboro Spartans,Furman Paladins,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
+401918442,ncaaw,2026-12-30T00:00Z,North Florida Ospreys,Tarleton State Texans,0,0,STATUS_SCHEDULED,False,2026-12-28T16:00:49Z
 401918526,ncaaw,2026-12-30T00:00Z,Stetson Hatters,Central Arkansas Sugar Bears,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401918674,ncaaw,2026-12-30T00:00Z,Louisiana Ragin' Cajuns,Dillard Blue Devils,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401919330,ncaaw,2026-12-30T00:00Z,Columbia Lions,Oregon State Beavers,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
