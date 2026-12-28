@@ -1024,12 +1024,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918735,ncaaw,2026-12-28T19:00Z,St. Thomas Tommies,Wisconsin Superior Yellowjackets,98,33,STATUS_FINAL,False,2026-12-28T21:00:46Z
 401929306,ncaaw,2026-12-28T19:00Z,IU Indianapolis Jaguars,Grace (IN) Lancers,69,26,STATUS_FINAL,False,2026-12-28T21:00:46Z
 401929348,ncaaw,2026-12-28T19:00Z,Old Dominion Monarchs,Morgan State Lady Bears,69,53,STATUS_FINAL,False,2026-12-28T21:00:46Z
-401913796,ncaaw,2026-12-28T19:30Z,Drexel Dragons,NJIT Highlanders,52,36,STATUS_IN_PROGRESS,False,2026-12-28T21:00:46Z
-401912987,ncaaw,2026-12-28T20:00Z,Georgia Lady Bulldogs,Georgia Southern Eagles,38,29,STATUS_HALFTIME,False,2026-12-28T21:00:46Z
-401929061,ncaaw,2026-12-28T20:00Z,Kentucky Wildcats,Kent State Golden Flashes,44,19,STATUS_IN_PROGRESS,False,2026-12-28T21:00:46Z
-401913783,ncaaw,2026-12-28T21:00Z,New Hampshire Wildcats,Stonehill Skyhawks,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401918562,ncaaw,2026-12-28T21:00Z,Mississippi State Bulldogs,Jackson State Lady Tigers,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401921398,ncaaw,2026-12-28T21:00Z,Dartmouth Big Green,Vermont Catamounts,0,0,STATUS_SCHEDULED,False,2026-12-28T03:00:42Z
+401913796,ncaaw,2026-12-28T19:30Z,Drexel Dragons,NJIT Highlanders,69,47,STATUS_FINAL,False,2026-12-28T21:30:48Z
+401912987,ncaaw,2026-12-28T20:00Z,Georgia Lady Bulldogs,Georgia Southern Eagles,53,33,STATUS_IN_PROGRESS,False,2026-12-28T21:30:48Z
+401929061,ncaaw,2026-12-28T20:00Z,Kentucky Wildcats,Kent State Golden Flashes,67,35,STATUS_IN_PROGRESS,False,2026-12-28T21:30:48Z
+401913783,ncaaw,2026-12-28T21:00Z,New Hampshire Wildcats,Stonehill Skyhawks,24,15,STATUS_IN_PROGRESS,False,2026-12-28T21:30:48Z
+401918562,ncaaw,2026-12-28T21:00Z,Mississippi State Bulldogs,Jackson State Lady Tigers,17,6,STATUS_IN_PROGRESS,False,2026-12-28T21:30:48Z
+401921398,ncaaw,2026-12-28T21:00Z,Dartmouth Big Green,Vermont Catamounts,14,29,STATUS_IN_PROGRESS,False,2026-12-28T21:30:48Z
 401915990,ncaaw,2026-12-28T22:00Z,Stanford Cardinal,Cal Poly Mustangs,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401927026,ncaaw,2026-12-28T22:00Z,Florida Gulf Coast Eagles,New College Mighty Banyans,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401927945,ncaaw,2026-12-28T22:00Z,Monmouth Hawks,Cheyney (PA) Wolves,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
