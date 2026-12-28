@@ -1017,8 +1017,8 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401923024,ncaaw,2026-12-23T18:00Z,Villanova Wildcats,UConn Huskies,79,99,STATUS_FINAL,False,2026-12-23T20:00:44Z
 401912976,ncaaw,2026-12-27T20:00Z,LSU Tigers,Alcorn State Lady Braves,125,37,STATUS_FINAL,False,2026-12-27T22:30:38Z
 401923422,ncaaw,2026-12-27T20:00Z,Ole Miss Rebels,Mississippi Valley State Devilettes,94,51,STATUS_FINAL,False,2026-12-27T22:00:41Z
-401918429,ncaaw,2026-12-28T17:00Z,West Georgia Wolves,Auburn Montgomery Senators,48,19,STATUS_HALFTIME,False,2026-12-28T18:00:58Z
-401928284,ncaaw,2026-12-28T18:00Z,Bowling Green Falcons,Fresno State Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
+401918429,ncaaw,2026-12-28T17:00Z,West Georgia Wolves,Auburn Montgomery Senators,66,40,STATUS_IN_PROGRESS,False,2026-12-28T18:30:47Z
+401928284,ncaaw,2026-12-28T18:00Z,Bowling Green Falcons,Fresno State Bulldogs,22,25,STATUS_IN_PROGRESS,False,2026-12-28T18:30:47Z
 401916023,ncaaw,2026-12-28T19:00Z,Virginia Tech Hokies,Charleston Cougars,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401918550,ncaaw,2026-12-28T19:00Z,Abilene Christian Wildcats,Nelson (TX) Lions,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401918735,ncaaw,2026-12-28T19:00Z,St. Thomas Tommies,Wisconsin Superior Yellowjackets,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
