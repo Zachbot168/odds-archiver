@@ -2615,3 +2615,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-28T14:31:03Z,icehockey_liiga,5f32ba26d3a524f6da7450955911a347,2026-12-28T16:30:00Z,SaiPa,Pelicans,2,draftkings,A,2.85,2.85,2026-12-28T14:30:35Z,own
 2026-12-28T14:31:03Z,icehockey_liiga,5f32ba26d3a524f6da7450955911a347,2026-12-28T16:30:00Z,SaiPa,Pelicans,2,betrivers,H,1.47,1.47,2026-12-28T14:31:01Z,own
 2026-12-28T14:31:03Z,icehockey_liiga,5f32ba26d3a524f6da7450955911a347,2026-12-28T16:30:00Z,SaiPa,Pelicans,2,betrivers,A,2.65,2.65,2026-12-28T14:31:01Z,own
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,pinnacle,H,1.82,1.82,2026-12-28T15:00:52Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,pinnacle,A,2.0,2.0,2026-12-28T15:00:52Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,espnbet,H,1.87,1.87,2026-12-28T15:00:19Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,espnbet,A,1.95,1.95,2026-12-28T15:00:19Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,hardrockbet,H,1.8,1.8,2026-12-28T15:00:39Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,hardrockbet,A,1.95,1.95,2026-12-28T15:00:39Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,draftkings,H,1.8,1.8,2026-12-28T15:00:38Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,draftkings,A,2.05,2.05,2026-12-28T15:00:38Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,betrivers,H,1.88,1.88,2026-12-28T15:00:26Z,archiver
+2026-12-28T15:01:03Z,icehockey_liiga,4a5b504551624c1ddd72288fd3830cc3,2026-12-28T15:30:00Z,Kiekko-Espoo,Tappara,0.5,betrivers,A,1.92,1.92,2026-12-28T15:00:26Z,archiver
