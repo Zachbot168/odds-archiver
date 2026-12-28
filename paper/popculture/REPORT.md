@@ -1,8 +1,8 @@
 # Pop culture paper trading: Rotten Tomatoes and Netflix favourites
 
-Updated 2026-12-28 03:31 UTC. Rules: [RULES-POPCULTURE-2026-12-05.md](../RULES-POPCULTURE-2026-12-05.md). Paper only. No real money before 2027-01-20.
+Updated 2026-12-28 04:01 UTC. Rules: [RULES-POPCULTURE-2026-12-05.md](../RULES-POPCULTURE-2026-12-05.md). Paper only. No real money before 2027-01-20.
 
-Markets decided: 441. Paper bets: 61 (8 open, 53 settled).
+Markets decided: 535. Paper bets: 74 (21 open, 53 settled).
 
 | Group | Settled bets | Events | Won | Return per $ after fee | 95% range (by event) | Median $ traded in prior 24h | Paper P&L (stake capped at shown size) |
 |---|---|---|---|---|---|---|---|
