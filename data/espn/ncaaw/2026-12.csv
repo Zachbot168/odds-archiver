@@ -1049,7 +1049,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401906101,ncaaw,2026-12-29T01:00Z,North Carolina Tar Heels,UNC Wilmington Seahawks,96,53,STATUS_FINAL,False,2026-12-29T02:54:57Z
 401913926,ncaaw,2026-12-29T01:00Z,Texas Longhorns,Harvard Crimson,76,60,STATUS_FINAL,False,2026-12-29T03:30:46Z
 401917772,ncaaw,2026-12-29T03:00Z,Santa Clara Broncos,Dominican (CA) Penguins,101,36,STATUS_FINAL,False,2026-12-29T05:00:48Z
-401929153,ncaaw,2026-12-29T17:00Z,Ohio Bobcats,Ohio Wesleyan Battling Bishops,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
+401929153,ncaaw,2026-12-29T17:00Z,Ohio Bobcats,Ohio Wesleyan Battling Bishops,25,18,STATUS_END_PERIOD,False,2026-12-29T17:30:46Z
 401918617,ncaaw,2026-12-29T18:00Z,Alabama State Lady Hornets,Rust Bearcats,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401921856,ncaaw,2026-12-29T18:00Z,Illinois Fighting Illini,Iowa Hawkeyes,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401929168,ncaaw,2026-12-29T18:00Z,Central Michigan Chippewas,IU Wesleyan Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
