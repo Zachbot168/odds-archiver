@@ -1049,10 +1049,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401906101,ncaaw,2026-12-29T01:00Z,North Carolina Tar Heels,UNC Wilmington Seahawks,96,53,STATUS_FINAL,False,2026-12-29T02:54:57Z
 401913926,ncaaw,2026-12-29T01:00Z,Texas Longhorns,Harvard Crimson,76,60,STATUS_FINAL,False,2026-12-29T03:30:46Z
 401917772,ncaaw,2026-12-29T03:00Z,Santa Clara Broncos,Dominican (CA) Penguins,101,36,STATUS_FINAL,False,2026-12-29T05:00:48Z
-401929153,ncaaw,2026-12-29T17:00Z,Ohio Bobcats,Ohio Wesleyan Battling Bishops,73,55,STATUS_IN_PROGRESS,False,2026-12-29T18:43:01Z
-401918617,ncaaw,2026-12-29T18:00Z,Alabama State Lady Hornets,Rust Bearcats,36,22,STATUS_IN_PROGRESS,False,2026-12-29T18:43:01Z
-401921856,ncaaw,2026-12-29T18:00Z,Illinois Fighting Illini,Iowa Hawkeyes,33,40,STATUS_HALFTIME,False,2026-12-29T18:43:01Z
-401929168,ncaaw,2026-12-29T18:00Z,Central Michigan Chippewas,IU Wesleyan Wildcats,16,39,STATUS_IN_PROGRESS,False,2026-12-29T18:43:01Z
+401929153,ncaaw,2026-12-29T17:00Z,Ohio Bobcats,Ohio Wesleyan Battling Bishops,79,59,STATUS_FINAL,False,2026-12-29T19:00:46Z
+401918617,ncaaw,2026-12-29T18:00Z,Alabama State Lady Hornets,Rust Bearcats,38,26,STATUS_HALFTIME,False,2026-12-29T19:00:46Z
+401921856,ncaaw,2026-12-29T18:00Z,Illinois Fighting Illini,Iowa Hawkeyes,34,42,STATUS_IN_PROGRESS,False,2026-12-29T19:00:46Z
+401929168,ncaaw,2026-12-29T18:00Z,Central Michigan Chippewas,IU Wesleyan Wildcats,22,47,STATUS_HALFTIME,False,2026-12-29T19:00:46Z
 401916105,ncaaw,2026-12-29T19:00Z,Marist Red Foxes,Mount St. Mary's Mountaineers,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401918526,ncaaw,2026-12-29T19:00Z,Stetson Hatters,Central Arkansas Sugar Bears,0,0,STATUS_SCHEDULED,False,2026-12-28T21:00:46Z
 401919882,ncaaw,2026-12-29T19:00Z,Chicago State Cougars,Howard Bison,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
