@@ -1053,18 +1053,18 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918617,ncaaw,2026-12-29T18:00Z,Alabama State Lady Hornets,Rust Bearcats,72,58,STATUS_FINAL,False,2026-12-29T20:00:49Z
 401921856,ncaaw,2026-12-29T18:00Z,Illinois Fighting Illini,Iowa Hawkeyes,61,85,STATUS_FINAL,False,2026-12-29T20:00:49Z
 401929168,ncaaw,2026-12-29T18:00Z,Central Michigan Chippewas,IU Wesleyan Wildcats,64,68,STATUS_FINAL,False,2026-12-29T20:30:44Z
-401916105,ncaaw,2026-12-29T19:00Z,Marist Red Foxes,Mount St. Mary's Mountaineers,46,38,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401918526,ncaaw,2026-12-29T19:00Z,Stetson Hatters,Central Arkansas Sugar Bears,47,52,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401919882,ncaaw,2026-12-29T19:00Z,Chicago State Cougars,Howard Bison,39,53,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401927929,ncaaw,2026-12-29T19:00Z,Elon Phoenix,North Carolina Wesleyan Battling Bishops,80,31,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401927971,ncaaw,2026-12-29T19:00Z,North Carolina A&T Aggies,Lander Senators,63,31,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401930572,ncaaw,2026-12-29T19:00Z,Delaware State Hornets,Notre Dame (MD) Gators,42,27,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401919632,ncaaw,2026-12-29T20:00Z,Towson Tigers,Maryland Eastern Shore Hawks,13,8,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401919903,ncaaw,2026-12-29T20:00Z,Fairleigh Dickinson Knights,Bloomfield Deacons,42,9,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401922062,ncaaw,2026-12-29T20:00Z,Wisconsin Badgers,USC Trojans,19,20,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401922383,ncaaw,2026-12-29T20:00Z,Valparaiso Beacons,Indiana State Sycamores,31,18,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401923345,ncaaw,2026-12-29T20:00Z,Texas Southern Tigers,Southern Arkansas Muleriders,22,16,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
-401928027,ncaaw,2026-12-29T20:00Z,Sam Houston Bearkats,UNT Dallas Trailblazers,37,11,STATUS_IN_PROGRESS,False,2026-12-29T20:30:44Z
+401916105,ncaaw,2026-12-29T19:00Z,Marist Red Foxes,Mount St. Mary's Mountaineers,57,47,STATUS_FINAL,False,2026-12-29T21:00:51Z
+401918526,ncaaw,2026-12-29T19:00Z,Stetson Hatters,Central Arkansas Sugar Bears,53,60,STATUS_FINAL,False,2026-12-29T21:00:51Z
+401919882,ncaaw,2026-12-29T19:00Z,Chicago State Cougars,Howard Bison,69,72,STATUS_IN_PROGRESS,False,2026-12-29T21:00:51Z
+401927929,ncaaw,2026-12-29T19:00Z,Elon Phoenix,North Carolina Wesleyan Battling Bishops,96,36,STATUS_FINAL,False,2026-12-29T21:00:51Z
+401927971,ncaaw,2026-12-29T19:00Z,North Carolina A&T Aggies,Lander Senators,94,38,STATUS_FINAL,False,2026-12-29T21:00:51Z
+401930572,ncaaw,2026-12-29T19:00Z,Delaware State Hornets,Notre Dame (MD) Gators,65,41,STATUS_IN_PROGRESS,False,2026-12-29T21:00:51Z
+401919632,ncaaw,2026-12-29T20:00Z,Towson Tigers,Maryland Eastern Shore Hawks,37,18,STATUS_HALFTIME,False,2026-12-29T21:00:51Z
+401919903,ncaaw,2026-12-29T20:00Z,Fairleigh Dickinson Knights,Bloomfield Deacons,74,25,STATUS_IN_PROGRESS,False,2026-12-29T21:00:51Z
+401922062,ncaaw,2026-12-29T20:00Z,Wisconsin Badgers,USC Trojans,23,38,STATUS_HALFTIME,False,2026-12-29T21:00:51Z
+401922383,ncaaw,2026-12-29T20:00Z,Valparaiso Beacons,Indiana State Sycamores,46,28,STATUS_END_PERIOD,False,2026-12-29T21:00:51Z
+401923345,ncaaw,2026-12-29T20:00Z,Texas Southern Tigers,Southern Arkansas Muleriders,38,30,STATUS_HALFTIME,False,2026-12-29T21:00:51Z
+401928027,ncaaw,2026-12-29T20:00Z,Sam Houston Bearkats,UNT Dallas Trailblazers,60,11,STATUS_HALFTIME,False,2026-12-29T21:00:51Z
 401914119,ncaaw,2026-12-29T23:00Z,Western Carolina Catamounts,Mercer Bears,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401914120,ncaaw,2026-12-29T23:00Z,Chattanooga Mocs,Samford Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401914499,ncaaw,2026-12-29T23:00Z,Buffalo Bulls,Cornell Big Red,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
