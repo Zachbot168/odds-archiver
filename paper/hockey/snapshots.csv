@@ -2799,3 +2799,11 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-29T10:31:11Z,icehockey_liiga,6769af2c9cf44065b94bd8e726ead209,2026-12-29T16:30:00Z,Pelicans,KalPa,6,hardrockbet,A,2.5,2.5,2026-12-29T10:30:50Z,own
 2026-12-29T10:31:11Z,icehockey_liiga,6769af2c9cf44065b94bd8e726ead209,2026-12-29T16:30:00Z,Pelicans,KalPa,6,betrivers,H,1.56,1.56,2026-12-29T10:30:14Z,own
 2026-12-29T10:31:11Z,icehockey_liiga,6769af2c9cf44065b94bd8e726ead209,2026-12-29T16:30:00Z,Pelicans,KalPa,6,betrivers,A,2.43,2.43,2026-12-29T10:30:14Z,own
+2026-12-29T13:31:19Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,2,pinnacle,H,1.72,1.72,2026-12-29T13:31:17Z,own
+2026-12-29T13:31:19Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,2,pinnacle,A,2.15,2.15,2026-12-29T13:31:17Z,own
+2026-12-29T13:31:19Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,2,espnbet,H,1.74,1.74,2026-12-29T13:30:58Z,own
+2026-12-29T13:31:19Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,2,espnbet,A,2.1,2.1,2026-12-29T13:30:58Z,own
+2026-12-29T13:31:19Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,2,draftkings,H,1.74,1.74,2026-12-29T13:31:04Z,own
+2026-12-29T13:31:19Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,2,draftkings,A,2.14,2.14,2026-12-29T13:31:04Z,own
+2026-12-29T13:31:19Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,2,betrivers,H,1.72,1.72,2026-12-29T13:30:45Z,own
+2026-12-29T13:31:19Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,2,betrivers,A,2.12,2.12,2026-12-29T13:30:45Z,own
