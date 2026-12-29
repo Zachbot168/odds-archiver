@@ -3319,3 +3319,7 @@ basketball_wncaab,50ac5faa313210775ab9ef3233464d60,2026-12-29T00:30:00Z,Vanderbi
 basketball_wncaab,50ac5faa313210775ab9ef3233464d60,2026-12-29T00:30:00Z,Vanderbilt Commodores,Arkansas-Little Rock Trojans,kalshi,h2h,Vanderbilt Commodores,,1.0,2026-12-29T00:01:05Z,2026-12-29T00:01:11Z,close
 basketball_wncaab,c3a5fb70ec2974bb751447f50fdd1196,2026-12-29T01:00:00Z,Texas Longhorns,Harvard Crimson,kalshi,h2h,Harvard Crimson,,100.0,2026-12-29T00:30:57Z,2026-12-29T00:31:00Z,close
 basketball_wncaab,c3a5fb70ec2974bb751447f50fdd1196,2026-12-29T01:00:00Z,Texas Longhorns,Harvard Crimson,kalshi,h2h,Texas Longhorns,,1.0,2026-12-29T00:30:57Z,2026-12-29T00:31:00Z,close
+basketball_wncaab,7dd60f9ef0920fa9447009408e86e754,2026-12-29T18:00:00Z,Illinois Fighting Illini,Iowa Hawkeyes,kalshi,h2h,Illinois Fighting Illini,,2.22,2026-12-29T14:00:57Z,2026-12-29T14:01:15Z,early
+basketball_wncaab,7dd60f9ef0920fa9447009408e86e754,2026-12-29T18:00:00Z,Illinois Fighting Illini,Iowa Hawkeyes,kalshi,h2h,Iowa Hawkeyes,,1.75,2026-12-29T14:00:57Z,2026-12-29T14:01:15Z,early
+basketball_wncaab,7dd60f9ef0920fa9447009408e86e754,2026-12-29T18:00:00Z,Illinois Fighting Illini,Iowa Hawkeyes,novig,h2h,Illinois Fighting Illini,,2.25,2026-12-29T14:00:41Z,2026-12-29T14:01:15Z,early
+basketball_wncaab,7dd60f9ef0920fa9447009408e86e754,2026-12-29T18:00:00Z,Illinois Fighting Illini,Iowa Hawkeyes,novig,h2h,Iowa Hawkeyes,,1.74,2026-12-29T14:00:41Z,2026-12-29T14:01:15Z,early
