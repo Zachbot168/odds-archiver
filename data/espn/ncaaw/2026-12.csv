@@ -1033,19 +1033,19 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401915990,ncaaw,2026-12-28T22:00Z,Stanford Cardinal,Cal Poly Mustangs,52,39,STATUS_FINAL,False,2026-12-29T00:00:52Z
 401927026,ncaaw,2026-12-28T22:00Z,Florida Gulf Coast Eagles,New College Mighty Banyans,115,27,STATUS_FINAL,False,2026-12-29T00:00:52Z
 401927945,ncaaw,2026-12-28T22:00Z,Monmouth Hawks,Cheyney (PA) Wolves,103,66,STATUS_FINAL,False,2026-12-29T00:00:52Z
-401911502,ncaaw,2026-12-28T23:00Z,South Carolina Gamecocks,Gardner-Webb Runnin' Bulldogs,101,38,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401916014,ncaaw,2026-12-28T23:00Z,Virginia Cavaliers,Norfolk State Spartans,63,27,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401918268,ncaaw,2026-12-28T23:00Z,Duke Blue Devils,Syracuse Orange,61,31,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401926105,ncaaw,2026-12-28T23:00Z,Jacksonville Dolphins,Fort Lauderdale Eagles,88,28,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401913734,ncaaw,2026-12-29T00:00Z,Miami Hurricanes,Bethune-Cookman Wildcats,31,11,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401913910,ncaaw,2026-12-29T00:00Z,West Florida Argonauts,UT Arlington Mavericks,21,21,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401915893,ncaaw,2026-12-29T00:00Z,Clemson Tigers,Kennesaw State Owls,24,24,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401918269,ncaaw,2026-12-29T00:00Z,Pittsburgh Panthers,Notre Dame Fighting Irish,29,34,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401920321,ncaaw,2026-12-29T00:00Z,SE Louisiana Lady Lions,Louisiana Christian Wildcats,41,20,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401928220,ncaaw,2026-12-29T00:00Z,Auburn Tigers,South Alabama Jaguars,24,22,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401929022,ncaaw,2026-12-29T00:00Z,Cleveland State Vikings,Defiance Yellow Jackets,29,10,STATUS_IN_PROGRESS,False,2026-12-29T00:30:42Z
-401918654,ncaaw,2026-12-29T00:30Z,Arkansas Razorbacks,UL Monroe Warhawks,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
-401918839,ncaaw,2026-12-29T00:30Z,Vanderbilt Commodores,Little Rock Trojans,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
+401911502,ncaaw,2026-12-28T23:00Z,South Carolina Gamecocks,Gardner-Webb Runnin' Bulldogs,107,38,STATUS_FINAL,False,2026-12-29T01:00:49Z
+401916014,ncaaw,2026-12-28T23:00Z,Virginia Cavaliers,Norfolk State Spartans,80,41,STATUS_FINAL,False,2026-12-29T01:00:49Z
+401918268,ncaaw,2026-12-28T23:00Z,Duke Blue Devils,Syracuse Orange,74,55,STATUS_FINAL,False,2026-12-29T01:00:49Z
+401926105,ncaaw,2026-12-28T23:00Z,Jacksonville Dolphins,Fort Lauderdale Eagles,100,37,STATUS_FINAL,False,2026-12-29T01:00:49Z
+401913734,ncaaw,2026-12-29T00:00Z,Miami Hurricanes,Bethune-Cookman Wildcats,41,16,STATUS_HALFTIME,False,2026-12-29T01:00:49Z
+401913910,ncaaw,2026-12-29T00:00Z,West Florida Argonauts,UT Arlington Mavericks,35,26,STATUS_HALFTIME,False,2026-12-29T01:00:49Z
+401915893,ncaaw,2026-12-29T00:00Z,Clemson Tigers,Kennesaw State Owls,35,27,STATUS_HALFTIME,False,2026-12-29T01:00:49Z
+401918269,ncaaw,2026-12-29T00:00Z,Pittsburgh Panthers,Notre Dame Fighting Irish,33,46,STATUS_HALFTIME,False,2026-12-29T01:00:49Z
+401920321,ncaaw,2026-12-29T00:00Z,SE Louisiana Lady Lions,Louisiana Christian Wildcats,59,30,STATUS_IN_PROGRESS,False,2026-12-29T01:00:49Z
+401928220,ncaaw,2026-12-29T00:00Z,Auburn Tigers,South Alabama Jaguars,38,34,STATUS_HALFTIME,False,2026-12-29T01:00:49Z
+401929022,ncaaw,2026-12-29T00:00Z,Cleveland State Vikings,Defiance Yellow Jackets,51,23,STATUS_IN_PROGRESS,False,2026-12-29T01:00:49Z
+401918654,ncaaw,2026-12-29T00:30Z,Arkansas Razorbacks,UL Monroe Warhawks,22,13,STATUS_IN_PROGRESS,False,2026-12-29T01:00:49Z
+401918839,ncaaw,2026-12-29T00:30Z,Vanderbilt Commodores,Little Rock Trojans,33,8,STATUS_IN_PROGRESS,False,2026-12-29T01:00:49Z
 401906101,ncaaw,2026-12-29T01:00Z,North Carolina Tar Heels,UNC Wilmington Seahawks,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401913926,ncaaw,2026-12-29T01:00Z,Texas Longhorns,Harvard Crimson,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
 401917772,ncaaw,2026-12-29T03:00Z,Santa Clara Broncos,Dominican (CA) Penguins,0,0,STATUS_SCHEDULED,False,2026-12-27T00:00:49Z
