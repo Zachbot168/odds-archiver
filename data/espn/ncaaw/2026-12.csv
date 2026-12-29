@@ -1059,12 +1059,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401927929,ncaaw,2026-12-29T19:00Z,Elon Phoenix,North Carolina Wesleyan Battling Bishops,96,36,STATUS_FINAL,False,2026-12-29T21:00:51Z
 401927971,ncaaw,2026-12-29T19:00Z,North Carolina A&T Aggies,Lander Senators,94,38,STATUS_FINAL,False,2026-12-29T21:00:51Z
 401930572,ncaaw,2026-12-29T19:00Z,Delaware State Hornets,Notre Dame (MD) Gators,75,45,STATUS_FINAL,False,2026-12-29T21:30:57Z
-401919632,ncaaw,2026-12-29T20:00Z,Towson Tigers,Maryland Eastern Shore Hawks,46,26,STATUS_IN_PROGRESS,False,2026-12-29T21:30:57Z
+401919632,ncaaw,2026-12-29T20:00Z,Towson Tigers,Maryland Eastern Shore Hawks,66,45,STATUS_IN_PROGRESS,False,2026-12-29T22:00:59Z
 401919903,ncaaw,2026-12-29T20:00Z,Fairleigh Dickinson Knights,Bloomfield Deacons,103,35,STATUS_FINAL,False,2026-12-29T21:30:57Z
-401922062,ncaaw,2026-12-29T20:00Z,Wisconsin Badgers,USC Trojans,40,60,STATUS_IN_PROGRESS,False,2026-12-29T21:30:57Z
-401922383,ncaaw,2026-12-29T20:00Z,Valparaiso Beacons,Indiana State Sycamores,65,41,STATUS_END_PERIOD,False,2026-12-29T21:30:57Z
-401923345,ncaaw,2026-12-29T20:00Z,Texas Southern Tigers,Southern Arkansas Muleriders,64,43,STATUS_IN_PROGRESS,False,2026-12-29T21:30:57Z
-401928027,ncaaw,2026-12-29T20:00Z,Sam Houston Bearkats,UNT Dallas Trailblazers,83,32,STATUS_IN_PROGRESS,False,2026-12-29T21:30:57Z
+401922062,ncaaw,2026-12-29T20:00Z,Wisconsin Badgers,USC Trojans,55,79,STATUS_FINAL,False,2026-12-29T22:00:59Z
+401922383,ncaaw,2026-12-29T20:00Z,Valparaiso Beacons,Indiana State Sycamores,76,59,STATUS_FINAL,False,2026-12-29T22:00:59Z
+401923345,ncaaw,2026-12-29T20:00Z,Texas Southern Tigers,Southern Arkansas Muleriders,84,55,STATUS_FINAL,False,2026-12-29T22:00:59Z
+401928027,ncaaw,2026-12-29T20:00Z,Sam Houston Bearkats,UNT Dallas Trailblazers,92,48,STATUS_FINAL,False,2026-12-29T22:00:59Z
 401914119,ncaaw,2026-12-29T23:00Z,Western Carolina Catamounts,Mercer Bears,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401914120,ncaaw,2026-12-29T23:00Z,Chattanooga Mocs,Samford Bulldogs,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
 401914499,ncaaw,2026-12-29T23:00Z,Buffalo Bulls,Cornell Big Red,0,0,STATUS_SCHEDULED,False,2026-12-28T00:01:11Z
