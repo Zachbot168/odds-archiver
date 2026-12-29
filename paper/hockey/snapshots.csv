@@ -2761,3 +2761,11 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-28T17:31:06Z,icehockey_sweden_hockey_league,1898d2b4ced9be9d53db0c8ed91660de,2026-12-28T18:00:00Z,Timrå IK,Skellefteå AIK,0.5,pinnacle,A,1.7,1.7,2026-12-28T17:30:59Z,archiver
 2026-12-28T17:31:06Z,icehockey_sweden_hockey_league,1898d2b4ced9be9d53db0c8ed91660de,2026-12-28T18:00:00Z,Timrå IK,Skellefteå AIK,0.5,draftkings,H,2.2,2.2,2026-12-28T17:30:28Z,archiver
 2026-12-28T17:31:06Z,icehockey_sweden_hockey_league,1898d2b4ced9be9d53db0c8ed91660de,2026-12-28T18:00:00Z,Timrå IK,Skellefteå AIK,0.5,draftkings,A,1.7,1.7,2026-12-28T17:30:28Z,archiver
+2026-12-29T09:31:15Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,6,pinnacle,H,1.68,1.68,2026-12-29T09:31:01Z,own
+2026-12-29T09:31:15Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,6,pinnacle,A,2.18,2.18,2026-12-29T09:31:01Z,own
+2026-12-29T09:31:15Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,6,espnbet,H,1.67,1.67,2026-12-29T09:30:19Z,own
+2026-12-29T09:31:15Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,6,espnbet,A,2.2,2.2,2026-12-29T09:30:19Z,own
+2026-12-29T09:31:15Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,6,draftkings,H,1.65,1.65,2026-12-29T09:30:33Z,own
+2026-12-29T09:31:15Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,6,draftkings,A,2.3,2.3,2026-12-29T09:30:33Z,own
+2026-12-29T09:31:15Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,6,betrivers,H,1.71,1.71,2026-12-29T09:31:02Z,own
+2026-12-29T09:31:15Z,icehockey_liiga,69f5b6e2a076a590ba5e375f93fc1efe,2026-12-29T15:30:00Z,Ässät,Jukurit,6,betrivers,A,2.15,2.15,2026-12-29T09:31:02Z,own
