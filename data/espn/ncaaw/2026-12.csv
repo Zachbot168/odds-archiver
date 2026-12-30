@@ -1099,13 +1099,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401919540,ncaaw,2026-12-30T19:00Z,Colgate Raiders,Bucknell Bison,58,72,STATUS_FINAL,False,2026-12-30T21:00:50Z
 401919920,ncaaw,2026-12-30T19:00Z,Le Moyne Dolphins,Marywood Pacers,102,37,STATUS_FINAL,False,2026-12-30T21:00:50Z
 401919963,ncaaw,2026-12-30T19:00Z,Wagner Seahawks,SUNY New Paltz Hawks,72,51,STATUS_FINAL,False,2026-12-30T21:00:50Z
-401923832,ncaaw,2026-12-30T19:00Z,Longwood Lancers,Presbyterian Blue Hose,83,69,STATUS_IN_PROGRESS,False,2026-12-30T21:00:50Z
+401923832,ncaaw,2026-12-30T19:00Z,Longwood Lancers,Presbyterian Blue Hose,86,73,STATUS_FINAL,False,2026-12-30T21:14:02Z
 401927986,ncaaw,2026-12-30T19:00Z,Delaware Blue Hens,Saint Francis Red Wolves,106,13,STATUS_FINAL,False,2026-12-30T21:00:50Z
-401928265,ncaaw,2026-12-30T20:00Z,Colorado State Rams,South Dakota Mines Hardrockers,51,34,STATUS_HALFTIME,False,2026-12-30T21:00:50Z
-401922064,ncaaw,2026-12-30T21:00Z,Maryland Terrapins,Minnesota Golden Gophers,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
-401922867,ncaaw,2026-12-30T21:00Z,Utah Utes,Houston Cougars,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
+401928265,ncaaw,2026-12-30T20:00Z,Colorado State Rams,South Dakota Mines Hardrockers,65,39,STATUS_IN_PROGRESS,False,2026-12-30T21:14:02Z
+401922064,ncaaw,2026-12-30T21:00Z,Maryland Terrapins,Minnesota Golden Gophers,6,4,STATUS_IN_PROGRESS,False,2026-12-30T21:14:02Z
+401922867,ncaaw,2026-12-30T21:00Z,Utah Utes,Houston Cougars,12,6,STATUS_IN_PROGRESS,False,2026-12-30T21:14:02Z
 401929324,ncaaw,2026-12-30T21:00Z,Western Illinois Leathernecks,Culver Stockton Wildcats,0,0,STATUS_SCHEDULED,False,2026-12-30T04:01:08Z
-401931637,ncaaw,2026-12-30T21:00Z,Florida A&M Rattlers,Fort Lauderdale Eagles,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
+401931637,ncaaw,2026-12-30T21:00Z,Florida A&M Rattlers,Fort Lauderdale Eagles,10,0,STATUS_IN_PROGRESS,False,2026-12-30T21:14:02Z
 401917194,ncaaw,2026-12-30T22:00Z,Yale Bulldogs,New Haven Chargers,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401918804,ncaaw,2026-12-30T23:00Z,North Dakota State Bison,Dordt Defenders,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401919337,ncaaw,2026-12-30T23:00Z,SIU Edwardsville Cougars,Lindenwood Lions,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
