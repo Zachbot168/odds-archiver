@@ -1102,11 +1102,11 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401923832,ncaaw,2026-12-30T19:00Z,Longwood Lancers,Presbyterian Blue Hose,86,73,STATUS_FINAL,False,2026-12-30T21:14:02Z
 401927986,ncaaw,2026-12-30T19:00Z,Delaware Blue Hens,Saint Francis Red Wolves,106,13,STATUS_FINAL,False,2026-12-30T21:00:50Z
 401928265,ncaaw,2026-12-30T20:00Z,Colorado State Rams,South Dakota Mines Hardrockers,92,53,STATUS_FINAL,False,2026-12-30T22:00:48Z
-401922064,ncaaw,2026-12-30T21:00Z,Maryland Terrapins,Minnesota Golden Gophers,36,32,STATUS_HALFTIME,False,2026-12-30T22:00:48Z
-401922867,ncaaw,2026-12-30T21:00Z,Utah Utes,Houston Cougars,37,38,STATUS_HALFTIME,False,2026-12-30T22:00:48Z
-401929324,ncaaw,2026-12-30T21:00Z,Western Illinois Leathernecks,Culver Stockton Wildcats,41,28,STATUS_HALFTIME,False,2026-12-30T22:00:48Z
-401931637,ncaaw,2026-12-30T21:00Z,Florida A&M Rattlers,Fort Lauderdale Eagles,58,6,STATUS_HALFTIME,False,2026-12-30T22:00:48Z
-401917194,ncaaw,2026-12-30T22:00Z,Yale Bulldogs,New Haven Chargers,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
+401922064,ncaaw,2026-12-30T21:00Z,Maryland Terrapins,Minnesota Golden Gophers,57,59,STATUS_IN_PROGRESS,False,2026-12-30T22:30:45Z
+401922867,ncaaw,2026-12-30T21:00Z,Utah Utes,Houston Cougars,52,58,STATUS_END_PERIOD,False,2026-12-30T22:30:45Z
+401929324,ncaaw,2026-12-30T21:00Z,Western Illinois Leathernecks,Culver Stockton Wildcats,61,36,STATUS_IN_PROGRESS,False,2026-12-30T22:30:45Z
+401931637,ncaaw,2026-12-30T21:00Z,Florida A&M Rattlers,Fort Lauderdale Eagles,85,20,STATUS_IN_PROGRESS,False,2026-12-30T22:30:45Z
+401917194,ncaaw,2026-12-30T22:00Z,Yale Bulldogs,New Haven Chargers,19,18,STATUS_IN_PROGRESS,False,2026-12-30T22:30:45Z
 401918804,ncaaw,2026-12-30T23:00Z,North Dakota State Bison,Dordt Defenders,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401919337,ncaaw,2026-12-30T23:00Z,SIU Edwardsville Cougars,Lindenwood Lions,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401919498,ncaaw,2026-12-30T23:00Z,Army Black Knights,Holy Cross Crusaders,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
