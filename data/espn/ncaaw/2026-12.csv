@@ -1091,7 +1091,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922063,ncaaw,2026-12-30T01:00Z,Nebraska Cornhuskers,Washington Huskies,73,75,STATUS_FINAL,False,2026-12-30T03:00:48Z
 401922382,ncaaw,2026-12-30T01:00Z,UIC Flames,Evansville Purple Aces,72,48,STATUS_FINAL,False,2026-12-30T03:00:48Z
 401928543,ncaaw,2026-12-30T02:00Z,San Diego State Aztecs,Point Loma Nazarene Sea Lions,71,37,STATUS_FINAL,False,2026-12-30T04:01:08Z
-401928875,ncaaw,2026-12-30T17:00Z,George Mason Patriots,Dayton Flyers,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
+401928875,ncaaw,2026-12-30T17:00Z,George Mason Patriots,Dayton Flyers,17,16,STATUS_IN_PROGRESS,False,2026-12-30T17:30:55Z
 401923026,ncaaw,2026-12-30T18:00Z,Seton Hall Pirates,Creighton Bluejays,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401926090,ncaaw,2026-12-30T18:00Z,Lafayette Leopards,Navy Midshipmen,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401927628,ncaaw,2026-12-30T18:00Z,Temple Owls,Charlotte 49ers,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
