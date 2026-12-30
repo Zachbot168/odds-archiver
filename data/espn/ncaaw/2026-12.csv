@@ -1091,10 +1091,10 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922063,ncaaw,2026-12-30T01:00Z,Nebraska Cornhuskers,Washington Huskies,73,75,STATUS_FINAL,False,2026-12-30T03:00:48Z
 401922382,ncaaw,2026-12-30T01:00Z,UIC Flames,Evansville Purple Aces,72,48,STATUS_FINAL,False,2026-12-30T03:00:48Z
 401928543,ncaaw,2026-12-30T02:00Z,San Diego State Aztecs,Point Loma Nazarene Sea Lions,71,37,STATUS_FINAL,False,2026-12-30T04:01:08Z
-401928875,ncaaw,2026-12-30T17:00Z,George Mason Patriots,Dayton Flyers,33,31,STATUS_HALFTIME,False,2026-12-30T18:00:48Z
-401923026,ncaaw,2026-12-30T18:00Z,Seton Hall Pirates,Creighton Bluejays,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
-401926090,ncaaw,2026-12-30T18:00Z,Lafayette Leopards,Navy Midshipmen,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
-401927628,ncaaw,2026-12-30T18:00Z,Temple Owls,Charlotte 49ers,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
+401928875,ncaaw,2026-12-30T17:00Z,George Mason Patriots,Dayton Flyers,45,50,STATUS_END_PERIOD,False,2026-12-30T18:31:01Z
+401923026,ncaaw,2026-12-30T18:00Z,Seton Hall Pirates,Creighton Bluejays,19,17,STATUS_IN_PROGRESS,False,2026-12-30T18:31:01Z
+401926090,ncaaw,2026-12-30T18:00Z,Lafayette Leopards,Navy Midshipmen,20,22,STATUS_IN_PROGRESS,False,2026-12-30T18:31:01Z
+401927628,ncaaw,2026-12-30T18:00Z,Temple Owls,Charlotte 49ers,16,20,STATUS_IN_PROGRESS,False,2026-12-30T18:31:01Z
 401919471,ncaaw,2026-12-30T19:00Z,Lehigh Mountain Hawks,American University Eagles,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401919540,ncaaw,2026-12-30T19:00Z,Colgate Raiders,Bucknell Bison,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401919920,ncaaw,2026-12-30T19:00Z,Le Moyne Dolphins,Marywood Pacers,0,0,STATUS_SCHEDULED,False,2026-12-30T15:30:48Z
