@@ -1092,15 +1092,15 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922382,ncaaw,2026-12-30T01:00Z,UIC Flames,Evansville Purple Aces,72,48,STATUS_FINAL,False,2026-12-30T03:00:48Z
 401928543,ncaaw,2026-12-30T02:00Z,San Diego State Aztecs,Point Loma Nazarene Sea Lions,71,37,STATUS_FINAL,False,2026-12-30T04:01:08Z
 401928875,ncaaw,2026-12-30T17:00Z,George Mason Patriots,Dayton Flyers,57,70,STATUS_FINAL,False,2026-12-30T19:00:49Z
-401923026,ncaaw,2026-12-30T18:00Z,Seton Hall Pirates,Creighton Bluejays,42,46,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
-401926090,ncaaw,2026-12-30T18:00Z,Lafayette Leopards,Navy Midshipmen,53,53,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
-401927628,ncaaw,2026-12-30T18:00Z,Temple Owls,Charlotte 49ers,42,48,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
-401919471,ncaaw,2026-12-30T19:00Z,Lehigh Mountain Hawks,American University Eagles,21,7,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
-401919540,ncaaw,2026-12-30T19:00Z,Colgate Raiders,Bucknell Bison,28,23,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
-401919920,ncaaw,2026-12-30T19:00Z,Le Moyne Dolphins,Marywood Pacers,36,15,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
-401919963,ncaaw,2026-12-30T19:00Z,Wagner Seahawks,SUNY New Paltz Hawks,26,23,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
-401923832,ncaaw,2026-12-30T19:00Z,Longwood Lancers,Presbyterian Blue Hose,27,29,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
-401927986,ncaaw,2026-12-30T19:00Z,Delaware Blue Hens,Saint Francis Red Wolves,41,5,STATUS_IN_PROGRESS,False,2026-12-30T19:30:45Z
+401923026,ncaaw,2026-12-30T18:00Z,Seton Hall Pirates,Creighton Bluejays,55,57,STATUS_IN_PROGRESS,False,2026-12-30T20:01:03Z
+401926090,ncaaw,2026-12-30T18:00Z,Lafayette Leopards,Navy Midshipmen,68,78,STATUS_FINAL,False,2026-12-30T20:01:03Z
+401927628,ncaaw,2026-12-30T18:00Z,Temple Owls,Charlotte 49ers,59,62,STATUS_IN_PROGRESS,False,2026-12-30T20:01:03Z
+401919471,ncaaw,2026-12-30T19:00Z,Lehigh Mountain Hawks,American University Eagles,39,20,STATUS_IN_PROGRESS,False,2026-12-30T20:01:03Z
+401919540,ncaaw,2026-12-30T19:00Z,Colgate Raiders,Bucknell Bison,32,37,STATUS_IN_PROGRESS,False,2026-12-30T20:01:03Z
+401919920,ncaaw,2026-12-30T19:00Z,Le Moyne Dolphins,Marywood Pacers,60,19,STATUS_IN_PROGRESS,False,2026-12-30T20:01:03Z
+401919963,ncaaw,2026-12-30T19:00Z,Wagner Seahawks,SUNY New Paltz Hawks,39,32,STATUS_IN_PROGRESS,False,2026-12-30T20:01:03Z
+401923832,ncaaw,2026-12-30T19:00Z,Longwood Lancers,Presbyterian Blue Hose,38,43,STATUS_HALFTIME,False,2026-12-30T20:01:03Z
+401927986,ncaaw,2026-12-30T19:00Z,Delaware Blue Hens,Saint Francis Red Wolves,64,5,STATUS_IN_PROGRESS,False,2026-12-30T20:01:03Z
 401928265,ncaaw,2026-12-30T20:00Z,Colorado State Rams,South Dakota Mines Hardrockers,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401922064,ncaaw,2026-12-30T21:00Z,Maryland Terrapins,Minnesota Golden Gophers,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
 401922867,ncaaw,2026-12-30T21:00Z,Utah Utes,Houston Cougars,0,0,STATUS_SCHEDULED,False,2026-12-29T00:00:52Z
@@ -1192,13 +1192,13 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401913911,ncaaw,2026-12-31T21:00Z,Eastern Kentucky Colonels,West Florida Argonauts,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401914340,ncaaw,2026-12-31T21:00Z,Utah Tech Trailblazers,Idaho Vandals,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401914341,ncaaw,2026-12-31T21:00Z,Northern Colorado Bears,Montana Lady Griz,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
+401914362,ncaaw,2026-12-31T21:00Z,Portland State Vikings,Montana State Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-30T20:01:03Z
 401917774,ncaaw,2026-12-31T21:00Z,Denver Pioneers,Santa Clara Broncos,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401917776,ncaaw,2026-12-31T21:00Z,Pepperdine Waves,San Francisco Dons,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401918770,ncaaw,2026-12-31T21:00Z,Boise State Broncos,South Dakota Coyotes,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401920095,ncaaw,2026-12-31T21:00Z,Lamar Cardinals,SE Louisiana Lady Lions,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401921552,ncaaw,2026-12-31T21:00Z,Cal State Northridge Matadors,Sacramento State Hornets,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401912088,ncaaw,2026-12-31T22:00Z,UL Monroe Warhawks,Old Dominion Monarchs,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
-401914362,ncaaw,2026-12-31T22:00Z,Portland State Vikings,Montana State Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401917773,ncaaw,2026-12-31T22:00Z,San Diego Toreros,Saint Mary's Gaels,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401917775,ncaaw,2026-12-31T22:00Z,Pacific Tigers,Portland Pilots,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401917777,ncaaw,2026-12-31T22:00Z,Loyola Marymount Lions,Seattle U Redhawks,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
