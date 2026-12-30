@@ -2915,3 +2915,51 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-30T10:31:14Z,icehockey_liiga,9b9ff57363e4c757fa8453fbeb08256a,2026-12-30T16:30:00Z,SaiPa,Lukko,6,hardrockbet,A,2.35,2.35,2026-12-30T10:30:54Z,own
 2026-12-30T10:31:14Z,icehockey_liiga,9b9ff57363e4c757fa8453fbeb08256a,2026-12-30T16:30:00Z,SaiPa,Lukko,6,betrivers,H,1.56,1.56,2026-12-30T10:30:58Z,own
 2026-12-30T10:31:14Z,icehockey_liiga,9b9ff57363e4c757fa8453fbeb08256a,2026-12-30T16:30:00Z,SaiPa,Lukko,6,betrivers,A,2.4,2.4,2026-12-30T10:30:58Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,79d73c557f0001130c79029f9e80f681,2026-12-30T18:00:00Z,Brynäs IF,Djurgårdens IF,6,kalshi,H,1.37,1.3446,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,79d73c557f0001130c79029f9e80f681,2026-12-30T18:00:00Z,Brynäs IF,Djurgårdens IF,6,kalshi,A,3.45,3.2866,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,79d73c557f0001130c79029f9e80f681,2026-12-30T18:00:00Z,Brynäs IF,Djurgårdens IF,6,espnbet,H,1.36,1.36,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,79d73c557f0001130c79029f9e80f681,2026-12-30T18:00:00Z,Brynäs IF,Djurgårdens IF,6,espnbet,A,3.1,3.1,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,79d73c557f0001130c79029f9e80f681,2026-12-30T18:00:00Z,Brynäs IF,Djurgårdens IF,6,pinnacle,H,1.31,1.31,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,79d73c557f0001130c79029f9e80f681,2026-12-30T18:00:00Z,Brynäs IF,Djurgårdens IF,6,pinnacle,A,3.34,3.34,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,79d73c557f0001130c79029f9e80f681,2026-12-30T18:00:00Z,Brynäs IF,Djurgårdens IF,6,draftkings,H,1.4,1.4,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,79d73c557f0001130c79029f9e80f681,2026-12-30T18:00:00Z,Brynäs IF,Djurgårdens IF,6,draftkings,A,3.05,3.05,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,23632514ba67a253c19e63fc57b3219b,2026-12-30T18:00:00Z,Färjestad BK,Linköping HC,6,kalshi,H,1.25,1.2327,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,23632514ba67a253c19e63fc57b3219b,2026-12-30T18:00:00Z,Färjestad BK,Linköping HC,6,kalshi,A,4.55,4.3144,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,23632514ba67a253c19e63fc57b3219b,2026-12-30T18:00:00Z,Färjestad BK,Linköping HC,6,espnbet,H,1.24,1.24,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,23632514ba67a253c19e63fc57b3219b,2026-12-30T18:00:00Z,Färjestad BK,Linköping HC,6,espnbet,A,3.8,3.8,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,23632514ba67a253c19e63fc57b3219b,2026-12-30T18:00:00Z,Färjestad BK,Linköping HC,6,draftkings,H,1.28,1.28,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,23632514ba67a253c19e63fc57b3219b,2026-12-30T18:00:00Z,Färjestad BK,Linköping HC,6,draftkings,A,3.8,3.8,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,23632514ba67a253c19e63fc57b3219b,2026-12-30T18:00:00Z,Färjestad BK,Linköping HC,6,pinnacle,H,1.2,1.2,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,23632514ba67a253c19e63fc57b3219b,2026-12-30T18:00:00Z,Färjestad BK,Linköping HC,6,pinnacle,A,4.23,4.23,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,d4e34b541d693ef2776a12e4ae84bef7,2026-12-30T18:00:00Z,HV71,Örebro HK,6,kalshi,H,1.89,1.8297,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,d4e34b541d693ef2776a12e4ae84bef7,2026-12-30T18:00:00Z,HV71,Örebro HK,6,kalshi,A,1.96,1.895,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,d4e34b541d693ef2776a12e4ae84bef7,2026-12-30T18:00:00Z,HV71,Örebro HK,6,espnbet,H,1.83,1.83,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,d4e34b541d693ef2776a12e4ae84bef7,2026-12-30T18:00:00Z,HV71,Örebro HK,6,espnbet,A,1.91,1.91,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,d4e34b541d693ef2776a12e4ae84bef7,2026-12-30T18:00:00Z,HV71,Örebro HK,6,pinnacle,H,1.87,1.87,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,d4e34b541d693ef2776a12e4ae84bef7,2026-12-30T18:00:00Z,HV71,Örebro HK,6,pinnacle,A,1.93,1.93,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,d4e34b541d693ef2776a12e4ae84bef7,2026-12-30T18:00:00Z,HV71,Örebro HK,6,draftkings,H,1.87,1.87,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,d4e34b541d693ef2776a12e4ae84bef7,2026-12-30T18:00:00Z,HV71,Örebro HK,6,draftkings,A,1.95,1.95,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,49f829cea25ad67d8e7988155ac969b0,2026-12-30T18:00:00Z,IF Björklöven,Skellefteå AIK,6,espnbet,H,3.2,3.2,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,49f829cea25ad67d8e7988155ac969b0,2026-12-30T18:00:00Z,IF Björklöven,Skellefteå AIK,6,espnbet,A,1.35,1.35,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,49f829cea25ad67d8e7988155ac969b0,2026-12-30T18:00:00Z,IF Björklöven,Skellefteå AIK,6,pinnacle,H,3.62,3.62,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,49f829cea25ad67d8e7988155ac969b0,2026-12-30T18:00:00Z,IF Björklöven,Skellefteå AIK,6,pinnacle,A,1.27,1.27,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,49f829cea25ad67d8e7988155ac969b0,2026-12-30T18:00:00Z,IF Björklöven,Skellefteå AIK,6,draftkings,H,3.25,3.25,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,49f829cea25ad67d8e7988155ac969b0,2026-12-30T18:00:00Z,IF Björklöven,Skellefteå AIK,6,draftkings,A,1.36,1.36,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,49f829cea25ad67d8e7988155ac969b0,2026-12-30T18:00:00Z,IF Björklöven,Skellefteå AIK,6,kalshi,H,3.7,3.5202,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,49f829cea25ad67d8e7988155ac969b0,2026-12-30T18:00:00Z,IF Björklöven,Skellefteå AIK,6,kalshi,A,1.33,1.3073,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,c8ec3c330cf3b0f13f2d9a6922d2d8dc,2026-12-30T18:00:00Z,Luleå HF,Timrå IK,6,kalshi,H,1.59,1.5497,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,c8ec3c330cf3b0f13f2d9a6922d2d8dc,2026-12-30T18:00:00Z,Luleå HF,Timrå IK,6,kalshi,A,2.5,2.3992,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,c8ec3c330cf3b0f13f2d9a6922d2d8dc,2026-12-30T18:00:00Z,Luleå HF,Timrå IK,6,espnbet,H,1.61,1.61,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,c8ec3c330cf3b0f13f2d9a6922d2d8dc,2026-12-30T18:00:00Z,Luleå HF,Timrå IK,6,espnbet,A,2.3,2.3,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,c8ec3c330cf3b0f13f2d9a6922d2d8dc,2026-12-30T18:00:00Z,Luleå HF,Timrå IK,6,pinnacle,H,1.55,1.55,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,c8ec3c330cf3b0f13f2d9a6922d2d8dc,2026-12-30T18:00:00Z,Luleå HF,Timrå IK,6,pinnacle,A,2.44,2.44,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,c8ec3c330cf3b0f13f2d9a6922d2d8dc,2026-12-30T18:00:00Z,Luleå HF,Timrå IK,6,draftkings,H,1.56,1.56,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,c8ec3c330cf3b0f13f2d9a6922d2d8dc,2026-12-30T18:00:00Z,Luleå HF,Timrå IK,6,draftkings,A,2.5,2.5,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,6,espnbet,H,1.59,1.59,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,6,espnbet,A,2.35,2.35,2026-12-30T12:00:54Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,6,pinnacle,H,1.55,1.55,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,6,pinnacle,A,2.43,2.43,2026-12-30T12:01:06Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,6,kalshi,H,1.59,1.5497,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,6,kalshi,A,2.44,2.3432,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,6,draftkings,H,1.57,1.57,2026-12-30T12:00:52Z,own
+2026-12-30T12:01:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,6,draftkings,A,2.45,2.45,2026-12-30T12:00:52Z,own
