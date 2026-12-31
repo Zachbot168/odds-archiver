@@ -1163,7 +1163,6 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922389,ncaaw,2026-12-31T18:00Z,Evansville Purple Aces,Southern Illinois Salukis,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401922847,ncaaw,2026-12-31T18:00Z,Incarnate Word Cardinals,UT Rio Grande Valley Vaqueros,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401923029,ncaaw,2026-12-31T18:00Z,Providence Friars,Marquette Golden Eagles,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
-401926099,ncaaw,2026-12-31T18:00Z,North Alabama Lions,Bellarmine Knights,0,0,STATUS_SCHEDULED,False,2026-12-31T04:30:41Z
 401912828,ncaaw,2026-12-31T19:00Z,Georgia Lady Bulldogs,Texas Longhorns,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401913346,ncaaw,2026-12-31T19:00Z,UMass Lowell River Hawks,UAlbany Great Danes,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401913895,ncaaw,2026-12-31T19:00Z,Austin Peay Governors,Queens University Royals,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
@@ -1181,6 +1180,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401920446,ncaaw,2026-12-31T19:00Z,Texas A&M-Corpus Christi Islanders,Houston Christian Huskies,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401922388,ncaaw,2026-12-31T19:00Z,Indiana State Sycamores,Northern Iowa Panthers,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401922663,ncaaw,2026-12-31T19:00Z,Nicholls Colonels,Northwestern State Lady Demons,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
+401926099,ncaaw,2026-12-31T19:00Z,North Alabama Lions,Bellarmine Knights,0,0,STATUS_SCHEDULED,False,2026-12-31T16:00:45Z
 401927093,ncaaw,2026-12-31T19:00Z,Stetson Hatters,Little Rock Trojans,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401912086,ncaaw,2026-12-31T20:00Z,Louisiana Ragin' Cajuns,Georgia Southern Eagles,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401912826,ncaaw,2026-12-31T20:00Z,Texas A&M Aggies,Tennessee Lady Volunteers,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
