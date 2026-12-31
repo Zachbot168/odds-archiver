@@ -1150,7 +1150,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401928300,ncaaw,2026-12-31T02:00Z,Gonzaga Bulldogs,South Dakota State Jackrabbits,69,68,STATUS_FINAL,False,2026-12-31T04:00:46Z
 401920473,ncaaw,2026-12-31T02:30Z,UNLV Lady Rebels,UC Davis Aggies,87,64,STATUS_FINAL,False,2026-12-31T04:30:41Z
 401928028,ncaaw,2026-12-31T03:00Z,San José State Spartans,Grand Canyon Lopes,67,87,STATUS_FINAL,False,2026-12-31T05:00:46Z
-401928070,ncaaw,2026-12-31T04:00Z,Hawai'i Rainbow Wahine,Nevada Wolf Pack,60,61,STATUS_IN_PROGRESS,False,2026-12-31T06:01:01Z
+401928070,ncaaw,2026-12-31T04:00Z,Hawai'i Rainbow Wahine,Nevada Wolf Pack,60,64,STATUS_FINAL,False,2026-12-31T06:30:44Z
 401918044,ncaaw,2026-12-31T17:00Z,Boston College Eagles,Louisville Cardinals,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401920217,ncaaw,2026-12-31T17:00Z,East Texas A&M Lions,LSU New Orleans Privateers,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401913343,ncaaw,2026-12-31T18:00Z,Binghamton Bearcats,UMBC Retrievers,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
