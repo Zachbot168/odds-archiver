@@ -1182,21 +1182,21 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922663,ncaaw,2026-12-31T19:00Z,Nicholls Colonels,Northwestern State Lady Demons,64,54,STATUS_FINAL,False,2026-12-31T21:00:44Z
 401926099,ncaaw,2026-12-31T19:00Z,North Alabama Lions,Bellarmine Knights,56,37,STATUS_FINAL,False,2026-12-31T21:00:44Z
 401927093,ncaaw,2026-12-31T19:00Z,Stetson Hatters,Little Rock Trojans,58,72,STATUS_FINAL,False,2026-12-31T21:30:44Z
-401912086,ncaaw,2026-12-31T20:00Z,Louisiana Ragin' Cajuns,Georgia Southern Eagles,47,44,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401912826,ncaaw,2026-12-31T20:00Z,Texas A&M Aggies,Tennessee Lady Volunteers,45,60,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401912827,ncaaw,2026-12-31T20:00Z,Florida Gators,Kentucky Wildcats,45,63,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401914363,ncaaw,2026-12-31T20:00Z,Northern Arizona Lumberjacks,Weber State Wildcats,65,79,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401927633,ncaaw,2026-12-31T20:00Z,Tulsa Golden Hurricane,Memphis Tigers,50,61,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401912825,ncaaw,2026-12-31T21:00Z,Missouri Tigers,Mississippi State Bulldogs,11,22,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401913345,ncaaw,2026-12-31T21:00Z,New Hampshire Wildcats,Bryant Bulldogs,6,20,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401913911,ncaaw,2026-12-31T21:00Z,Eastern Kentucky Colonels,West Florida Argonauts,30,15,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401914340,ncaaw,2026-12-31T21:00Z,Utah Tech Trailblazers,Idaho Vandals,15,20,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401914341,ncaaw,2026-12-31T21:00Z,Northern Colorado Bears,Montana Lady Griz,17,9,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401917774,ncaaw,2026-12-31T21:00Z,Denver Pioneers,Santa Clara Broncos,25,19,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401917776,ncaaw,2026-12-31T21:00Z,Pepperdine Waves,San Francisco Dons,26,21,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401918770,ncaaw,2026-12-31T21:00Z,Boise State Broncos,South Dakota Coyotes,27,20,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401920095,ncaaw,2026-12-31T21:00Z,Lamar Cardinals,SE Louisiana Lady Lions,24,20,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
-401921552,ncaaw,2026-12-31T21:00Z,Cal State Northridge Matadors,Sacramento State Hornets,23,21,STATUS_IN_PROGRESS,False,2026-12-31T21:30:44Z
+401912086,ncaaw,2026-12-31T20:00Z,Louisiana Ragin' Cajuns,Georgia Southern Eagles,66,63,STATUS_IN_PROGRESS,False,2026-12-31T22:00:46Z
+401912826,ncaaw,2026-12-31T20:00Z,Texas A&M Aggies,Tennessee Lady Volunteers,71,85,STATUS_IN_PROGRESS,False,2026-12-31T22:00:46Z
+401912827,ncaaw,2026-12-31T20:00Z,Florida Gators,Kentucky Wildcats,59,79,STATUS_FINAL,False,2026-12-31T22:00:46Z
+401914363,ncaaw,2026-12-31T20:00Z,Northern Arizona Lumberjacks,Weber State Wildcats,90,94,STATUS_END_PERIOD,False,2026-12-31T22:00:46Z
+401927633,ncaaw,2026-12-31T20:00Z,Tulsa Golden Hurricane,Memphis Tigers,58,73,STATUS_FINAL,False,2026-12-31T22:00:46Z
+401912825,ncaaw,2026-12-31T21:00Z,Missouri Tigers,Mississippi State Bulldogs,35,36,STATUS_HALFTIME,False,2026-12-31T22:00:46Z
+401913345,ncaaw,2026-12-31T21:00Z,New Hampshire Wildcats,Bryant Bulldogs,20,33,STATUS_HALFTIME,False,2026-12-31T22:00:46Z
+401913911,ncaaw,2026-12-31T21:00Z,Eastern Kentucky Colonels,West Florida Argonauts,35,21,STATUS_IN_PROGRESS,False,2026-12-31T22:00:46Z
+401914340,ncaaw,2026-12-31T21:00Z,Utah Tech Trailblazers,Idaho Vandals,27,42,STATUS_HALFTIME,False,2026-12-31T22:00:46Z
+401914341,ncaaw,2026-12-31T21:00Z,Northern Colorado Bears,Montana Lady Griz,30,20,STATUS_HALFTIME,False,2026-12-31T22:00:46Z
+401917774,ncaaw,2026-12-31T21:00Z,Denver Pioneers,Santa Clara Broncos,37,28,STATUS_HALFTIME,False,2026-12-31T22:00:46Z
+401917776,ncaaw,2026-12-31T21:00Z,Pepperdine Waves,San Francisco Dons,38,34,STATUS_IN_PROGRESS,False,2026-12-31T22:00:46Z
+401918770,ncaaw,2026-12-31T21:00Z,Boise State Broncos,South Dakota Coyotes,41,32,STATUS_IN_PROGRESS,False,2026-12-31T22:00:46Z
+401920095,ncaaw,2026-12-31T21:00Z,Lamar Cardinals,SE Louisiana Lady Lions,30,39,STATUS_HALFTIME,False,2026-12-31T22:00:46Z
+401921552,ncaaw,2026-12-31T21:00Z,Cal State Northridge Matadors,Sacramento State Hornets,36,33,STATUS_HALFTIME,False,2026-12-31T22:00:46Z
 401912088,ncaaw,2026-12-31T22:00Z,UL Monroe Warhawks,Old Dominion Monarchs,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401914362,ncaaw,2026-12-31T22:00Z,Portland State Vikings,Montana State Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-31T16:30:43Z
 401917773,ncaaw,2026-12-31T22:00Z,San Diego Toreros,Saint Mary's Gaels,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
