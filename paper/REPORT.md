@@ -1,16 +1,16 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2026-12-31 03:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2026-12-31 05:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
 | Rule | Bets | Settled | Staked | Profit | Return | Mean CLV (after fees) | t | Beat close | CLV vs Kalshi close | Fillable at ask | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| R24-K@v1 | 198 | 181 | $17,766 | $-149 | -0.8% | -3.34% | -5.07 | 31% | -3.34% | 29% of 184 | FAIL |
+| R24-K@v1 | 198 | 183 | $17,966 | $-225 | -1.3% | -3.40% | -5.20 | 30% | -3.40% | 29% of 184 | FAIL |
 | GAP24-K@v1 | 112 | 104 | $10,400 | $-147 | -1.4% | -4.66% | -6.15 | 24% | -4.66% | 24% of 103 | interim |
 | R24-N@v1 | 0 | 0 | | | | | | | | | waiting |
 | GAP24-N@v1 | 0 | 0 | | | | | | | | | waiting |
-| R24-K@v2 | 165 | 155 | $14,433 | $-304 | -2.1% | -3.59% | -4.90 | 30% | -3.59% | 27% of 153 | FAIL |
+| R24-K@v2 | 165 | 156 | $14,533 | $-280 | -1.9% | -3.65% | -5.00 | 30% | -3.65% | 27% of 153 | FAIL |
 | LG24-K@v2 | 70 | 64 | $6,400 | $350 | +5.5% | -2.58% | -2.18 | 37% | -2.58% | 23% of 64 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
@@ -22,9 +22,9 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 
 | Rule | Live bets settled | Full staked | Capped staked | Capped profit | Capped return | CLV, dollar-weighted (capped) |
 |---|---|---|---|---|---|---|
-| R24-K@v1 | 163 | $16,023 | $6,816.64 | $335.19 | +4.9% | -2.13% |
+| R24-K@v1 | 165 | $16,223 | $6,983.85 | $167.98 | +2.4% | -2.28% |
 | GAP24-K@v1 | 92 | $9,200 | $3,425.68 | $130.52 | +3.8% | -4.05% |
-| R24-K@v2 | 139 | $13,032 | $5,274.19 | $99.42 | +1.9% | -2.30% |
+| R24-K@v2 | 140 | $13,120 | $5,358.21 | $15.39 | +0.3% | -2.46% |
 | LG24-K@v2 | 57 | $5,700 | $2,239.14 | $156.14 | +7.0% | -0.21% |
 | LG12-K@v2 | 66 | $6,600 | $2,995.39 | $-739.82 | -24.7% | -3.76% |
 
@@ -32,17 +32,17 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 
 | Rule | Tight: bets, CLV, t | Wide: bets, CLV, t |
 |---|---|---|
-| R24-K@v1 | 60, -2.92%, t -2.34 | 117, -3.56%, t -4.64 |
+| R24-K@v1 | 61, -2.94%, t -2.39 | 118, -3.64%, t -4.76 |
 | GAP24-K@v1 | 39, -3.45%, t -2.86 | 62, -5.41%, t -5.59 |
-| R24-K@v2 | 55, -2.57%, t -2.07 | 96, -4.18%, t -4.61 |
+| R24-K@v2 | 55, -2.57%, t -2.07 | 97, -4.26%, t -4.73 |
 | LG24-K@v2 | 27, -3.77%, t -2.11 | 36, -1.69%, t -1.07 |
 | LG12-K@v2 | 59, -3.32%, t -3.79 | 13, +2.87%, t 1.20 |
 
 ## Is the market still moving toward the model? (all target games with a Kalshi quote at the decision point)
 
-- v1 at 24h: 518 games, slope 0.02 (t 1.3), price moved toward the model in 48%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 24h: 518 games, slope 0.07 (t 2.3), price moved toward the model in 49%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
-- v2 at 12h: 518 games, slope 0.04 (t 2.1), price moved toward the model in 48%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v1 at 24h: 526 games, slope 0.02 (t 1.3), price moved toward the model in 48%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 24h: 526 games, slope 0.07 (t 2.3), price moved toward the model in 49%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
+- v2 at 12h: 526 games, slope 0.04 (t 2.1), price moved toward the model in 48%. Last season (v1): 0.40 (Nov-Jan) and 0.70 (Feb-Apr) at 24 hours.
 
 ## Decisions logged
 
@@ -53,8 +53,8 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | v1 | 24h | live | ok | 490 |
 | v1 | 24h | live | stale_ratings | 14 |
 | v2 | 12h | history | ok | 27 |
-| v2 | 12h | live | no_valid_quote | 100 |
-| v2 | 12h | live | ok | 427 |
+| v2 | 12h | live | no_valid_quote | 104 |
+| v2 | 12h | live | ok | 432 |
 | v2 | 24h | history | ok | 39 |
 | v2 | 24h | live | no_valid_quote | 54 |
 | v2 | 24h | live | ok | 490 |
