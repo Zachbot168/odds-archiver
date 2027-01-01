@@ -45,3 +45,37 @@ basketball_wncaab,871be337ba6c2a0cb2f397e45fd3df2f,2027-01-01T02:00:00Z,Vanderbi
 basketball_wncaab,871be337ba6c2a0cb2f397e45fd3df2f,2027-01-01T02:00:00Z,Vanderbilt Commodores,Arkansas Razorbacks,kalshi,h2h,Vanderbilt Commodores,,1.01,2027-01-01T01:30:57Z,2027-01-01T01:31:03Z,close
 basketball_wncaab,871be337ba6c2a0cb2f397e45fd3df2f,2027-01-01T02:00:00Z,Vanderbilt Commodores,Arkansas Razorbacks,novig,h2h,Arkansas Razorbacks,,50.0,2027-01-01T01:30:58Z,2027-01-01T01:31:03Z,close
 basketball_wncaab,871be337ba6c2a0cb2f397e45fd3df2f,2027-01-01T02:00:00Z,Vanderbilt Commodores,Arkansas Razorbacks,novig,h2h,Vanderbilt Commodores,,1.01,2027-01-01T01:30:58Z,2027-01-01T01:31:03Z,close
+basketball_wncaab,f48d476fc47c2b953c09eb670d92b39b,2027-01-01T17:00:00Z,Purdue Boilermakers,Michigan Wolverines,kalshi,h2h,Michigan Wolverines,,1.01,2027-01-01T14:00:55Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,f48d476fc47c2b953c09eb670d92b39b,2027-01-01T17:00:00Z,Purdue Boilermakers,Michigan Wolverines,kalshi,h2h,Purdue Boilermakers,,33.33,2027-01-01T14:00:55Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,f48d476fc47c2b953c09eb670d92b39b,2027-01-01T17:00:00Z,Purdue Boilermakers,Michigan Wolverines,novig,h2h,Michigan Wolverines,,1.01,2027-01-01T14:00:41Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,f48d476fc47c2b953c09eb670d92b39b,2027-01-01T17:00:00Z,Purdue Boilermakers,Michigan Wolverines,novig,h2h,Purdue Boilermakers,,37.04,2027-01-01T14:00:41Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,f48d476fc47c2b953c09eb670d92b39b,2027-01-01T17:00:00Z,Purdue Boilermakers,Michigan Wolverines,draftkings,h2h,Michigan Wolverines,,1.0,2027-01-01T14:00:49Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,f48d476fc47c2b953c09eb670d92b39b,2027-01-01T17:00:00Z,Purdue Boilermakers,Michigan Wolverines,draftkings,h2h,Purdue Boilermakers,,36.0,2027-01-01T14:00:49Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,f48d476fc47c2b953c09eb670d92b39b,2027-01-01T17:00:00Z,Purdue Boilermakers,Michigan Wolverines,fanduel,h2h,Michigan Wolverines,,1.01,2027-01-01T14:00:30Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,f48d476fc47c2b953c09eb670d92b39b,2027-01-01T17:00:00Z,Purdue Boilermakers,Michigan Wolverines,fanduel,h2h,Purdue Boilermakers,,19.0,2027-01-01T14:00:30Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,draftkings,h2h,Iowa Hawkeyes,,1.36,2027-01-01T14:00:49Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,draftkings,h2h,Michigan St Spartans,,3.25,2027-01-01T14:00:49Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,kalshi,h2h,Iowa Hawkeyes,,1.45,2027-01-01T14:00:55Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,kalshi,h2h,Michigan St Spartans,,3.03,2027-01-01T14:00:55Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,novig,h2h,Iowa Hawkeyes,,1.45,2027-01-01T14:00:41Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,novig,h2h,Michigan St Spartans,,2.99,2027-01-01T14:00:41Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,betrivers,h2h,Iowa Hawkeyes,,1.3,2027-01-01T14:00:57Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,betrivers,h2h,Michigan St Spartans,,3.25,2027-01-01T14:00:57Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,fanduel,h2h,Iowa Hawkeyes,,1.38,2027-01-01T14:00:30Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,fanduel,h2h,Michigan St Spartans,,3.1,2027-01-01T14:00:30Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,hardrockbet,h2h,Iowa Hawkeyes,,1.33,2027-01-01T14:00:30Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,hardrockbet,h2h,Michigan St Spartans,,3.3,2027-01-01T14:00:30Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,betmgm,h2h,Iowa Hawkeyes,,1.4,2027-01-01T14:00:57Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,7a7b4d9773b557fa95f322f66bc2f781,2027-01-01T19:00:00Z,Michigan St Spartans,Iowa Hawkeyes,betmgm,h2h,Michigan St Spartans,,3.0,2027-01-01T14:00:57Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,draftkings,h2h,Oregon Ducks,,1.06,2027-01-01T14:00:49Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,draftkings,h2h,Penn State Nittany Lions,,10.5,2027-01-01T14:00:49Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,kalshi,h2h,Oregon Ducks,,1.08,2027-01-01T14:00:55Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,kalshi,h2h,Penn State Nittany Lions,,12.5,2027-01-01T14:00:55Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,novig,h2h,Oregon Ducks,,1.07,2027-01-01T14:00:41Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,novig,h2h,Penn State Nittany Lions,,11.76,2027-01-01T14:00:41Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,betrivers,h2h,Oregon Ducks,,1.06,2027-01-01T14:00:57Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,betrivers,h2h,Penn State Nittany Lions,,7.5,2027-01-01T14:00:57Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,hardrockbet,h2h,Oregon Ducks,,1.08,2027-01-01T14:00:30Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,hardrockbet,h2h,Penn State Nittany Lions,,7.5,2027-01-01T14:00:30Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,betmgm,h2h,Oregon Ducks,,1.07,2027-01-01T14:00:57Z,2027-01-01T14:01:08Z,early
+basketball_wncaab,b7cb2dc4836bfef7de6ffc25aa2ebab5,2027-01-01T21:00:00Z,Penn State Nittany Lions,Oregon Ducks,betmgm,h2h,Penn State Nittany Lions,,9.25,2027-01-01T14:00:57Z,2027-01-01T14:01:08Z,early
