@@ -1,0 +1,11 @@
+sport_key,event_id,commence_time,home_team,away_team,bookmaker,market,outcome,point,price,book_last_update,captured_at,tier
+basketball_wncaab,3839691ded0bda844256896315db8804,2027-01-01T00:05:00Z,South Carolina Gamecocks,Alabama Crimson Tide,novig,h2h,Alabama Crimson Tide,,50.0,2027-01-01T00:00:55Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,3839691ded0bda844256896315db8804,2027-01-01T00:05:00Z,South Carolina Gamecocks,Alabama Crimson Tide,novig,h2h,South Carolina Gamecocks,,1.0,2027-01-01T00:00:55Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,3839691ded0bda844256896315db8804,2027-01-01T00:05:00Z,South Carolina Gamecocks,Alabama Crimson Tide,kalshi,h2h,Alabama Crimson Tide,,100.0,2027-01-01T00:01:01Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,3839691ded0bda844256896315db8804,2027-01-01T00:05:00Z,South Carolina Gamecocks,Alabama Crimson Tide,kalshi,h2h,South Carolina Gamecocks,,1.0,2027-01-01T00:01:01Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,f8ef0d6b5cc0b003b3b2ebab4fe09565,2027-01-01T00:05:00Z,Auburn Tigers,LSU Tigers,draftkings,h2h,Auburn Tigers,,51.0,2027-01-01T00:01:06Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,f8ef0d6b5cc0b003b3b2ebab4fe09565,2027-01-01T00:05:00Z,Auburn Tigers,LSU Tigers,draftkings,h2h,LSU Tigers,,1.0,2027-01-01T00:01:06Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,f8ef0d6b5cc0b003b3b2ebab4fe09565,2027-01-01T00:05:00Z,Auburn Tigers,LSU Tigers,novig,h2h,Auburn Tigers,,50.0,2027-01-01T00:00:55Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,f8ef0d6b5cc0b003b3b2ebab4fe09565,2027-01-01T00:05:00Z,Auburn Tigers,LSU Tigers,novig,h2h,LSU Tigers,,1.0,2027-01-01T00:00:55Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,f8ef0d6b5cc0b003b3b2ebab4fe09565,2027-01-01T00:05:00Z,Auburn Tigers,LSU Tigers,kalshi,h2h,Auburn Tigers,,100.0,2027-01-01T00:01:01Z,2027-01-01T00:01:09Z,close
+basketball_wncaab,f8ef0d6b5cc0b003b3b2ebab4fe09565,2027-01-01T00:05:00Z,Auburn Tigers,LSU Tigers,kalshi,h2h,LSU Tigers,,1.0,2027-01-01T00:01:01Z,2027-01-01T00:01:09Z,close

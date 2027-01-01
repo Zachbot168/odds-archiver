@@ -1,0 +1,4 @@
+captured_at,series,event_ticker,event_title,market_ticker,outcome,yes_bid,yes_ask,yes_bid_size,yes_ask_size,last,volume,open_interest,status,close_time,expected_expiration_time
+2027-01-01T00:00:46Z,KXDELGAME,KXDELGAME-27JAN021200KOLISE,Kolner Haie vs Iserlohn Roosters,KXDELGAME-27JAN021200KOLISE-ISE,Iserlohn Roosters,0.4200,0.4800,134.00,274.00,0.5000,169.00,169.00,active,2027-01-04T17:00:00Z,2027-01-02T20:00:00Z
+2027-01-01T00:00:46Z,KXDELGAME,KXDELGAME-27JAN021400KREEIS,Krefeld Pinguine vs Eisbären Berlin,KXDELGAME-27JAN021400KREEIS-KRE,Krefeld Pinguine,0.1800,0.2400,1.00,1.00,0.2600,7.31,7.31,active,2027-01-04T19:00:00Z,2027-01-02T22:00:00Z
+2027-01-01T00:00:46Z,KXDELGAME,KXDELGAME-27JAN021400SCHAUG,Schwenninger Wild Wings vs Augsburger Panther,KXDELGAME-27JAN021400SCHAUG-SCH,Schwenninger Wild Wings,0.3200,0.3800,2.18,251.00,0.2800,20.00,20.00,active,2027-01-04T19:00:00Z,2027-01-02T22:00:00Z

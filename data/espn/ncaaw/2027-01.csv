@@ -30,3 +30,121 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401903581,ncaaw,2027-01-01T23:00Z,UNC Wilmington Seahawks,Monmouth Hawks,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
 401916219,ncaaw,2027-01-01T23:00Z,Saint Peter's Peacocks,Quinnipiac Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
 401922390,ncaaw,2027-01-02T00:00Z,Bradley Braves,Valparaiso Beacons,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
+401919654,ncaaw,2027-01-02T16:00Z,Norfolk State Spartans,North Carolina Central Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401905516,ncaaw,2027-01-02T17:00Z,Florida International Panthers,New Mexico State Aggies,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401909350,ncaaw,2027-01-02T18:00Z,Ball State Cardinals,Central Michigan Chippewas,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401909351,ncaaw,2027-01-02T18:00Z,Ohio Bobcats,Bowling Green Falcons,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401909353,ncaaw,2027-01-02T18:00Z,Western Michigan Broncos,Eastern Michigan Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401912090,ncaaw,2027-01-02T18:00Z,UL Monroe Warhawks,Coastal Carolina Chanticleers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401912095,ncaaw,2027-01-02T18:00Z,Louisiana Tech Lady Techsters,Old Dominion Monarchs,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401913347,ncaaw,2027-01-02T18:00Z,Maine Black Bears,Bryant Bulldogs,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914121,ncaaw,2027-01-02T18:00Z,Furman Paladins,Wofford Terriers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401918592,ncaaw,2027-01-02T18:00Z,Florida A&M Rattlers,Bethune-Cookman Wildcats,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919104,ncaaw,2027-01-02T18:00Z,Northern Kentucky Norse,Youngstown State Penguins,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919499,ncaaw,2027-01-02T18:00Z,Army Black Knights,Loyola Maryland Greyhounds,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919858,ncaaw,2027-01-02T18:00Z,Central Connecticut Blue Devils,Chicago State Cougars,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919921,ncaaw,2027-01-02T18:00Z,Le Moyne Dolphins,Mercyhurst Lakers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922872,ncaaw,2027-01-02T18:00Z,UCF Knights,Arizona State Sun Devils,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401927965,ncaaw,2027-01-02T18:00Z,Morehead State Eagles,Kentucky Christian Knights,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928884,ncaaw,2027-01-02T18:00Z,St. Bonaventure Bonnies,Richmond Spiders,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401905515,ncaaw,2027-01-02T19:00Z,Delaware Blue Hens,Liberty Flames,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401905517,ncaaw,2027-01-02T19:00Z,Missouri State Lady Bears,Sam Houston Bearkats,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401909352,ncaaw,2027-01-02T19:00Z,Buffalo Bulls,Miami (OH) RedHawks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401912089,ncaaw,2027-01-02T19:00Z,South Alabama Jaguars,App State Mountaineers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401912092,ncaaw,2027-01-02T19:00Z,Louisiana Ragin' Cajuns,Georgia State Panthers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401913348,ncaaw,2027-01-02T19:00Z,Vermont Catamounts,Binghamton Bearcats,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401913896,ncaaw,2027-01-02T19:00Z,Eastern Kentucky Colonels,Queens University Royals,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401913927,ncaaw,2027-01-02T19:00Z,Harvard Crimson,Dartmouth Big Green,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914122,ncaaw,2027-01-02T19:00Z,Mercer Bears,Chattanooga Mocs,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914143,ncaaw,2027-01-02T19:00Z,Samford Bulldogs,UNC Greensboro Spartans,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401918552,ncaaw,2027-01-02T19:00Z,Jacksonville Dolphins,Abilene Christian Wildcats,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401918563,ncaaw,2027-01-02T19:00Z,Alcorn State Lady Braves,Jackson State Lady Tigers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401918618,ncaaw,2027-01-02T19:00Z,Alabama State Lady Hornets,Mississippi Valley State Devilettes,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919100,ncaaw,2027-01-02T19:00Z,Green Bay Phoenix,Purdue Fort Wayne Mastodons,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919103,ncaaw,2027-01-02T19:00Z,Wright State Raiders,Oakland Golden Grizzlies,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919341,ncaaw,2027-01-02T19:00Z,Western Illinois Leathernecks,SIU Edwardsville Cougars,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919342,ncaaw,2027-01-02T19:00Z,Southeast Missouri State Redhawks,Southern Indiana Screaming Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919343,ncaaw,2027-01-02T19:00Z,Eastern Illinois Panthers,Tennessee State Lady Tigers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919344,ncaaw,2027-01-02T19:00Z,Lindenwood Lions,UT Martin Skyhawks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919431,ncaaw,2027-01-02T19:00Z,Coppin State Eagles,Delaware State Hornets,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919472,ncaaw,2027-01-02T19:00Z,Holy Cross Crusaders,American University Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919522,ncaaw,2027-01-02T19:00Z,Boston University Terriers,Lehigh Mountain Hawks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919541,ncaaw,2027-01-02T19:00Z,Bucknell Bison,Navy Midshipmen,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919558,ncaaw,2027-01-02T19:00Z,Colgate Raiders,Lafayette Leopards,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919614,ncaaw,2027-01-02T19:00Z,Morgan State Lady Bears,Maryland Eastern Shore Hawks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919956,ncaaw,2027-01-02T19:00Z,Wagner Seahawks,Stonehill Skyhawks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401920096,ncaaw,2027-01-02T19:00Z,McNeese Cowgirls,Lamar Cardinals,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401920218,ncaaw,2027-01-02T19:00Z,Northwestern State Lady Demons,LSU New Orleans Privateers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922069,ncaaw,2027-01-02T19:00Z,Rutgers Scarlet Knights,Illinois Fighting Illini,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923006,ncaaw,2027-01-02T19:00Z,Houston Christian Huskies,Incarnate Word Cardinals,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923031,ncaaw,2027-01-02T19:00Z,Georgetown Hoyas,Creighton Bluejays,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923032,ncaaw,2027-01-02T19:00Z,St. John's Red Storm,Villanova Wildcats,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923338,ncaaw,2027-01-02T19:00Z,North Florida Ospreys,UT Arlington Mavericks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923834,ncaaw,2027-01-02T19:00Z,Charleston Southern Buccaneers,High Point Panthers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923835,ncaaw,2027-01-02T19:00Z,Gardner-Webb Runnin' Bulldogs,UNC Asheville Bulldogs,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923836,ncaaw,2027-01-02T19:00Z,Presbyterian Blue Hose,Radford Highlanders,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401925986,ncaaw,2027-01-02T19:00Z,Howard Bison,South Carolina State Lady Bulldogs,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401927027,ncaaw,2027-01-02T19:00Z,Florida Gulf Coast Eagles,Little Rock Trojans,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401927521,ncaaw,2027-01-02T19:00Z,Charlotte 49ers,Tulane Green Wave,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401927523,ncaaw,2027-01-02T19:00Z,South Florida Bulls,UTSA Roadrunners,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928885,ncaaw,2027-01-02T19:00Z,Loyola Chicago Ramblers,Saint Louis Billikens,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928886,ncaaw,2027-01-02T19:00Z,Duquesne Dukes,VCU Rams,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401930164,ncaaw,2027-01-02T19:00Z,West Georgia Wolves,Bellarmine Knights,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401905513,ncaaw,2027-01-02T20:00Z,Middle Tennessee Blue Raiders,Jacksonville State Gamecocks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401905514,ncaaw,2027-01-02T20:00Z,Western Kentucky Lady Toppers,Kennesaw State Owls,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401912091,ncaaw,2027-01-02T20:00Z,Southern Miss Lady Eagles,Georgia Southern Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401912094,ncaaw,2027-01-02T20:00Z,Arkansas State Red Wolves,Marshall Thundering Herd,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914364,ncaaw,2027-01-02T20:00Z,Utah Tech Trailblazers,Eastern Washington Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401916079,ncaaw,2027-01-02T20:00Z,North Alabama Lions,Lipscomb Bisons,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401916226,ncaaw,2027-01-02T20:00Z,Austin Peay Governors,West Florida Argonauts,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401918633,ncaaw,2027-01-02T20:00Z,Alabama A&M Bulldogs,Arkansas-Pine Bluff Golden Lions,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401918780,ncaaw,2027-01-02T20:00Z,Oral Roberts Golden Eagles,Mid America Christian Evangels,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919101,ncaaw,2027-01-02T20:00Z,Milwaukee Panthers,Cleveland State Vikings,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401920322,ncaaw,2027-01-02T20:00Z,Stephen F. Austin Ladyjacks,SE Louisiana Lady Lions,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401920447,ncaaw,2027-01-02T20:00Z,UT Rio Grande Valley Vaqueros,Texas A&M-Corpus Christi Islanders,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923346,ncaaw,2027-01-02T20:00Z,Texas Southern Tigers,Southern Jaguars,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401927520,ncaaw,2027-01-02T20:00Z,Wichita State Shockers,UAB Blazers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928029,ncaaw,2027-01-02T20:00Z,Air Force Falcons,Grand Canyon Lopes,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928439,ncaaw,2027-01-02T20:00Z,New Mexico Lobos,San José State Spartans,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928571,ncaaw,2027-01-02T20:00Z,Texas State Bobcats,Howard Payne Yellow Jackets,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928882,ncaaw,2027-01-02T20:00Z,Fordham Rams,La Salle Explorers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928883,ncaaw,2027-01-02T20:00Z,George Mason Patriots,Rhode Island Rams,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401929336,ncaaw,2027-01-02T20:00Z,South Dakota State Jackrabbits,Black Hills State Yellow Jackets,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922664,ncaaw,2027-01-02T20:30Z,East Texas A&M Lions,Nicholls Colonels,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401909349,ncaaw,2027-01-02T21:00Z,Akron Zips,Massachusetts Minutewomen,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914144,ncaaw,2027-01-02T21:00Z,East Tennessee State Buccaneers,Western Carolina Catamounts,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914365,ncaaw,2027-01-02T21:00Z,Southern Utah Thunderbirds,Idaho Vandals,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914366,ncaaw,2027-01-02T21:00Z,Northern Arizona Lumberjacks,Idaho State Bengals,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914368,ncaaw,2027-01-02T21:00Z,Northern Colorado Bears,Montana State Bobcats,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401917779,ncaaw,2027-01-02T21:00Z,Denver Pioneers,Pacific Tigers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401917780,ncaaw,2027-01-02T21:00Z,Santa Clara Broncos,Portland Pilots,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919102,ncaaw,2027-01-02T21:00Z,Robert Morris Colonials,Northern Illinois Huskies,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922071,ncaaw,2027-01-02T21:00Z,Ohio State Buckeyes,Maryland Terrapins,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922874,ncaaw,2027-01-02T21:00Z,BYU Cougars,Houston Cougars,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923837,ncaaw,2027-01-02T21:00Z,South Carolina Upstate Spartans,Winthrop Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401912093,ncaaw,2027-01-02T21:30Z,Troy Trojans,James Madison Dukes,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401914367,ncaaw,2027-01-02T22:00Z,Portland State Vikings,Montana Lady Griz,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401917778,ncaaw,2027-01-02T22:00Z,San Diego Toreros,San Francisco Dons,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401917781,ncaaw,2027-01-02T22:00Z,Pepperdine Waves,Seattle U Redhawks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401917782,ncaaw,2027-01-02T22:00Z,Loyola Marymount Lions,Saint Mary's Gaels,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401918736,ncaaw,2027-01-02T22:00Z,Gonzaga Bulldogs,St. Thomas Tommies,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401919934,ncaaw,2027-01-02T22:00Z,Long Island University Sharks,New Haven Chargers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401920474,ncaaw,2027-01-02T22:00Z,UC Davis Aggies,Hawai'i Rainbow Wahine,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401921471,ncaaw,2027-01-02T22:00Z,Cal Poly Mustangs,California Baptist Lancers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401921502,ncaaw,2027-01-02T22:00Z,Cal State Bakersfield Roadrunners,Sacramento State Hornets,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401921529,ncaaw,2027-01-02T22:00Z,UC Irvine Anteaters,Cal State Fullerton Titans,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401921553,ncaaw,2027-01-02T22:00Z,Cal State Northridge Matadors,Utah Valley Wolverines,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922073,ncaaw,2027-01-02T22:00Z,USC Trojans,Northwestern Wildcats,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922074,ncaaw,2027-01-02T22:00Z,Washington Huskies,Wisconsin Badgers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401927476,ncaaw,2027-01-02T22:00Z,Prairie View A&M Lady Panthers,Grambling Lady Tigers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401927522,ncaaw,2027-01-02T22:00Z,Temple Owls,Rice Owls,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928092,ncaaw,2027-01-02T22:00Z,UNLV Lady Rebels,UTEP Miners,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928374,ncaaw,2027-01-02T22:00Z,UC Santa Barbara Gauchos,UC Riverside Highlanders,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401928450,ncaaw,2027-01-02T22:00Z,Nevada Wolf Pack,Wyoming Cowgirls,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922070,ncaaw,2027-01-02T23:00Z,Minnesota Golden Gophers,Indiana Hoosiers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922873,ncaaw,2027-01-02T23:00Z,Colorado Buffaloes,Baylor Bears,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922875,ncaaw,2027-01-02T23:30Z,Cincinnati Bearcats,Kansas Jayhawks,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922876,ncaaw,2027-01-03T00:00Z,Utah Utes,Kansas State Wildcats,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922877,ncaaw,2027-01-03T00:00Z,TCU Horned Frogs,Texas Tech Lady Raiders,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401923123,ncaaw,2027-01-03T00:00Z,UC San Diego Tritons,Long Beach State Beach,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
+401922072,ncaaw,2027-01-03T01:00Z,UCLA Bruins,Nebraska Cornhuskers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
