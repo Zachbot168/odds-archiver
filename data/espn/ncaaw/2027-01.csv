@@ -10,7 +10,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401918271,ncaaw,2027-01-01T01:00Z,Virginia Cavaliers,Duke Blue Devils,88,90,STATUS_FINAL,False,2027-01-01T03:30:49Z
 401921501,ncaaw,2027-01-01T01:00Z,Cal State Bakersfield Roadrunners,Utah Valley Wolverines,66,65,STATUS_FINAL,False,2027-01-01T03:30:49Z
 401914339,ncaaw,2027-01-01T01:30Z,Southern Utah Thunderbirds,Eastern Washington Eagles,61,68,STATUS_FINAL,False,2027-01-01T03:30:49Z
-401912831,ncaaw,2027-01-01T02:00Z,Vanderbilt Commodores,Arkansas Razorbacks,101,69,STATUS_IN_PROGRESS,False,2027-01-01T03:43:43Z
+401912831,ncaaw,2027-01-01T02:00Z,Vanderbilt Commodores,Arkansas Razorbacks,118,78,STATUS_FINAL,False,2027-01-01T04:00:49Z
 401921585,ncaaw,2027-01-01T02:00Z,UC Santa Barbara Gauchos,California Baptist Lancers,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401922067,ncaaw,2027-01-01T17:00Z,Purdue Boilermakers,Michigan Wolverines,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
 401903579,ncaaw,2027-01-01T18:00Z,Northeastern Huskies,Hofstra Pride,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
