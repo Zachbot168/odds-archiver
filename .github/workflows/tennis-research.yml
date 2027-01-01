@@ -27,6 +27,7 @@ jobs:
         run: |
           step=$(cat tennis/STEP)
           echo "step=$step"
+          cat data/tennis/REMAINING > /tmp/remaining_before 2>/dev/null || true
           bash tennis/run_$step.sh
       - name: Commit outputs
         if: always()
@@ -43,6 +44,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "$(cat tennis/STEP)" = hist ] && [ -f data/tennis/REMAINING ] && [ "$(cat data/tennis/REMAINING)" -gt 0 ]; then
+          if [ "$(cat tennis/STEP)" = hist ] && [ -f data/tennis/REMAINING ] && [ "$(cat data/tennis/REMAINING)" -gt 0 ] && [ "$(cat data/tennis/REMAINING)" != "$(cat /tmp/remaining_before 2>/dev/null)" ]; then
             gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/tennis-research.yml/dispatches" -f ref="$GITHUB_REF_NAME"
           fi

@@ -104,11 +104,17 @@ def cmd_history(a):
     print("queue", len(q), "done", len(q) - len(todo), "to do", len(todo))
     name = Path(a.queue).stem
     n = 0
-    with gzip.open(d / f"{name}_{dt.datetime.utcnow():%Y%m%dT%H%M}.jsonl.gz", "wt") as fh:
+    with gzip.open(d / f"{name}_{dt.datetime.now(dt.timezone.utc):%Y%m%dT%H%M}.jsonl.gz", "wt") as fh:
         for f in todo:
             if (time.time() - t0) / 60 > a.budget_min: print("time budget reached"); break
-            h = get("/historical-odds", fixtureId=f, bookmakers=BOOKS)
-            fh.write(json.dumps({"fixtureId": f, "books": slim(h)}, separators=(",", ":")) + "\n")
+            try:
+                h = get("/historical-odds", fixtureId=f, bookmakers=BOOKS)
+                rec = {"fixtureId": f, "books": slim(h)}
+            except RuntimeError as e:
+                if "RESTRICTED_ACCESS" not in str(e): raise
+                # free plan: OddsPapi doesn't count this fixture as finished; record and move on
+                rec = {"fixtureId": f, "books": {}, "skip": "restricted"}
+            fh.write(json.dumps(rec, separators=(",", ":")) + "\n")
             n += 1
             if n % 200 == 0: print(" ", n, round((time.time() - t0) / 60), "min"); fh.flush()
     print("pulled", n, "remaining", len(todo) - n)
