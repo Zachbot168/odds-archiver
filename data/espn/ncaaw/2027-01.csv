@@ -26,7 +26,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401915649,ncaaw,2027-01-01T19:00Z,Fairfield Stags,Rider Broncs,84,41,STATUS_FINAL,False,2027-01-01T21:00:43Z
 401922066,ncaaw,2027-01-01T19:00Z,Michigan State Spartans,Iowa Hawkeyes,67,75,STATUS_FINAL,False,2027-01-01T21:30:49Z
 401922386,ncaaw,2027-01-01T19:00Z,Belmont Bruins,UIC Flames,44,55,STATUS_FINAL,False,2027-01-01T21:00:43Z
-401922068,ncaaw,2027-01-01T21:00Z,Penn State Lady Lions,Oregon Ducks,24,43,STATUS_IN_PROGRESS,False,2027-01-01T22:00:45Z
+401922068,ncaaw,2027-01-01T21:00Z,Penn State Lady Lions,Oregon Ducks,43,64,STATUS_IN_PROGRESS,False,2027-01-01T22:30:38Z
 401903581,ncaaw,2027-01-01T23:00Z,UNC Wilmington Seahawks,Monmouth Hawks,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
 401916219,ncaaw,2027-01-01T23:00Z,Saint Peter's Peacocks,Quinnipiac Bobcats,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
 401922390,ncaaw,2027-01-02T00:00Z,Bradley Braves,Valparaiso Beacons,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
