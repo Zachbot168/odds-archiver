@@ -18,7 +18,7 @@ BASE = "https://api.oddspapi.io/v4"
 UA = {"User-Agent": "odds-archiver/1.0 (personal research)", "Accept": "application/json"}
 OUT = Path("data/tennis/oddspapi")
 SPACING = {"/historical-odds": 5.2, "/fixtures": 2.2, "/account": 1.0}
-BOOKS = "pinnacle,kalshi,polymarket.us"
+BOOKS = "pinnacle"  # Kalshi comes from Kalshi itself; OddsPapi Kalshi snapshots are huge
 MARKETS = ("121",)
 _last: dict[str, float] = {}
 
