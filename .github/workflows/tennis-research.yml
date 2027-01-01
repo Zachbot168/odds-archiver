@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: tennis-research
   cancel-in-progress: false
@@ -36,4 +37,12 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -q -m "tennis research: $(cat tennis/STEP) $(date -u +%FT%H:%MZ)"
             for i in 1 2 3 4 5; do git pull -q --rebase -X ours origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep 10; done
+          fi
+      - name: Chain another run if history is unfinished
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(cat tennis/STEP)" = hist ] && [ -f data/tennis/REMAINING ] && [ "$(cat data/tennis/REMAINING)" -gt 0 ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/tennis-research.yml/dispatches" -f ref="$GITHUB_REF_NAME"
           fi
