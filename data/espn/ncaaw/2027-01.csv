@@ -5,12 +5,12 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921470,ncaaw,2027-01-01T00:00Z,Cal Poly Mustangs,UC Riverside Highlanders,64,60,STATUS_FINAL,False,2027-01-01T02:30:39Z
 401922387,ncaaw,2027-01-01T00:00Z,Murray State Racers,Illinois State Redbirds,76,73,STATUS_FINAL,False,2027-01-01T02:00:41Z
 401912085,ncaaw,2027-01-01T00:30Z,Louisiana Tech Lady Techsters,Coastal Carolina Chanticleers,48,43,STATUS_FINAL,False,2027-01-01T02:30:39Z
-401912087,ncaaw,2027-01-01T00:30Z,South Alabama Jaguars,Georgia State Panthers,68,57,STATUS_IN_PROGRESS,False,2027-01-01T02:30:39Z
-401912829,ncaaw,2027-01-01T01:00Z,Ole Miss Rebels,Oklahoma Sooners,41,46,STATUS_IN_PROGRESS,False,2027-01-01T02:30:39Z
-401918271,ncaaw,2027-01-01T01:00Z,Virginia Cavaliers,Duke Blue Devils,57,55,STATUS_IN_PROGRESS,False,2027-01-01T02:30:39Z
-401921501,ncaaw,2027-01-01T01:00Z,Cal State Bakersfield Roadrunners,Utah Valley Wolverines,48,49,STATUS_IN_PROGRESS,False,2027-01-01T02:30:39Z
-401914339,ncaaw,2027-01-01T01:30Z,Southern Utah Thunderbirds,Eastern Washington Eagles,40,40,STATUS_HALFTIME,False,2027-01-01T02:30:39Z
-401912831,ncaaw,2027-01-01T02:00Z,Vanderbilt Commodores,Arkansas Razorbacks,38,21,STATUS_IN_PROGRESS,False,2027-01-01T02:30:39Z
+401912087,ncaaw,2027-01-01T00:30Z,South Alabama Jaguars,Georgia State Panthers,76,67,STATUS_FINAL,False,2027-01-01T03:00:49Z
+401912829,ncaaw,2027-01-01T01:00Z,Ole Miss Rebels,Oklahoma Sooners,63,64,STATUS_IN_PROGRESS,False,2027-01-01T03:00:49Z
+401918271,ncaaw,2027-01-01T01:00Z,Virginia Cavaliers,Duke Blue Devils,77,80,STATUS_IN_PROGRESS,False,2027-01-01T03:00:49Z
+401921501,ncaaw,2027-01-01T01:00Z,Cal State Bakersfield Roadrunners,Utah Valley Wolverines,66,65,STATUS_IN_PROGRESS,False,2027-01-01T03:00:49Z
+401914339,ncaaw,2027-01-01T01:30Z,Southern Utah Thunderbirds,Eastern Washington Eagles,50,55,STATUS_IN_PROGRESS,False,2027-01-01T03:00:49Z
+401912831,ncaaw,2027-01-01T02:00Z,Vanderbilt Commodores,Arkansas Razorbacks,55,31,STATUS_HALFTIME,False,2027-01-01T03:00:49Z
 401921585,ncaaw,2027-01-01T02:00Z,UC Santa Barbara Gauchos,California Baptist Lancers,0,0,STATUS_SCHEDULED,False,2026-12-30T00:00:56Z
 401922067,ncaaw,2027-01-01T17:00Z,Purdue Boilermakers,Michigan Wolverines,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
 401903579,ncaaw,2027-01-01T18:00Z,Northeastern Huskies,Hofstra Pride,0,0,STATUS_SCHEDULED,False,2026-12-31T00:00:46Z
