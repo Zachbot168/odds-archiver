@@ -1207,6 +1207,6 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401921585,ncaaw,2026-12-31T22:00Z,UC Santa Barbara Gauchos,California Baptist Lancers,67,59,STATUS_FINAL,False,2027-01-01T00:30:41Z
 401921623,ncaaw,2026-12-31T22:00Z,UC Irvine Anteaters,Long Beach State Beach,64,30,STATUS_FINAL,False,2027-01-01T00:00:46Z
 401923030,ncaaw,2026-12-31T22:00Z,Xavier Musketeers,UConn Huskies,44,94,STATUS_FINAL,False,2027-01-01T00:00:46Z
-401918274,ncaaw,2026-12-31T23:00Z,Syracuse Orange,North Carolina Tar Heels,54,56,STATUS_END_PERIOD,False,2027-01-01T00:30:41Z
-401918276,ncaaw,2026-12-31T23:00Z,Clemson Tigers,Stanford Cardinal,60,28,STATUS_IN_PROGRESS,False,2027-01-01T00:30:41Z
-401919340,ncaaw,2026-12-31T23:00Z,Southern Indiana Screaming Eagles,Tennessee State Lady Tigers,37,35,STATUS_IN_PROGRESS,False,2027-01-01T00:30:41Z
+401918274,ncaaw,2026-12-31T23:00Z,Syracuse Orange,North Carolina Tar Heels,71,73,STATUS_IN_PROGRESS,False,2027-01-01T01:00:59Z
+401918276,ncaaw,2026-12-31T23:00Z,Clemson Tigers,Stanford Cardinal,71,49,STATUS_FINAL,False,2027-01-01T01:00:59Z
+401919340,ncaaw,2026-12-31T23:00Z,Southern Indiana Screaming Eagles,Tennessee State Lady Tigers,57,51,STATUS_IN_PROGRESS,False,2027-01-01T01:00:59Z
