@@ -92,10 +92,13 @@ def cmd_history(a):
     d = OUT / "hist"; d.mkdir(parents=True, exist_ok=True)
     done = set()
     for p in d.glob("*.jsonl.gz"):
-        with gzip.open(p, "rt") as fh:
-            for line in fh:
-                try: done.add(json.loads(line)["fixtureId"])
-                except Exception: pass
+        try:
+            with gzip.open(p, "rt") as fh:
+                for line in fh:
+                    try: done.add(json.loads(line)["fixtureId"])
+                    except Exception: pass
+        except (EOFError, OSError):
+            pass  # truncated tail from a killed run: keep what was read
     with open(a.queue) as fh: q = [r["fixtureId"] for r in csv.DictReader(fh)]
     todo = [f for f in q if f not in done]
     print("queue", len(q), "done", len(q) - len(todo), "to do", len(todo))
