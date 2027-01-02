@@ -27,9 +27,9 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922066,ncaaw,2027-01-01T19:00Z,Michigan State Spartans,Iowa Hawkeyes,67,75,STATUS_FINAL,False,2027-01-01T21:30:49Z
 401922386,ncaaw,2027-01-01T19:00Z,Belmont Bruins,UIC Flames,44,55,STATUS_FINAL,False,2027-01-01T21:00:43Z
 401922068,ncaaw,2027-01-01T21:00Z,Penn State Lady Lions,Oregon Ducks,55,75,STATUS_FINAL,False,2027-01-01T23:00:45Z
-401903581,ncaaw,2027-01-01T23:00Z,UNC Wilmington Seahawks,Monmouth Hawks,41,64,STATUS_IN_PROGRESS,False,2027-01-02T00:30:46Z
-401916219,ncaaw,2027-01-01T23:00Z,Saint Peter's Peacocks,Quinnipiac Bobcats,31,56,STATUS_IN_PROGRESS,False,2027-01-02T00:30:46Z
-401922390,ncaaw,2027-01-02T00:00Z,Bradley Braves,Valparaiso Beacons,20,21,STATUS_IN_PROGRESS,False,2027-01-02T00:30:46Z
+401903581,ncaaw,2027-01-01T23:00Z,UNC Wilmington Seahawks,Monmouth Hawks,55,79,STATUS_FINAL,False,2027-01-02T01:00:41Z
+401916219,ncaaw,2027-01-01T23:00Z,Saint Peter's Peacocks,Quinnipiac Bobcats,47,64,STATUS_FINAL,False,2027-01-02T01:00:41Z
+401922390,ncaaw,2027-01-02T00:00Z,Bradley Braves,Valparaiso Beacons,25,38,STATUS_IN_PROGRESS,False,2027-01-02T01:00:41Z
 401919654,ncaaw,2027-01-02T16:00Z,Norfolk State Spartans,North Carolina Central Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
 401905516,ncaaw,2027-01-02T17:00Z,Florida International Panthers,New Mexico State Aggies,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
 401909350,ncaaw,2027-01-02T18:00Z,Ball State Cardinals,Central Michigan Chippewas,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
