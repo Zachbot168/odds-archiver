@@ -141,3 +141,53 @@ basketball_wncaab,14cf7b1171153e400b8d78d974ed3e04,2027-01-02T00:05:00Z,Bradley 
 basketball_wncaab,14cf7b1171153e400b8d78d974ed3e04,2027-01-02T00:05:00Z,Bradley Braves,Valparaiso Beacons,kalshi,h2h,Valparaiso Beacons,,5.0,2027-01-02T00:00:50Z,2027-01-02T00:01:12Z,close
 basketball_wncaab,14cf7b1171153e400b8d78d974ed3e04,2027-01-02T00:05:00Z,Bradley Braves,Valparaiso Beacons,novig,h2h,Bradley Braves,,1.2,2027-01-02T00:00:34Z,2027-01-02T00:01:12Z,close
 basketball_wncaab,14cf7b1171153e400b8d78d974ed3e04,2027-01-02T00:05:00Z,Bradley Braves,Valparaiso Beacons,novig,h2h,Valparaiso Beacons,,4.17,2027-01-02T00:00:34Z,2027-01-02T00:01:12Z,close
+basketball_wncaab,fc119e0561afab71925ef4051ad9b758,2027-01-02T18:00:00Z,UCF Knights,Arizona St Sun Devils,draftkings,h2h,Arizona St Sun Devils,,1.07,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,fc119e0561afab71925ef4051ad9b758,2027-01-02T18:00:00Z,UCF Knights,Arizona St Sun Devils,draftkings,h2h,UCF Knights,,9.0,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,fc119e0561afab71925ef4051ad9b758,2027-01-02T18:00:00Z,UCF Knights,Arizona St Sun Devils,kalshi,h2h,Arizona St Sun Devils,,1.08,2027-01-02T14:00:55Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,fc119e0561afab71925ef4051ad9b758,2027-01-02T18:00:00Z,UCF Knights,Arizona St Sun Devils,kalshi,h2h,UCF Knights,,14.29,2027-01-02T14:00:55Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,fc119e0561afab71925ef4051ad9b758,2027-01-02T18:00:00Z,UCF Knights,Arizona St Sun Devils,novig,h2h,Arizona St Sun Devils,,1.06,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,fc119e0561afab71925ef4051ad9b758,2027-01-02T18:00:00Z,UCF Knights,Arizona St Sun Devils,novig,h2h,UCF Knights,,14.29,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ba2cd22f8cb8d3bb648c15899a5cc01a,2027-01-02T19:00:00Z,Rutgers Scarlet Knights,Illinois Fighting Illini,draftkings,h2h,Illinois Fighting Illini,,1.19,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ba2cd22f8cb8d3bb648c15899a5cc01a,2027-01-02T19:00:00Z,Rutgers Scarlet Knights,Illinois Fighting Illini,draftkings,h2h,Rutgers Scarlet Knights,,5.0,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ba2cd22f8cb8d3bb648c15899a5cc01a,2027-01-02T19:00:00Z,Rutgers Scarlet Knights,Illinois Fighting Illini,kalshi,h2h,Illinois Fighting Illini,,1.18,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ba2cd22f8cb8d3bb648c15899a5cc01a,2027-01-02T19:00:00Z,Rutgers Scarlet Knights,Illinois Fighting Illini,kalshi,h2h,Rutgers Scarlet Knights,,5.88,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ba2cd22f8cb8d3bb648c15899a5cc01a,2027-01-02T19:00:00Z,Rutgers Scarlet Knights,Illinois Fighting Illini,novig,h2h,Illinois Fighting Illini,,1.18,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ba2cd22f8cb8d3bb648c15899a5cc01a,2027-01-02T19:00:00Z,Rutgers Scarlet Knights,Illinois Fighting Illini,novig,h2h,Rutgers Scarlet Knights,,5.71,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ee89cd86c1d3b22f95184f35a051a743,2027-01-02T21:00:00Z,Ohio State Buckeyes,Maryland Terrapins,draftkings,h2h,Maryland Terrapins,,2.95,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ee89cd86c1d3b22f95184f35a051a743,2027-01-02T21:00:00Z,Ohio State Buckeyes,Maryland Terrapins,draftkings,h2h,Ohio State Buckeyes,,1.42,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ee89cd86c1d3b22f95184f35a051a743,2027-01-02T21:00:00Z,Ohio State Buckeyes,Maryland Terrapins,kalshi,h2h,Maryland Terrapins,,3.33,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ee89cd86c1d3b22f95184f35a051a743,2027-01-02T21:00:00Z,Ohio State Buckeyes,Maryland Terrapins,kalshi,h2h,Ohio State Buckeyes,,1.43,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ee89cd86c1d3b22f95184f35a051a743,2027-01-02T21:00:00Z,Ohio State Buckeyes,Maryland Terrapins,novig,h2h,Maryland Terrapins,,3.13,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,ee89cd86c1d3b22f95184f35a051a743,2027-01-02T21:00:00Z,Ohio State Buckeyes,Maryland Terrapins,novig,h2h,Ohio State Buckeyes,,1.38,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,943ba5c886553b77dddb298aad2892c8,2027-01-02T22:00:00Z,USC Trojans,Northwestern Wildcats,kalshi,h2h,Northwestern Wildcats,,100.0,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,943ba5c886553b77dddb298aad2892c8,2027-01-02T22:00:00Z,USC Trojans,Northwestern Wildcats,kalshi,h2h,USC Trojans,,1.0,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,abc4ec57559fb1507f272e7d930cc90d,2027-01-02T22:00:00Z,Washington Huskies,Wisconsin Badgers,draftkings,h2h,Washington Huskies,,1.09,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,abc4ec57559fb1507f272e7d930cc90d,2027-01-02T22:00:00Z,Washington Huskies,Wisconsin Badgers,draftkings,h2h,Wisconsin Badgers,,8.0,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,abc4ec57559fb1507f272e7d930cc90d,2027-01-02T22:00:00Z,Washington Huskies,Wisconsin Badgers,kalshi,h2h,Washington Huskies,,1.15,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,abc4ec57559fb1507f272e7d930cc90d,2027-01-02T22:00:00Z,Washington Huskies,Wisconsin Badgers,kalshi,h2h,Wisconsin Badgers,,7.14,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,abc4ec57559fb1507f272e7d930cc90d,2027-01-02T22:00:00Z,Washington Huskies,Wisconsin Badgers,novig,h2h,Washington Huskies,,1.13,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,abc4ec57559fb1507f272e7d930cc90d,2027-01-02T22:00:00Z,Washington Huskies,Wisconsin Badgers,novig,h2h,Wisconsin Badgers,,7.41,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,b28766d3aa94dccddfa80ae6790ae960,2027-01-02T23:00:00Z,Colorado Buffaloes,Baylor Bears,draftkings,h2h,Baylor Bears,,1.31,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,b28766d3aa94dccddfa80ae6790ae960,2027-01-02T23:00:00Z,Colorado Buffaloes,Baylor Bears,draftkings,h2h,Colorado Buffaloes,,3.6,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,b28766d3aa94dccddfa80ae6790ae960,2027-01-02T23:00:00Z,Colorado Buffaloes,Baylor Bears,kalshi,h2h,Baylor Bears,,1.39,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,b28766d3aa94dccddfa80ae6790ae960,2027-01-02T23:00:00Z,Colorado Buffaloes,Baylor Bears,kalshi,h2h,Colorado Buffaloes,,3.33,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,b28766d3aa94dccddfa80ae6790ae960,2027-01-02T23:00:00Z,Colorado Buffaloes,Baylor Bears,novig,h2h,Baylor Bears,,1.36,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,b28766d3aa94dccddfa80ae6790ae960,2027-01-02T23:00:00Z,Colorado Buffaloes,Baylor Bears,novig,h2h,Colorado Buffaloes,,3.17,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,547fa7cebe42313b7cdfe13f0b2a2e3c,2027-01-02T23:00:00Z,Minnesota Golden Gophers,Indiana Hoosiers,draftkings,h2h,Indiana Hoosiers,,4.1,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,547fa7cebe42313b7cdfe13f0b2a2e3c,2027-01-02T23:00:00Z,Minnesota Golden Gophers,Indiana Hoosiers,draftkings,h2h,Minnesota Golden Gophers,,1.25,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,547fa7cebe42313b7cdfe13f0b2a2e3c,2027-01-02T23:00:00Z,Minnesota Golden Gophers,Indiana Hoosiers,kalshi,h2h,Indiana Hoosiers,,4.55,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,547fa7cebe42313b7cdfe13f0b2a2e3c,2027-01-02T23:00:00Z,Minnesota Golden Gophers,Indiana Hoosiers,kalshi,h2h,Minnesota Golden Gophers,,1.27,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,547fa7cebe42313b7cdfe13f0b2a2e3c,2027-01-02T23:00:00Z,Minnesota Golden Gophers,Indiana Hoosiers,novig,h2h,Indiana Hoosiers,,4.65,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,547fa7cebe42313b7cdfe13f0b2a2e3c,2027-01-02T23:00:00Z,Minnesota Golden Gophers,Indiana Hoosiers,novig,h2h,Minnesota Golden Gophers,,1.23,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,8a15cc917f31a0a2b02a738b02255815,2027-01-03T00:00:00Z,TCU Horned Frogs,Texas Tech Red Raiders,draftkings,h2h,TCU Horned Frogs,,1.06,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,8a15cc917f31a0a2b02a738b02255815,2027-01-03T00:00:00Z,TCU Horned Frogs,Texas Tech Red Raiders,draftkings,h2h,Texas Tech Red Raiders,,10.0,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,8a15cc917f31a0a2b02a738b02255815,2027-01-03T00:00:00Z,TCU Horned Frogs,Texas Tech Red Raiders,kalshi,h2h,TCU Horned Frogs,,1.08,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,8a15cc917f31a0a2b02a738b02255815,2027-01-03T00:00:00Z,TCU Horned Frogs,Texas Tech Red Raiders,kalshi,h2h,Texas Tech Red Raiders,,12.5,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,8a15cc917f31a0a2b02a738b02255815,2027-01-03T00:00:00Z,TCU Horned Frogs,Texas Tech Red Raiders,novig,h2h,TCU Horned Frogs,,1.06,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,8a15cc917f31a0a2b02a738b02255815,2027-01-03T00:00:00Z,TCU Horned Frogs,Texas Tech Red Raiders,novig,h2h,Texas Tech Red Raiders,,10.53,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,734eb9dd038fc1aac938739bf91be5a8,2027-01-03T01:00:00Z,UCLA Bruins,Nebraska Cornhuskers,draftkings,h2h,Nebraska Cornhuskers,,3.8,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,734eb9dd038fc1aac938739bf91be5a8,2027-01-03T01:00:00Z,UCLA Bruins,Nebraska Cornhuskers,draftkings,h2h,UCLA Bruins,,1.28,2027-01-02T14:00:44Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,734eb9dd038fc1aac938739bf91be5a8,2027-01-03T01:00:00Z,UCLA Bruins,Nebraska Cornhuskers,kalshi,h2h,Nebraska Cornhuskers,,2.78,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,734eb9dd038fc1aac938739bf91be5a8,2027-01-03T01:00:00Z,UCLA Bruins,Nebraska Cornhuskers,kalshi,h2h,UCLA Bruins,,1.54,2027-01-02T14:00:56Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,734eb9dd038fc1aac938739bf91be5a8,2027-01-03T01:00:00Z,UCLA Bruins,Nebraska Cornhuskers,novig,h2h,Nebraska Cornhuskers,,2.6,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
+basketball_wncaab,734eb9dd038fc1aac938739bf91be5a8,2027-01-03T01:00:00Z,UCLA Bruins,Nebraska Cornhuskers,novig,h2h,UCLA Bruins,,1.56,2027-01-02T14:00:42Z,2027-01-02T14:01:08Z,early
