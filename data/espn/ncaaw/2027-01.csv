@@ -29,8 +29,7 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401922068,ncaaw,2027-01-01T21:00Z,Penn State Lady Lions,Oregon Ducks,55,75,STATUS_FINAL,False,2027-01-01T23:00:45Z
 401903581,ncaaw,2027-01-01T23:00Z,UNC Wilmington Seahawks,Monmouth Hawks,55,79,STATUS_FINAL,False,2027-01-02T01:00:41Z
 401916219,ncaaw,2027-01-01T23:00Z,Saint Peter's Peacocks,Quinnipiac Bobcats,47,64,STATUS_FINAL,False,2027-01-02T01:00:41Z
-401922390,ncaaw,2027-01-02T00:00Z,Bradley Braves,Valparaiso Beacons,46,60,STATUS_IN_PROGRESS,False,2027-01-02T01:30:55Z
-401922390,ncaaw,2027-01-02T00:00Z,Bradley Braves,Valparaiso Beacons,46,62,STATUS_IN_PROGRESS,False,2027-01-02T01:32:24Z
+401922390,ncaaw,2027-01-02T00:00Z,Bradley Braves,Valparaiso Beacons,53,66,STATUS_FINAL,False,2027-01-02T02:00:41Z
 401919654,ncaaw,2027-01-02T16:00Z,Norfolk State Spartans,North Carolina Central Eagles,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
 401905516,ncaaw,2027-01-02T17:00Z,Florida International Panthers,New Mexico State Aggies,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
 401909350,ncaaw,2027-01-02T18:00Z,Ball State Cardinals,Central Michigan Chippewas,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
@@ -104,7 +103,6 @@ game_id,league,start_time,home,away,home_score,away_score,status,neutral_site,up
 401920322,ncaaw,2027-01-02T20:00Z,Stephen F. Austin Ladyjacks,SE Louisiana Lady Lions,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
 401920447,ncaaw,2027-01-02T20:00Z,UT Rio Grande Valley Vaqueros,Texas A&M-Corpus Christi Islanders,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
 401923346,ncaaw,2027-01-02T20:00Z,Texas Southern Tigers,Southern Jaguars,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
-401927476,ncaaw,2027-01-02T20:00Z,Prairie View A&M Lady Panthers,Grambling Lady Tigers,0,0,STATUS_SCHEDULED,False,2027-01-02T01:30:55Z
 401927476,ncaaw,2027-01-02T20:00Z,Prairie View A&M Lady Panthers,Grambling Lady Tigers,0,0,STATUS_SCHEDULED,False,2027-01-02T01:32:24Z
 401927520,ncaaw,2027-01-02T20:00Z,Wichita State Shockers,UAB Blazers,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
 401928029,ncaaw,2027-01-02T20:00Z,Air Force Falcons,Grand Canyon Lopes,0,0,STATUS_SCHEDULED,False,2027-01-01T00:00:46Z
