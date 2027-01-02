@@ -1,6 +1,6 @@
 # Paper trading report, NCAA women's basketball
 
-Updated 2027-01-02 03:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
+Updated 2027-01-02 05:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-11-30-v2.md). Paper bankroll $10,000 per rule, not compounded. Interim numbers are informational; a rule's verdict comes at 150 settled bets or season end.
 
 ## Tally per rule
 
@@ -14,7 +14,7 @@ Updated 2027-01-02 03:01 UTC. Rules: [v1](RULES-2026-11-30.md), [v2](RULES-2026-
 | LG24-K@v2 | 87 | 71 | $7,100 | $688 | +9.7% | -2.93% | -2.71 | 33% | -2.93% | 22% of 81 | interim |
 | R24-N@v2 | 0 | 0 | | | | | | | | | waiting |
 | LG24-N@v2 | 0 | 0 | | | | | | | | | waiting |
-| LG12-K@v2 | 79 | 79 | $7,900 | $-1,115 | -14.1% | -2.39% | -2.92 | 37% | -2.39% | 23% of 73 | interim |
+| LG12-K@v2 | 81 | 79 | $7,900 | $-1,115 | -14.1% | -2.39% | -2.92 | 37% | -2.39% | 23% of 75 | interim |
 
 ## Kalshi rules with the stake capped at the size shown at the ask (live decisions only)
 
@@ -53,8 +53,8 @@ Stake = min(rule stake, contracts shown at the ask x cost). History-rebuilt deci
 | v1 | 24h | live | ok | 580 |
 | v1 | 24h | live | stale_ratings | 14 |
 | v2 | 12h | history | ok | 27 |
-| v2 | 12h | live | no_valid_quote | 113 |
-| v2 | 12h | live | ok | 471 |
+| v2 | 12h | live | no_valid_quote | 114 |
+| v2 | 12h | live | ok | 482 |
 | v2 | 24h | history | ok | 39 |
 | v2 | 24h | live | no_valid_quote | 66 |
 | v2 | 24h | live | ok | 580 |
