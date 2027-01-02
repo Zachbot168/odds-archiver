@@ -3375,3 +3375,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2027-01-02T13:01:21Z,icehockey_liiga,15c52bb87cc639246f41fecf7c8e82f6,2027-01-02T15:00:00Z,Ässät,Sport,2,hardrockbet,A,2.1,2.1,2027-01-02T13:01:07Z,own
 2027-01-02T13:01:21Z,icehockey_liiga,15c52bb87cc639246f41fecf7c8e82f6,2027-01-02T15:00:00Z,Ässät,Sport,2,betrivers,H,1.7,1.7,2027-01-02T13:01:05Z,own
 2027-01-02T13:01:21Z,icehockey_liiga,15c52bb87cc639246f41fecf7c8e82f6,2027-01-02T15:00:00Z,Ässät,Sport,2,betrivers,A,2.15,2.15,2027-01-02T13:01:05Z,own
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,pinnacle,H,1.91,1.91,2027-01-02T13:30:36Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,pinnacle,A,1.91,1.91,2027-01-02T13:30:36Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,espnbet,H,1.91,1.91,2027-01-02T13:30:24Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,espnbet,A,1.91,1.91,2027-01-02T13:30:24Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,draftkings,H,1.87,1.87,2027-01-02T13:30:35Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,draftkings,A,1.95,1.95,2027-01-02T13:30:35Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,hardrockbet,H,1.87,1.87,2027-01-02T13:30:49Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,hardrockbet,A,1.87,1.87,2027-01-02T13:30:49Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,betrivers,H,1.93,1.93,2027-01-02T13:30:36Z,archiver
+2027-01-02T13:30:59Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,0.5,betrivers,A,1.85,1.85,2027-01-02T13:30:36Z,archiver
