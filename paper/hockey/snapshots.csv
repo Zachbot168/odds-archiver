@@ -3241,3 +3241,35 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2027-01-02T09:01:13Z,icehockey_liiga,15c52bb87cc639246f41fecf7c8e82f6,2027-01-02T15:00:00Z,Ässät,Sport,6,hardrockbet,A,2.2,2.2,2027-01-02T09:01:10Z,own
 2027-01-02T09:01:13Z,icehockey_liiga,15c52bb87cc639246f41fecf7c8e82f6,2027-01-02T15:00:00Z,Ässät,Sport,6,betrivers,H,1.68,1.68,2027-01-02T09:01:08Z,own
 2027-01-02T09:01:13Z,icehockey_liiga,15c52bb87cc639246f41fecf7c8e82f6,2027-01-02T15:00:00Z,Ässät,Sport,6,betrivers,A,2.2,2.2,2027-01-02T09:01:08Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1f11efc523f3104638f8ba7d140cdc3,2027-01-02T17:00:00Z,Rögle BK,Brynäs IF,6,espnbet,H,1.87,1.87,2027-01-02T11:00:44Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1f11efc523f3104638f8ba7d140cdc3,2027-01-02T17:00:00Z,Rögle BK,Brynäs IF,6,espnbet,A,1.87,1.87,2027-01-02T11:00:44Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1f11efc523f3104638f8ba7d140cdc3,2027-01-02T17:00:00Z,Rögle BK,Brynäs IF,6,pinnacle,H,1.92,1.92,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1f11efc523f3104638f8ba7d140cdc3,2027-01-02T17:00:00Z,Rögle BK,Brynäs IF,6,pinnacle,A,1.88,1.88,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1f11efc523f3104638f8ba7d140cdc3,2027-01-02T17:00:00Z,Rögle BK,Brynäs IF,6,kalshi,H,1.92,1.8577,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1f11efc523f3104638f8ba7d140cdc3,2027-01-02T17:00:00Z,Rögle BK,Brynäs IF,6,kalshi,A,1.92,1.8577,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1f11efc523f3104638f8ba7d140cdc3,2027-01-02T17:00:00Z,Rögle BK,Brynäs IF,6,draftkings,H,1.93,1.93,2027-01-02T11:01:09Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1f11efc523f3104638f8ba7d140cdc3,2027-01-02T17:00:00Z,Rögle BK,Brynäs IF,6,draftkings,A,1.89,1.89,2027-01-02T11:01:09Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,362c897a32e4f16a7086be7c7a5ee34a,2027-01-02T17:00:00Z,Linköping HC,Frölunda HC,6,espnbet,H,2.4,2.4,2027-01-02T11:00:44Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,362c897a32e4f16a7086be7c7a5ee34a,2027-01-02T17:00:00Z,Linköping HC,Frölunda HC,6,espnbet,A,1.56,1.56,2027-01-02T11:00:44Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,362c897a32e4f16a7086be7c7a5ee34a,2027-01-02T17:00:00Z,Linköping HC,Frölunda HC,6,pinnacle,H,2.58,2.58,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,362c897a32e4f16a7086be7c7a5ee34a,2027-01-02T17:00:00Z,Linköping HC,Frölunda HC,6,pinnacle,A,1.5,1.5,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,362c897a32e4f16a7086be7c7a5ee34a,2027-01-02T17:00:00Z,Linköping HC,Frölunda HC,6,kalshi,H,2.56,2.4553,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,362c897a32e4f16a7086be7c7a5ee34a,2027-01-02T17:00:00Z,Linköping HC,Frölunda HC,6,kalshi,A,1.52,1.4845,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,362c897a32e4f16a7086be7c7a5ee34a,2027-01-02T17:00:00Z,Linköping HC,Frölunda HC,6,draftkings,H,2.64,2.64,2027-01-02T11:01:09Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,362c897a32e4f16a7086be7c7a5ee34a,2027-01-02T17:00:00Z,Linköping HC,Frölunda HC,6,draftkings,A,1.51,1.51,2027-01-02T11:01:09Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1c6a62d591cb5aeaadceeb3f16ce657,2027-01-02T17:00:00Z,Växjö Lakers,HV71,6,espnbet,H,1.62,1.62,2027-01-02T11:00:44Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1c6a62d591cb5aeaadceeb3f16ce657,2027-01-02T17:00:00Z,Växjö Lakers,HV71,6,espnbet,A,2.3,2.3,2027-01-02T11:00:44Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1c6a62d591cb5aeaadceeb3f16ce657,2027-01-02T17:00:00Z,Växjö Lakers,HV71,6,pinnacle,H,1.63,1.63,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1c6a62d591cb5aeaadceeb3f16ce657,2027-01-02T17:00:00Z,Växjö Lakers,HV71,6,pinnacle,A,2.26,2.26,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1c6a62d591cb5aeaadceeb3f16ce657,2027-01-02T17:00:00Z,Växjö Lakers,HV71,6,kalshi,H,1.61,1.5684,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1c6a62d591cb5aeaadceeb3f16ce657,2027-01-02T17:00:00Z,Växjö Lakers,HV71,6,kalshi,A,2.38,2.2872,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1c6a62d591cb5aeaadceeb3f16ce657,2027-01-02T17:00:00Z,Växjö Lakers,HV71,6,draftkings,H,1.68,1.68,2027-01-02T11:01:09Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,c1c6a62d591cb5aeaadceeb3f16ce657,2027-01-02T17:00:00Z,Växjö Lakers,HV71,6,draftkings,A,2.24,2.24,2027-01-02T11:01:09Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,98d9f10199a654a5918bd92b27dd9498,2027-01-02T17:00:00Z,Skellefteå AIK,Örebro HK,6,espnbet,H,1.4,1.4,2027-01-02T11:00:44Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,98d9f10199a654a5918bd92b27dd9498,2027-01-02T17:00:00Z,Skellefteå AIK,Örebro HK,6,espnbet,A,2.9,2.9,2027-01-02T11:00:44Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,98d9f10199a654a5918bd92b27dd9498,2027-01-02T17:00:00Z,Skellefteå AIK,Örebro HK,6,pinnacle,H,1.34,1.34,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,98d9f10199a654a5918bd92b27dd9498,2027-01-02T17:00:00Z,Skellefteå AIK,Örebro HK,6,pinnacle,A,3.18,3.18,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,98d9f10199a654a5918bd92b27dd9498,2027-01-02T17:00:00Z,Skellefteå AIK,Örebro HK,6,kalshi,H,1.41,1.3819,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,98d9f10199a654a5918bd92b27dd9498,2027-01-02T17:00:00Z,Skellefteå AIK,Örebro HK,6,kalshi,A,3.33,3.1745,2027-01-02T11:01:00Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,98d9f10199a654a5918bd92b27dd9498,2027-01-02T17:00:00Z,Skellefteå AIK,Örebro HK,6,draftkings,H,1.42,1.42,2027-01-02T11:01:09Z,own
+2027-01-02T11:01:12Z,icehockey_sweden_hockey_league,98d9f10199a654a5918bd92b27dd9498,2027-01-02T17:00:00Z,Skellefteå AIK,Örebro HK,6,draftkings,A,2.95,2.95,2027-01-02T11:01:09Z,own
