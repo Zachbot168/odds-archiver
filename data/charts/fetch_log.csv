@@ -553,3 +553,7 @@ fetched_at,source,saved
 2027-01-01T21:31:11Z,global_daily,global_daily/2026-12-31.csv.gz
 2027-01-01T21:31:11Z,us_weekly,us_weekly/2026-12-31.csv.gz
 2027-01-01T21:31:11Z,global_weekly,global_weekly/2026-12-31.csv.gz
+2027-01-02T04:01:16Z,us_daily,
+2027-01-02T04:01:16Z,global_daily,
+2027-01-02T04:01:16Z,us_weekly,
+2027-01-02T04:01:16Z,global_weekly,

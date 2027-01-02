@@ -1,6 +1,6 @@
 # Pop culture paper trading: Rotten Tomatoes and Netflix favourites
 
-Updated 2027-01-02 03:31 UTC. Rules: [RULES-POPCULTURE-2026-12-05.md](../RULES-POPCULTURE-2026-12-05.md). Paper only. No real money before 2027-01-20.
+Updated 2027-01-02 04:01 UTC. Rules: [RULES-POPCULTURE-2026-12-05.md](../RULES-POPCULTURE-2026-12-05.md). Paper only. No real money before 2027-01-20.
 
 Markets decided: 535. Paper bets: 74 (0 open, 74 settled).
 
