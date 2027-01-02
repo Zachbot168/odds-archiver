@@ -3139,3 +3139,13 @@ captured_at,sport_key,event_id,commence_time,home_team,away_team,check_h,bookmak
 2026-12-30T17:31:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,0.5,kalshi,A,2.78,2.6607,2026-12-30T17:31:14Z,own
 2026-12-30T17:31:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,0.5,draftkings,H,1.46,1.46,2026-12-30T17:31:15Z,own
 2026-12-30T17:31:16Z,icehockey_sweden_hockey_league,8ed66f7e30a658d18e6212ddbc74ed7b,2026-12-30T18:00:00Z,Malmö Redhawks,Växjö Lakers,0.5,draftkings,A,2.8,2.8,2026-12-30T17:31:15Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,pinnacle,H,1.93,1.93,2027-01-02T08:00:53Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,pinnacle,A,1.86,1.86,2027-01-02T08:00:53Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,espnbet,H,1.83,1.83,2027-01-02T08:00:18Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,espnbet,A,1.91,1.91,2027-01-02T08:00:18Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,draftkings,H,1.95,1.95,2027-01-02T08:00:34Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,draftkings,A,1.87,1.87,2027-01-02T08:00:34Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,hardrockbet,H,1.87,1.87,2027-01-02T08:00:11Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,hardrockbet,A,1.87,1.87,2027-01-02T08:00:11Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,betrivers,H,1.93,1.93,2027-01-02T08:01:04Z,own
+2027-01-02T08:01:14Z,icehockey_liiga,c69c8f64eaef5aa308af143596aa5269,2027-01-02T14:00:00Z,HIFK,Tappara,6,betrivers,A,1.85,1.85,2027-01-02T08:01:04Z,own
